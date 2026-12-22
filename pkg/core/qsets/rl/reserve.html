@@ -1,0 +1,1646 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Decision studies · Questions</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{--ink:#183934;--rust:#914b26;--line:#d6d9cd;--paper:#fcfbf6;--mint:#e6eee7}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui}
+header,.wrap{max-width:1150px;margin:auto;padding:24px 30px}
+header,nav,.tools,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line)}header a:first-child{font:italic 26px Georgia}
+nav{justify-content:start;gap:7px}a{color:#176056;text-underline-offset:3px}header a,aside a,nav a{text-decoration:none}
+.wrap{display:grid;grid-template-columns:264px minmax(0,1fr);gap:6%}
+aside{position:sticky;top:10px;max-height:96vh;overflow-y:auto}
+aside a{display:block;padding:7px 8px;font-size:14px;border-radius:5px}
+aside a b{font:12px ui-monospace,monospace;color:var(--rust);padding-right:9px}
+aside a.active,aside a:hover{background:var(--mint)}
+h1,h2,h3{font:normal 40px/1.1 Georgia;margin:10px 0 20px}
+h1{font-size:clamp(30px,4vw,43px)}h2{font-size:27px;margin:22px 0 8px}
+aside h3,.k{font:700 11px/1.5 system-ui;letter-spacing:1.4px;text-transform:uppercase;color:var(--rust)}
+aside h3{margin:15px 8px 5px}
+button,select,.btn,nav a{border:1px solid #becdc5;border-radius:5px;background:transparent;color:var(--ink);padding:8px 12px;font:500 14px/1.4 system-ui;cursor:pointer;text-decoration:none}
+button:hover,.btn:hover,nav a:hover{background:var(--mint)}
+nav a.active{color:white;background:var(--ink)}
+summary{cursor:pointer;color:#266359;font-size:14px;font-weight:600}
+details{margin:18px 0}p{margin:10px 0}small{font-size:14px;color:#46635d}
+.question{display:grid;grid-template-columns:58px 1fr;gap:12px;border-top:1px solid var(--line);padding:19px 0;overflow-wrap:anywhere}
+.question p{font:20px/1.48 Georgia;margin:0 0 8px;max-width:62ch}
+.setup,.follow{color:#3d514c}
+.ask{display:block;font-weight:normal;font-size:1.08em;line-height:1.38}
+.setup+.ask{margin-top:6px}
+.follow{display:block;margin-top:5px;font-size:.95em}
+.question .minor{display:inline-block;padding:4px 0}
+.question .minor+.minor{margin-left:16px}
+.id:hover{text-decoration:underline}
+.tools{margin-bottom:16px}
+.printTitle{display:none}
+#choose{min-width:0;max-width:100%;flex:1}
+#begin,.next{background:var(--ink);color:white;text-decoration:none}
+#position{font-size:14px;font-variant-numeric:tabular-nums}
+.reading aside,.reading #mobile,.reading #actions,.reading #edition,.reading #menu,.reading #links{display:none}
+.reading .wrap{display:block;max-width:790px}
+.reading h1{font-size:clamp(23px,3vw,34px)}
+.reading .question{display:block;padding:22px 0 5px}
+.reading .question>div:first-child{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+.reading .question br{display:none}
+.reading .question p{font-size:clamp(20px,2.4vw,24px);line-height:1.55}
+.reading .setup .fact{display:block;margin-top:6px}
+.reading .setup+.ask{margin-top:18px}
+.reading .follow{margin-top:12px}
+.reading footer{margin-top:14px}
+button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #b57038;outline-offset:4px}
+.id{font:600 13px/1.6 ui-monospace,monospace;color:var(--rust);text-decoration:none}
+.question b, .minor{font:500 13px system-ui;color:#426660}
+.side{background:var(--mint);border-radius:7px;padding:16px 20px;margin:20px 0}
+.path{margin:15px 0;line-height:2;font:20px/2 Georgia}
+.path span{color:var(--rust);padding:0 6px}
+footer{border-top:1px solid var(--line);padding:18px 0 40px;margin-top:22px}
+footer a{font-size:14px}#mobile{display:none}
+@media(max-width:820px){.wrap{display:block}aside{display:none}#mobile{display:block;width:100%;margin-bottom:20px}header,.wrap{padding:18px}button,select,.btn,nav a{padding:8px}.question{grid-template-columns:45px 1fr}.question p{font-size:18px}.side{padding:12px}}
+@media print{header,nav,aside,footer,.tools,#mobile,details,.minor{display:none!important}.printTitle{display:block}.wrap{display:block;padding:0}.question{break-inside:avoid;padding:8px 0}.question p{font-size:13pt}h1{font-size:23pt}h2{font-size:16pt}}
+</style>
+<header><a href="#01">Decision studies</a><div id="actions" class="row"></div></header>
+<div class="wrap">
+<aside id="rail"></aside>
+<main>
+<select id="mobile" aria-label="Cell"></select>
+<div id="edition" hidden class="side">
+<b>6 × 4 inches · landscape · actual size</b>
+<p>Front then back. For a side-to-side flip use short-edge duplex.</p>
+<div class="row"><a class="btn" href="pilot-11.pdf">2 cards · cell 11</a><a class="btn" href="core-32.pdf">32 cards · each family once</a><a class="btn" href="deck-128.pdf">128 cards · with overlaps</a></div>
+</div>
+<div class="k" id="mark"></div>
+<h1 id="heading" tabindex="-1"></h1>
+<nav id="menu" class="tools" aria-label="Qsets">
+ <select id="choose" aria-label="Choose a qset"></select>
+ <a id="begin" class="btn" href="#01A/1">One at a time</a>
+</nav>
+<section id="panel"></section>
+<div id="links"></div>
+<footer id="foot"></footer>
+</main></div>
+<script>
+const {cells,questions,levels,shared,qsets,titles}={
+  "version": "0.4",
+  "levels": [
+    "Identify",
+    "Explain",
+    "Apply",
+    "Challenge",
+    "Research judgment"
+  ],
+  "cells": {
+    "01": {
+      "title": "Learning from experience",
+      "halves": [
+        "What can a score tell you?",
+        "Choosing what to try"
+      ],
+      "home": [
+        "01.1",
+        "01.2",
+        "01.3",
+        "01.4",
+        "01.5",
+        "01.6",
+        "01.7",
+        "01.8"
+      ],
+      "themes": [
+        "Choice, reward and the next observation",
+        "Rules, practice and experience"
+      ],
+      "nodes": [
+        "a logged decision",
+        "a response",
+        "a number",
+        "a policy query"
+      ],
+      "place": "Turnstile"
+    },
+    "02": {
+      "title": "Policy, value and model",
+      "halves": [
+        "What does the player know?",
+        "Does the player use the map?"
+      ],
+      "home": [
+        "02.1",
+        "02.2",
+        "02.3",
+        "02.4",
+        "02.5",
+        "02.6",
+        "02.7",
+        "02.8"
+      ],
+      "themes": [
+        "Move probabilities and possible outcomes",
+        "Scores and maps"
+      ],
+      "nodes": [
+        "a policy query",
+        "a marked law",
+        "a probability",
+        "a decision context"
+      ],
+      "place": "Information desk"
+    },
+    "03": {
+      "title": "Learning during a game",
+      "halves": [
+        "Which moves count?",
+        "The board and the opponent"
+      ],
+      "home": [
+        "03.1",
+        "03.2",
+        "03.3",
+        "03.4",
+        "03.5",
+        "03.6",
+        "03.7",
+        "03.8"
+      ],
+      "themes": [
+        "Moves considered, moves played and updates",
+        "Board symmetry and opponent behavior"
+      ],
+      "nodes": [
+        "a game backup",
+        "a weighted update",
+        "a number",
+        "a logged decision"
+      ],
+      "place": "Board table"
+    },
+    "04": {
+      "title": "Choosing a machine",
+      "halves": [
+        "First impressions",
+        "How can you tell who explored?"
+      ],
+      "home": [
+        "04.1",
+        "04.2",
+        "04.3",
+        "04.4",
+        "04.5",
+        "04.6",
+        "04.7",
+        "04.8"
+      ],
+      "themes": [
+        "Early payouts and later choices",
+        "Ties, random draws and records of play"
+      ],
+      "nodes": [
+        "an ε query",
+        "a policy query",
+        "a marked law",
+        "a bandit snapshot"
+      ],
+      "place": "Prize wheel"
+    },
+    "05": {
+      "title": "Updating an estimate",
+      "halves": [
+        "Counts and weights",
+        "When the average changes"
+      ],
+      "home": [
+        "05.1",
+        "05.2",
+        "05.3",
+        "05.4",
+        "05.5",
+        "05.6",
+        "05.7",
+        "05.8"
+      ],
+      "themes": [
+        "Play counts, updates and weights",
+        "Old observations, recent changes and noise"
+      ],
+      "nodes": [
+        "a mean update",
+        "a weighted update",
+        "a number",
+        "a logged decision"
+      ],
+      "place": "Counting booth"
+    },
+    "06": {
+      "title": "Trying an unfamiliar option",
+      "halves": [
+        "High starting estimates",
+        "Exploration bonuses"
+      ],
+      "home": [
+        "06.1",
+        "06.2",
+        "06.3",
+        "06.4",
+        "06.5",
+        "06.6",
+        "06.7",
+        "06.8"
+      ],
+      "themes": [
+        "Starting scores and first attempts",
+        "Play counts, bonuses and estimates"
+      ],
+      "nodes": [
+        "a UCB query",
+        "a policy query",
+        "a marked law",
+        "a bandit snapshot"
+      ],
+      "place": "Balloon stall"
+    },
+    "07": {
+      "title": "From scores to probabilities",
+      "halves": [
+        "How softmax uses scores",
+        "Rewards and baselines"
+      ],
+      "home": [
+        "07.1",
+        "07.2",
+        "07.3",
+        "07.4",
+        "07.5",
+        "07.6",
+        "07.7",
+        "07.8"
+      ],
+      "themes": [
+        "Scores, probabilities and rates of change",
+        "Rewards, baselines and update size"
+      ],
+      "nodes": [
+        "a softmax query",
+        "a policy query",
+        "a marked law",
+        "a decision context"
+      ],
+      "place": "Mixing desk"
+    },
+    "08": {
+      "title": "When a clue helps",
+      "halves": [
+        "What is a signal worth?",
+        "How today’s choice affects tomorrow"
+      ],
+      "home": [
+        "08.1",
+        "08.2",
+        "08.3",
+        "08.4",
+        "08.5",
+        "08.6",
+        "08.7",
+        "08.8"
+      ],
+      "themes": [
+        "Signals, payouts and choices",
+        "A choice today and an opportunity tomorrow"
+      ],
+      "nodes": [
+        "a cue query",
+        "a policy query",
+        "a marked law",
+        "a decision context"
+      ],
+      "place": "Colored gate"
+    },
+    "09": {
+      "title": "Comparing results",
+      "halves": [
+        "A fair test",
+        "When the winner changes"
+      ],
+      "home": [
+        "09.1",
+        "09.2",
+        "09.3",
+        "09.4",
+        "09.5",
+        "09.6",
+        "09.7",
+        "09.8"
+      ],
+      "themes": [
+        "Choosing runs and comparing settings",
+        "The cost of errors over time"
+      ],
+      "nodes": [
+        "a scored run",
+        "a return query",
+        "a number",
+        "a logged decision"
+      ],
+      "place": "Scoreboard"
+    },
+    "10": {
+      "title": "The agent and its world",
+      "halves": [
+        "Who controls what?",
+        "What the state leaves out"
+      ],
+      "home": [
+        "10.1",
+        "10.2",
+        "10.3",
+        "10.4",
+        "10.5",
+        "10.6",
+        "10.7",
+        "10.8"
+      ],
+      "themes": [
+        "Actions, time steps and observations",
+        "History, memory and prediction"
+      ],
+      "nodes": [
+        "a history query",
+        "a model query",
+        "an outcome law",
+        "a decision context"
+      ],
+      "place": "Locker room"
+    },
+    "11": {
+      "title": "One move, several outcomes",
+      "halves": [
+        "Destinations and rewards",
+        "What an average can hide"
+      ],
+      "home": [
+        "11.1",
+        "11.2",
+        "11.3",
+        "11.4",
+        "11.5",
+        "11.6",
+        "11.7",
+        "11.8"
+      ],
+      "themes": [
+        "A move, a destination and a reward",
+        "What separate averages leave out"
+      ],
+      "nodes": [
+        "a model query",
+        "an outcome law",
+        "a number",
+        "a decision context"
+      ],
+      "place": "Sorting hopper"
+    },
+    "12": {
+      "title": "What does the reward encourage?",
+      "halves": [
+        "Winning or scoring points?",
+        "Paying for each step"
+      ],
+      "home": [
+        "12.1",
+        "12.2",
+        "12.3",
+        "12.4",
+        "12.5",
+        "12.6",
+        "12.7",
+        "12.8"
+      ],
+      "themes": [
+        "The goal and the behavior the score rewards",
+        "Length of a trip and total reward"
+      ],
+      "nodes": [
+        "a shifted episode",
+        "a return query",
+        "a number",
+        "an episode query"
+      ],
+      "place": "Token dispenser"
+    },
+    "13": {
+      "title": "When does the return end?",
+      "halves": [
+        "Rewards over time",
+        "Did the task end or the recording stop?"
+      ],
+      "home": [
+        "13.1",
+        "13.2",
+        "13.3",
+        "13.4",
+        "13.5",
+        "13.6",
+        "13.7",
+        "13.8"
+      ],
+      "themes": [
+        "Reward timing and the discounted sum",
+        "The end of a task and the end of a record"
+      ],
+      "nodes": [
+        "an episode query",
+        "a return query",
+        "a number",
+        "a logged decision"
+      ],
+      "place": "Exit tunnel"
+    },
+    "14": {
+      "title": "Whose value is it?",
+      "halves": [
+        "Who picks the first move?",
+        "What can you infer from past games?"
+      ],
+      "home": [
+        "14.1",
+        "14.2",
+        "14.3",
+        "14.4",
+        "14.5",
+        "14.6",
+        "14.7",
+        "14.8"
+      ],
+      "themes": [
+        "The first move and the rest of the game",
+        "Which comparisons the records support"
+      ],
+      "nodes": [
+        "a value query",
+        "a return law",
+        "a number",
+        "a decision context"
+      ],
+      "place": "Ticket office"
+    },
+    "15": {
+      "title": "Checking a value prediction",
+      "halves": [
+        "One move ahead",
+        "How large is the error?"
+      ],
+      "home": [
+        "15.1",
+        "15.2",
+        "15.3",
+        "15.4",
+        "15.5",
+        "15.6",
+        "15.7",
+        "15.8"
+      ],
+      "themes": [
+        "Move probabilities and outcome probabilities",
+        "Rounding, prediction errors and bounds"
+      ],
+      "nodes": [
+        "a value query",
+        "a backup row",
+        "a number",
+        "a decision context"
+      ],
+      "place": "Mirror staircase"
+    },
+    "16": {
+      "title": "Choosing the best move",
+      "halves": [
+        "When moves tie",
+        "Is it worth looking ahead?"
+      ],
+      "home": [
+        "16.1",
+        "16.2",
+        "16.3",
+        "16.4",
+        "16.5",
+        "16.6",
+        "16.7",
+        "16.8"
+      ],
+      "themes": [
+        "Best scores and tied moves",
+        "Choosing with a model or a search"
+      ],
+      "nodes": [
+        "an optimal query",
+        "an optimal row",
+        "a number",
+        "a value query"
+      ],
+      "place": "Rooftop telescope"
+    }
+  },
+  "qsets": {
+    "01R": [
+      "01.r1",
+      "01.r2",
+      "01.r3",
+      "01.r4",
+      "01.r5",
+      "01.r6",
+      "01.r7",
+      "01.r8"
+    ],
+    "02R": [
+      "02.r1",
+      "02.r2",
+      "02.r3",
+      "02.r4",
+      "02.r5",
+      "02.r6",
+      "02.r7",
+      "02.r8"
+    ],
+    "03R": [
+      "03.r1",
+      "03.r2",
+      "03.r3",
+      "03.r4",
+      "03.r5",
+      "03.r6",
+      "03.r7",
+      "03.r8"
+    ],
+    "04R": [
+      "04.r1",
+      "04.r2",
+      "04.r3",
+      "04.r4",
+      "04.r5",
+      "04.r6",
+      "04.r7",
+      "04.r8"
+    ],
+    "05R": [
+      "05.r1",
+      "05.r2",
+      "05.r3",
+      "05.r4",
+      "05.r5",
+      "05.r6",
+      "05.r7",
+      "05.r8"
+    ],
+    "06R": [
+      "06.r1",
+      "06.r2",
+      "06.r3",
+      "06.r4",
+      "06.r5",
+      "06.r6",
+      "06.r7",
+      "06.r8"
+    ],
+    "07R": [
+      "07.r1",
+      "07.r2",
+      "07.r3",
+      "07.r4",
+      "07.r5",
+      "07.r6",
+      "07.r7",
+      "07.r8"
+    ],
+    "08R": [
+      "08.r1",
+      "08.r2",
+      "08.r3",
+      "08.r4",
+      "08.r5",
+      "08.r6",
+      "08.r7",
+      "08.r8"
+    ],
+    "09R": [
+      "09.r1",
+      "09.r2",
+      "09.r3",
+      "09.r4",
+      "09.r5",
+      "09.r6",
+      "09.r7",
+      "09.r8"
+    ],
+    "10R": [
+      "10.r1",
+      "10.r2",
+      "10.r3",
+      "10.r4",
+      "10.r5",
+      "10.r6",
+      "10.r7",
+      "10.r8"
+    ],
+    "11R": [
+      "11.r1",
+      "11.r2",
+      "11.r3",
+      "11.r4",
+      "11.r5",
+      "11.r6",
+      "11.r7",
+      "11.r8"
+    ],
+    "12R": [
+      "12.r1",
+      "12.r2",
+      "12.r3",
+      "12.r4",
+      "12.r5",
+      "12.r6",
+      "12.r7",
+      "12.r8"
+    ],
+    "13R": [
+      "13.r1",
+      "13.r2",
+      "13.r3",
+      "13.r4",
+      "13.r5",
+      "13.r6",
+      "13.r7",
+      "13.r8"
+    ],
+    "14R": [
+      "14.r1",
+      "14.r2",
+      "14.r3",
+      "14.r4",
+      "14.r5",
+      "14.r6",
+      "14.r7",
+      "14.r8"
+    ],
+    "15R": [
+      "15.r1",
+      "15.r2",
+      "15.r3",
+      "15.r4",
+      "15.r5",
+      "15.r6",
+      "15.r7",
+      "15.r8"
+    ],
+    "16R": [
+      "16.r1",
+      "16.r2",
+      "16.r3",
+      "16.r4",
+      "16.r5",
+      "16.r6",
+      "16.r7",
+      "16.r8"
+    ]
+  },
+  "shared": {
+    "a logged decision": [
+      "01",
+      "03",
+      "05",
+      "09",
+      "13"
+    ],
+    "a policy query": [
+      "01",
+      "02",
+      "04",
+      "06",
+      "07",
+      "08"
+    ],
+    "a marked law": [
+      "02",
+      "04",
+      "06",
+      "07",
+      "08"
+    ],
+    "a decision context": [
+      "02",
+      "07",
+      "08",
+      "10",
+      "11",
+      "14",
+      "15"
+    ],
+    "a weighted update": [
+      "03",
+      "05"
+    ],
+    "a bandit snapshot": [
+      "04",
+      "06"
+    ],
+    "a return query": [
+      "09",
+      "12",
+      "13"
+    ],
+    "a model query": [
+      "10",
+      "11"
+    ],
+    "an outcome law": [
+      "10",
+      "11"
+    ],
+    "an episode query": [
+      "12",
+      "13"
+    ],
+    "a value query": [
+      "14",
+      "15",
+      "16"
+    ]
+  },
+  "titles": {
+    "01R": "What did the score tell you?",
+    "02R": "The player and the game",
+    "03R": "Revising a prediction",
+    "04R": "How did you pick that move?",
+    "05R": "Which plays count?",
+    "06R": "How the bonus changes",
+    "07R": "Differences between scores",
+    "08R": "What is the clue worth?",
+    "09R": "The cost of a mistake",
+    "10R": "What must the state tell you?",
+    "11R": "Average reward and risk",
+    "12R": "A bonus for every step",
+    "13R": "What the recording missed",
+    "14R": "The player’s first choice",
+    "15R": "Checking one step ahead",
+    "16R": "Choosing between tied moves"
+  },
+  "questions": {
+    "01.r1": {
+      "family": "01.1",
+      "level": 0,
+      "text": "What do you learn about a move from purely evaluative feedback?",
+      "form": "Recall"
+    },
+    "01.r2": {
+      "family": "01.1",
+      "level": 1,
+      "text": "A game tells you how many points you earned. Has it told you which move you should have played?",
+      "form": "Paraphrase"
+    },
+    "01.r3": {
+      "family": "01.1",
+      "level": 2,
+      "text": "The left button pays 6. You have not tried the right button. It pays either 0 or 9. Can you be sure the left button is better?",
+      "form": "Application"
+    },
+    "01.r4": {
+      "family": "01.1",
+      "level": 2,
+      "text": "Two buttons pay fixed amounts that add up to 10. One pays 6. Which button would you press?",
+      "form": "Composition"
+    },
+    "01.r5": {
+      "family": "01.1",
+      "level": 1,
+      "text": "The game gives you a score and names the best move. Is the feedback still purely evaluative?",
+      "form": "Counterfactual"
+    },
+    "01.r6": {
+      "family": "01.1",
+      "level": 2,
+      "text": "A machine can pay up to 4 points. You just won 4. Could any other single play on this machine beat your score?",
+      "form": "Application"
+    },
+    "01.r7": {
+      "family": "01.1",
+      "level": 3,
+      "text": "Two machines each pay between 0 and 4. You just won 4 on A. Can B still pay more on average? Give an example.",
+      "form": "Composition"
+    },
+    "01.r8": {
+      "family": "01.1",
+      "level": 2,
+      "text": "Both buttons show exactly what they pay on every press. You have tried only one. Do you need to try the other to know which pays more?",
+      "form": "Counterfactual"
+    },
+    "02.r1": {
+      "family": "02.3",
+      "level": 0,
+      "text": "For a given state, what does a stochastic policy specify?",
+      "form": "Recall"
+    },
+    "02.r2": {
+      "family": "02.3",
+      "level": 1,
+      "text": "A player tries to go north on three out of four visits to a room. What does that tell you about the chance of getting through the north door?",
+      "form": "Paraphrase"
+    },
+    "02.r3": {
+      "family": "02.3",
+      "level": 2,
+      "text": "You pick X half the time. X always wins and the other move always loses. How often do you win?",
+      "form": "Application"
+    },
+    "02.r4": {
+      "family": "02.3",
+      "level": 2,
+      "text": "You pick X in 40% of games. You win 75% of games with X and 25% with the other move. What is your overall win rate?",
+      "form": "Composition"
+    },
+    "02.r5": {
+      "family": "02.3",
+      "level": 2,
+      "text": "You normally play X in 10% of games. You win 60% of those games. If you must play X every time against the same opponent, what win rate would you expect?",
+      "form": "Counterfactual"
+    },
+    "02.r6": {
+      "family": "02.3",
+      "level": 2,
+      "text": "You take the safe route on 70% of trips. The other route fails 20% of the time. What fraction of all trips fail?",
+      "form": "Application"
+    },
+    "02.r7": {
+      "family": "02.3",
+      "level": 3,
+      "text": "A wins 80% of the time and B wins 20%. How often must you choose A to win at least 65% of games on average?",
+      "form": "Composition"
+    },
+    "02.r8": {
+      "family": "02.3",
+      "level": 1,
+      "text": "Both moves always end the game with the same score. Could choosing one more often change your average score?",
+      "form": "Counterfactual"
+    },
+    "03.r1": {
+      "family": "03.3",
+      "level": 0,
+      "text": "You have a prediction and a target. Which do you subtract from which to get the signed prediction error for an update toward the target?",
+      "form": "Recall"
+    },
+    "03.r2": {
+      "family": "03.3",
+      "level": 1,
+      "text": "Your estimate is above the target. Which way should the estimate move if you close part of the gap?",
+      "form": "Paraphrase"
+    },
+    "03.r3": {
+      "family": "03.3",
+      "level": 2,
+      "text": "Start at 0.2 and move halfway toward 0.6. Where do you land?",
+      "form": "Application"
+    },
+    "03.r4": {
+      "family": "03.3",
+      "level": 2,
+      "text": "Start at 2. Move halfway toward 10, then do it again. Where do you end up?",
+      "form": "Composition"
+    },
+    "03.r5": {
+      "family": "03.3",
+      "level": 1,
+      "text": "The reward is much larger than you expected. What happens to your estimate if the step size is zero?",
+      "form": "Counterfactual"
+    },
+    "03.r6": {
+      "family": "03.3",
+      "level": 2,
+      "text": "You close a quarter of the gap to a target. Your estimate rises from 3 to 4. What is the target?",
+      "form": "Application"
+    },
+    "03.r7": {
+      "family": "03.3",
+      "level": 3,
+      "text": "Each update closes 20% of the gap to a fixed target. What fraction of the original gap remains after three updates?",
+      "form": "Composition"
+    },
+    "03.r8": {
+      "family": "03.3",
+      "level": 2,
+      "text": "Start at 2. Move 150% of the distance toward 6. Where are you now in relation to 6?",
+      "form": "Counterfactual"
+    },
+    "04.r1": {
+      "family": "04.3",
+      "level": 0,
+      "text": "During uniform exploration over all legal moves, can you pick the move with the highest score?",
+      "form": "Recall"
+    },
+    "04.r2": {
+      "family": "04.3",
+      "level": 1,
+      "text": "A player made the move you expected. How could you tell whether the player picked it on purpose or drew it at random?",
+      "form": "Paraphrase"
+    },
+    "04.r3": {
+      "family": "04.3",
+      "level": 2,
+      "text": "You play your favorite move on 70% of turns. Otherwise you draw from all three moves with equal chances. How often do you play your favorite in total?",
+      "form": "Application"
+    },
+    "04.r4": {
+      "family": "04.3",
+      "level": 3,
+      "text": "On 70% of turns you play your favorite. Otherwise you draw from all three moves with equal chances. You just played your favorite. What is the chance you drew it at random?",
+      "form": "Composition"
+    },
+    "04.r5": {
+      "family": "04.3",
+      "level": 2,
+      "text": "On 70% of turns you play your favorite. Otherwise you draw from the two other moves only. How often do you play your favorite in total?",
+      "form": "Counterfactual"
+    },
+    "04.r6": {
+      "family": "04.3",
+      "level": 2,
+      "text": "You either choose your favorite or flip a fair coin to pick between two moves. You play your favorite 95% of the time. How often do you flip the coin?",
+      "form": "Application"
+    },
+    "04.r7": {
+      "family": "04.3",
+      "level": 2,
+      "text": "Two of five moves tie for first. On 25% of turns you draw from all five with equal chances. Otherwise you pick a leader. How often do you play a move outside the top two?",
+      "form": "Composition"
+    },
+    "04.r8": {
+      "family": "04.3",
+      "level": 2,
+      "text": "On 20% of turns you draw from all moves with equal chances. Otherwise you play your favorite. How does its chance of selection change when the number of moves grows from two to four?",
+      "form": "Counterfactual"
+    },
+    "05.r1": {
+      "family": "05.1",
+      "level": 0,
+      "text": "Which count determines the weight of the latest payout in one machine’s average?",
+      "form": "Recall"
+    },
+    "05.r2": {
+      "family": "05.1",
+      "level": 1,
+      "text": "You play B between two turns on A. Should the play on B count when you calculate A’s average?",
+      "form": "Paraphrase"
+    },
+    "05.r3": {
+      "family": "05.1",
+      "level": 2,
+      "text": "After three plays, a machine has paid 5 points on average. It pays 9 next. What is the new average?",
+      "form": "Application"
+    },
+    "05.r4": {
+      "family": "05.1",
+      "level": 2,
+      "text": "A pays 2, B pays 100, then A pays 8. What count and average should you record for A?",
+      "form": "Composition"
+    },
+    "05.r5": {
+      "family": "05.1",
+      "level": 1,
+      "text": "You give a new machine a score of 20. After one play, you replace the score with the sample mean. How much weight does the starting score still have?",
+      "form": "Counterfactual"
+    },
+    "05.r6": {
+      "family": "05.1",
+      "level": 2,
+      "text": "A machine averages 4 after four plays and 5 after five plays. How much did it pay on the fifth play?",
+      "form": "Application"
+    },
+    "05.r7": {
+      "family": "05.1",
+      "level": 3,
+      "text": "A pays 0. You play B eight times. A then pays 10. A program updates A’s average by adding the prediction error divided by 10. How far off is the result?",
+      "form": "Composition"
+    },
+    "05.r8": {
+      "family": "05.1",
+      "level": 2,
+      "text": "Your estimate starts at 20. Instead of using the sample mean, you move 10% toward each payout. What is the estimate after a first payout of 0?",
+      "form": "Counterfactual"
+    },
+    "06.r1": {
+      "family": "06.5",
+      "level": 0,
+      "text": "A bandit program gives each machine a bonus of √(ln t / N) on turn t. What does N count?",
+      "form": "Recall"
+    },
+    "06.r2": {
+      "family": "06.5",
+      "level": 1,
+      "text": "You stop playing one machine after N plays. Its bonus is √(ln t / N) on turn t. What happens to its bonus as you play other machines?",
+      "form": "Paraphrase"
+    },
+    "06.r3": {
+      "family": "06.5",
+      "level": 2,
+      "text": "You have played A 25 times and B once. At the same turn t > 1, compare their bonuses of √(ln t / plays). How many times as large is B’s bonus?",
+      "form": "Application"
+    },
+    "06.r4": {
+      "family": "06.5",
+      "level": 2,
+      "text": "A averages 3 and gets a bonus of 0.2. B averages 2 and gets a bonus of 1.4. Which has the higher score after you add the bonuses?",
+      "form": "Composition"
+    },
+    "06.r5": {
+      "family": "06.5",
+      "level": 1,
+      "text": "The bonus on turn t is √(ln t / plays). What happens when you try to score a machine you have never played?",
+      "form": "Counterfactual"
+    },
+    "06.r6": {
+      "family": "06.5",
+      "level": 2,
+      "text": "Two machines have the same average. You played A 10 times and B 40 times. On turn t > 1, which scores higher under the rule average + √(ln t / plays)?",
+      "form": "Application"
+    },
+    "06.r7": {
+      "family": "06.5",
+      "level": 3,
+      "text": "Two machines have scores 4 + 0.1c and 3 + 0.6c. At what value of c do they tie?",
+      "form": "Composition"
+    },
+    "06.r8": {
+      "family": "06.5",
+      "level": 1,
+      "text": "You have tried every machine. You set all exploration bonuses to zero. Can a lower average win just because you played that machine fewer times?",
+      "form": "Counterfactual"
+    },
+    "07.r1": {
+      "family": "07.2",
+      "level": 0,
+      "text": "What happens to softmax probabilities if you add the same number to every score?",
+      "form": "Recall"
+    },
+    "07.r2": {
+      "family": "07.2",
+      "level": 1,
+      "text": "You use softmax to pick a move. Every score drops by 20 points. Is any move now less likely?",
+      "form": "Paraphrase"
+    },
+    "07.r3": {
+      "family": "07.2",
+      "level": 2,
+      "text": "Two moves have softmax scores 30 and 30 + ln 4. How likely are you to pick the second move?",
+      "form": "Application"
+    },
+    "07.r4": {
+      "family": "07.2",
+      "level": 2,
+      "text": "Two moves start with equal softmax scores. A pays 8 and B pays 0. You raise A’s score by ln 3. What is your expected reward now?",
+      "form": "Composition"
+    },
+    "07.r5": {
+      "family": "07.2",
+      "level": 1,
+      "text": "Two softmax scores differ. If you double both scores, do the probabilities stay the same?",
+      "form": "Counterfactual"
+    },
+    "07.r6": {
+      "family": "07.2",
+      "level": 2,
+      "text": "Your softmax scores are 1,000 and 1,001. What pair of scores gives the same probabilities but has a maximum of 0?",
+      "form": "Application"
+    },
+    "07.r7": {
+      "family": "07.2",
+      "level": 3,
+      "text": "Softmax gives one move a probability of ¼. You add ln 3 to that move’s score alone. What is its new probability?",
+      "form": "Composition"
+    },
+    "07.r8": {
+      "family": "07.2",
+      "level": 2,
+      "text": "You set the scores of all four moves to zero. What probability does softmax give each move?",
+      "form": "Counterfactual"
+    },
+    "08.r1": {
+      "family": "08.3",
+      "level": 0,
+      "text": "To find the value of seeing a signal before you choose, which two expected rewards do you compare?",
+      "form": "Recall"
+    },
+    "08.r2": {
+      "family": "08.3",
+      "level": 1,
+      "text": "The same machine pays the most on average for every color of a light. Can seeing the color improve your best expected reward?",
+      "form": "Paraphrase"
+    },
+    "08.r3": {
+      "family": "08.3",
+      "level": 2,
+      "text": "A light marks the winning door. Either door is equally likely to win. A correct choice pays 10 and a miss pays 0. How much is seeing the light worth?",
+      "form": "Application"
+    },
+    "08.r4": {
+      "family": "08.3",
+      "level": 2,
+      "text": "A fair coin picks the winning door. A light points to it 75% of the time. You earn 8 for a win and 0 for a loss. What fee for seeing the light would let you break even against guessing?",
+      "form": "Composition"
+    },
+    "08.r5": {
+      "family": "08.3",
+      "level": 1,
+      "text": "A light tells you the right move after you make your final choice. How much would you pay for that information to help with this choice?",
+      "form": "Counterfactual"
+    },
+    "08.r6": {
+      "family": "08.3",
+      "level": 2,
+      "text": "A red or blue light comes on with equal chances. A always pays 4. B pays 6 on red and 0 on blue. How much more can you earn on average if you see the color first?",
+      "form": "Application"
+    },
+    "08.r7": {
+      "family": "08.3",
+      "level": 3,
+      "text": "Red wins 90% of rounds. Blue wins the rest. A light shows the winning color 80% of the time for either color. A correct pick pays 10 and a miss pays 0. What is seeing the light worth if you can ignore it?",
+      "form": "Composition"
+    },
+    "08.r8": {
+      "family": "08.3",
+      "level": 2,
+      "text": "One of two doors hides a prize worth 1 point. A light always marks the wrong door. You know the rule. How many points can you earn per round?",
+      "form": "Counterfactual"
+    },
+    "09.r1": {
+      "family": "09.3",
+      "level": 0,
+      "text": "You know how often a player picked the best machine. What does that number tell you about the cost of the other choices?",
+      "form": "Recall"
+    },
+    "09.r2": {
+      "family": "09.3",
+      "level": 1,
+      "text": "Can I make fewer mistakes than you on the same machines but lose more points on average?",
+      "form": "Paraphrase"
+    },
+    "09.r3": {
+      "family": "09.3",
+      "level": 2,
+      "text": "You make two mistakes that cost 3 points each. I make one that costs 9. Who loses fewer points, and by how many?",
+      "form": "Application"
+    },
+    "09.r4": {
+      "family": "09.3",
+      "level": 2,
+      "text": "Three machines pay 6, 5 and 0 on average. You always pick the middle one. I pick the best 75% of the time and the worst otherwise. Who earns more on average?",
+      "form": "Composition"
+    },
+    "09.r5": {
+      "family": "09.3",
+      "level": 1,
+      "text": "Every move except the best has the same expected reward. Can you lower your expected reward by picking the best move more often?",
+      "form": "Counterfactual"
+    },
+    "09.r6": {
+      "family": "09.3",
+      "level": 2,
+      "text": "You pick the better of two machines 90% of the time. The other pays 8 points less on average. How many points per turn do you give up on average?",
+      "form": "Application"
+    },
+    "09.r7": {
+      "family": "09.3",
+      "level": 3,
+      "text": "A always pays 7. B pays 10 with probability p and 0 otherwise. At what p do the two machines tie on average, and which then pays 10 more often?",
+      "form": "Composition"
+    },
+    "09.r8": {
+      "family": "09.3",
+      "level": 2,
+      "text": "You used to lose 5 points twice every ten rounds. Now you lose 12 points once every ten rounds. How has your average loss per round changed?",
+      "form": "Counterfactual"
+    },
+    "10.r1": {
+      "family": "10.5",
+      "level": 0,
+      "text": "If a state is Markov and you know the action, what can you predict without knowing the past?",
+      "form": "Recall"
+    },
+    "10.r2": {
+      "family": "10.5",
+      "level": 1,
+      "text": "In a Markov process, must the same move from the same state give the same result every time?",
+      "form": "Paraphrase"
+    },
+    "10.r3": {
+      "family": "10.5",
+      "level": 2,
+      "text": "A door looks the same after a red or blue flash. Pushing always works after red and never after blue. Is the current view enough to predict what happens when you push?",
+      "form": "Application"
+    },
+    "10.r4": {
+      "family": "10.5",
+      "level": 3,
+      "text": "After red, a move pays 0. After blue, it pays 1 or −1 with equal chances. The current display and next state never change. Is the display Markov?",
+      "form": "Composition"
+    },
+    "10.r5": {
+      "family": "10.5",
+      "level": 2,
+      "text": "The last flash of a light is the only missing fact that affects whether a door opens. If you add its color to the state, do you still need the earlier flashes?",
+      "form": "Counterfactual"
+    },
+    "10.r6": {
+      "family": "10.5",
+      "level": 2,
+      "text": "You enter the same room by two routes. You make the same move twice and get different rewards. Is that enough evidence to reject the Markov property?",
+      "form": "Application"
+    },
+    "10.r7": {
+      "family": "10.5",
+      "level": 3,
+      "text": "A light affects which button you press. Each button’s chance of success stays fixed. Overall success varies with the light. Once you know the button, do you need the light to predict success?",
+      "form": "Composition"
+    },
+    "10.r8": {
+      "family": "10.5",
+      "level": 1,
+      "text": "You know the state and the action. An earlier signal changes neither the next state nor the reward probabilities. Do you need to store that signal for this prediction?",
+      "form": "Counterfactual"
+    },
+    "11.r1": {
+      "family": "11.7",
+      "level": 0,
+      "text": "For bounded X and Y, does E[X + Y] = E[X] + E[Y] require independence?",
+      "form": "Recall"
+    },
+    "11.r2": {
+      "family": "11.7",
+      "level": 1,
+      "text": "You know the average of each of two payments. Is that enough to find the average total?",
+      "form": "Paraphrase"
+    },
+    "11.r3": {
+      "family": "11.7",
+      "level": 2,
+      "text": "A move earns 3 points on average. The next state is worth 8 on average. What is the expected return at a discount of ¼?",
+      "form": "Application"
+    },
+    "11.r4": {
+      "family": "11.7",
+      "level": 2,
+      "text": "Flip a fair coin. Heads costs 2 points and leads to a state worth 4. Tails earns 2 and leads to a state worth 0. At a discount of ½, what are the expected return and the chance of a loss?",
+      "form": "Composition"
+    },
+    "11.r5": {
+      "family": "11.7",
+      "level": 2,
+      "text": "Flip a fair coin. Heads costs 2 points and leads to a state worth 0. Tails earns 2 and leads to a state worth 4. At a discount of ½, how likely is a loss?",
+      "form": "Counterfactual"
+    },
+    "11.r6": {
+      "family": "11.7",
+      "level": 2,
+      "text": "One move pays −4 or 6 with equal chances. The other always pays 1. How do they compare on average reward and chance of a loss?",
+      "form": "Application"
+    },
+    "11.r7": {
+      "family": "11.7",
+      "level": 3,
+      "text": "You get two payments. Each is equally likely to be −1 or 1. You do not know how the payments depend on each other. How high can the chance of a negative total be?",
+      "form": "Composition"
+    },
+    "11.r8": {
+      "family": "11.7",
+      "level": 3,
+      "text": "Two independent payments each give −1 or 1 with equal chances. How likely is a negative total?",
+      "form": "Counterfactual"
+    },
+    "12.r1": {
+      "family": "12.6",
+      "level": 0,
+      "text": "An episode lasts T steps. You add a bonus c per step. With no discount, how much does the total reward change?",
+      "form": "Recall"
+    },
+    "12.r2": {
+      "family": "12.6",
+      "level": 1,
+      "text": "If every step earns an extra dollar, does every trip earn the same extra amount?",
+      "form": "Paraphrase"
+    },
+    "12.r3": {
+      "family": "12.6",
+      "level": 2,
+      "text": "One route pays 5 once. Another pays 0, then 4. Add 2 to every payment and use no discount. Which route pays more?",
+      "form": "Application"
+    },
+    "12.r4": {
+      "family": "12.6",
+      "level": 2,
+      "text": "A one-step trip pays 7. A four-step trip pays 1 in total. With no discount, what bonus per step would make the trips tie?",
+      "form": "Composition"
+    },
+    "12.r5": {
+      "family": "12.6",
+      "level": 1,
+      "text": "Every episode lasts ten steps. Can a fixed bonus per step change which episode earns the most if there is no discount?",
+      "form": "Counterfactual"
+    },
+    "12.r6": {
+      "family": "12.6",
+      "level": 2,
+      "text": "A trip takes three steps and pays 6 points in total. There is no discount. How much do you keep after a fee of 1 point per step?",
+      "form": "Application"
+    },
+    "12.r7": {
+      "family": "12.6",
+      "level": 3,
+      "text": "One route pays 3 once. Another pays 0, then 4. At a discount of ½, what bonus per step makes the routes tie?",
+      "form": "Composition"
+    },
+    "12.r8": {
+      "family": "12.6",
+      "level": 2,
+      "text": "Every successful trip earns one extra payment of 5 at the exit. With no discount, can the bonus reverse the ranking of two successful trips?",
+      "form": "Counterfactual"
+    },
+    "13.r1": {
+      "family": "13.7",
+      "level": 0,
+      "text": "If a recording stops, what do you know about whether the task ended?",
+      "form": "Recall"
+    },
+    "13.r2": {
+      "family": "13.7",
+      "level": 1,
+      "text": "The last reward in a recording is zero. The game continues. Must the later rewards also be zero?",
+      "form": "Paraphrase"
+    },
+    "13.r3": {
+      "family": "13.7",
+      "level": 2,
+      "text": "You record only the first reward. Later rewards range from 0 to 1. At a discount of ½, how much can they add to the starting return at most?",
+      "form": "Application"
+    },
+    "13.r4": {
+      "family": "13.7",
+      "level": 2,
+      "text": "The first two rewards are 2 each. All later rewards range from 0 to 1. At a discount of ½, what range of starting returns is possible?",
+      "form": "Composition"
+    },
+    "13.r5": {
+      "family": "13.7",
+      "level": 1,
+      "text": "The game ends just as you record the final reward. How much of the return is missing?",
+      "form": "Counterfactual"
+    },
+    "13.r6": {
+      "family": "13.7",
+      "level": 2,
+      "text": "A game pays 4 now and 2 on the next turn, then ends. The discount factor is ¼. How much return do you miss if you stop recording after the first payment?",
+      "form": "Application"
+    },
+    "13.r7": {
+      "family": "13.7",
+      "level": 3,
+      "text": "A earns 0.8 more than B on the first turn. Later rewards range from 0 to 1. The discount factor is ½. How far ahead of A could B finish?",
+      "form": "Composition"
+    },
+    "13.r8": {
+      "family": "13.7",
+      "level": 1,
+      "text": "The discount factor is zero. You recorded the first reward. Can any missing reward change the starting return?",
+      "form": "Counterfactual"
+    },
+    "14.r1": {
+      "family": "14.3",
+      "level": 0,
+      "text": "Which weights do you use to calculate a policy’s state value from its action values?",
+      "form": "Recall"
+    },
+    "14.r2": {
+      "family": "14.3",
+      "level": 1,
+      "text": "A player sometimes picks a move worth less than the best. Can the player still expect the full value of the best move?",
+      "form": "Paraphrase"
+    },
+    "14.r3": {
+      "family": "14.3",
+      "level": 2,
+      "text": "A is worth 2 and B is worth 10. A player picks B one quarter of the time and A otherwise. What is the state value for this player?",
+      "form": "Application"
+    },
+    "14.r4": {
+      "family": "14.3",
+      "level": 2,
+      "text": "A and B are the only moves. Their action values are 3 and 9. The state value is 7. How often does the player choose B?",
+      "form": "Composition"
+    },
+    "14.r5": {
+      "family": "14.3",
+      "level": 1,
+      "text": "A player normally picks A only 10% of the time. You make the player start with A, then let the player choose freely. Which value describes the expected return now?",
+      "form": "Counterfactual"
+    },
+    "14.r6": {
+      "family": "14.3",
+      "level": 2,
+      "text": "Every move has an action value of 6 under a policy. What is the state value under that policy?",
+      "form": "Application"
+    },
+    "14.r7": {
+      "family": "14.3",
+      "level": 3,
+      "text": "Three moves have values 1, 5 and 9. The state value is 5. Can you find two policies that give the first move different probabilities but keep that state value?",
+      "form": "Composition"
+    },
+    "14.r8": {
+      "family": "14.3",
+      "level": 2,
+      "text": "Two moves have values 4 and 8. Replace a fair coin toss with a rule that picks the second move on the first turn. Keep the later policy fixed. How much does the expected return change?",
+      "form": "Counterfactual"
+    },
+    "15.r1": {
+      "family": "15.6",
+      "level": 0,
+      "text": "In a one-step Bellman equation, what do you discount: the immediate reward or the next state’s value?",
+      "form": "Recall"
+    },
+    "15.r2": {
+      "family": "15.6",
+      "level": 1,
+      "text": "You use the true values of all later states and the same policy throughout. Can an exact one-step prediction disagree with the true value of the starting state?",
+      "form": "Paraphrase"
+    },
+    "15.r3": {
+      "family": "15.6",
+      "level": 2,
+      "text": "A game pays 2 points every turn and returns to the same state forever. What is the state worth at a discount of ½?",
+      "form": "Application"
+    },
+    "15.r4": {
+      "family": "15.6",
+      "level": 2,
+      "text": "Flip a fair coin on each visit to a state. Heads pays 2 and ends the game. Tails pays 0 and returns you to that state. What is the state worth at a discount of ½?",
+      "form": "Composition"
+    },
+    "15.r5": {
+      "family": "15.6",
+      "level": 2,
+      "text": "A game used to pay 2 points every turn. Now it ends after the first payment of 2. What is the starting value at a discount of ½?",
+      "form": "Counterfactual"
+    },
+    "15.r6": {
+      "family": "15.6",
+      "level": 2,
+      "text": "A state pays 1 and repeats. You estimate its value at 6. At a discount of ½, what is the one-step prediction minus your estimate?",
+      "form": "Application"
+    },
+    "15.r7": {
+      "family": "15.6",
+      "level": 3,
+      "text": "A state repeats forever. At a discount of 0.9, your one-step prediction exceeds your estimate by 0.4. How far above or below your estimate is the true value?",
+      "form": "Composition"
+    },
+    "15.r8": {
+      "family": "15.6",
+      "level": 1,
+      "text": "Your value estimate agrees with a one-step calculation, but you used the wrong policy. Does that check establish the value for the intended policy?",
+      "form": "Counterfactual"
+    },
+    "16.r1": {
+      "family": "16.3",
+      "level": 0,
+      "text": "How do you find the optimal state value from the optimal action values?",
+      "form": "Recall"
+    },
+    "16.r2": {
+      "family": "16.3",
+      "level": 1,
+      "text": "Can two moves from the same position both be optimal?",
+      "form": "Paraphrase"
+    },
+    "16.r3": {
+      "family": "16.3",
+      "level": 2,
+      "text": "Moves A, B and C have optimal action values of 1, 5 and 5. Which moves can an optimal player choose?",
+      "form": "Application"
+    },
+    "16.r4": {
+      "family": "16.3",
+      "level": 2,
+      "text": "One move is worth 2 and the other is worth 6. A player picks the worse move one quarter of the time. How much does that cost per turn on average?",
+      "form": "Composition"
+    },
+    "16.r5": {
+      "family": "16.3",
+      "level": 1,
+      "text": "Only one move has the highest value. You ban it and leave the other values unchanged. Can you still reach the old maximum?",
+      "form": "Counterfactual"
+    },
+    "16.r6": {
+      "family": "16.3",
+      "level": 2,
+      "text": "Two moves each have an expected return of 7. How much do you give up by flipping a fair coin instead of always taking the first move?",
+      "form": "Application"
+    },
+    "16.r7": {
+      "family": "16.3",
+      "level": 3,
+      "text": "You can take 4 for sure or flip a fair coin for 0 or 6. How much more could you earn on average if you saw the coin toss before choosing?",
+      "form": "Composition"
+    },
+    "16.r8": {
+      "family": "16.3",
+      "level": 2,
+      "text": "Three moves are worth 8, 8 and 6. You ban one of the moves worth 8. What happens to the highest return you can expect?",
+      "form": "Counterfactual"
+    }
+  }
+};
+const $=id=>document.getElementById(id),esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;');
+// Keep each question as one plain string in the index and in exports.
+function promptText(text) {
+  const end = text.indexOf('?') + 1;
+  const start = Math.max(0, text.lastIndexOf('. ', end) + 1);
+  const before = text.slice(0, start);
+  const ask = text.slice(start, end).trim();
+  const after = text.slice(end).trim();
+  const facts = before.split(/(?<=\.) /);
+  const setup = facts.length < 3 ? esc(before) :
+    facts.map(fact=>`<span class="fact">${esc(fact)}</span>`).join(' ');
+  return (before ? `<span class="setup">${setup}</span> ` : '') +
+    `<strong class="ask">${esc(ask)}</strong>` +
+    (after ? ` <span class="follow">${esc(after)}</span>` : '');
+}
+
+const reserve=!!qsets['01R'], keys=Object.keys(cells).sort(), start=reserve?'R':'A';
+const places=new Map();
+$('actions').innerHTML=reserve?'<a href="index.html">Practice qsets</a>':'<a href="reserve.html">Other ways to ask</a><button id="paper">Print editions</button>';
+if(!reserve)$('paper').onclick=()=>$('edition').hidden=!$('edition').hidden;
+for(const k of keys){
+ const group=({'01':'Interaction','04':'Bandits','10':'Sequential decisions'})[k];
+ if(group)$('rail').insertAdjacentHTML('beforeend',`<h3>${group}</h3>`);
+ $('rail').insertAdjacentHTML('beforeend',`<a href="#${k}"><b>${k}</b>${cells[k].title}</a>`);
+ $('mobile').add(new Option(`${k}  ${cells[k].title}`,k));
+}
+function display(){
+ const [token,step,otherForm]=location.hash.slice(1).split('/'), k=cells[token.slice(0,2)]?token.slice(0,2):'01', c=cells[k];
+ const code=qsets[token]?token:k+start, focus=questions[token]?token:null;
+ const ids=focus?[focus]:qsets[code], i=keys.indexOf(k);
+ const position=Number(step), single=!focus&&Number.isInteger(position)&&position>0&&position<=ids.length;
+ document.body.classList.toggle('reading',single);
+ $('mobile').value=k;
+ $('rail').querySelectorAll('a').forEach(a=>a.classList.toggle('active',a.hash==='#'+k));
+ $('mark').textContent=`RL  /  ${focus||'qset '+code}  ·  ${focus?'Focus':single?`${position} of ${ids.length}`:`${ids.length} questions`}`;
+ $('heading').textContent=single||reserve?titles[code]:c.title;
+ document.title=`${focus||code} · ${$('heading').textContent}`;
+ const nav=(id,label)=>`<a class="${!focus&&code===id?'active':''}" href="#${id}" title="${titles[id]||label}">${label}</a>`;
+ $('choose').replaceChildren();
+ for(const [id,members] of Object.entries(qsets)){
+  if(id.startsWith(k))$('choose').add(new Option(`${id} · ${titles[id]} (${members.length})`,id));
+ }
+ $('choose').value=code;
+ $('choose').hidden=reserve;
+ if(single)places.set(code,{position,hash:location.hash});
+ const place=places.get(code);
+ $('begin').href=place?.hash||'#'+code+'/1';
+ $('begin').textContent=place?`Resume · ${place.position} of ${ids.length}`:'One at a time';
+ $('menu').hidden=!!focus;
+ const alternate=id=>id===questions[id].family?id+'b':questions[id].family;
+ function row(id,j){
+  const q=questions[id],other=alternate(id);
+  const view=focus?'#'+other:`#${code}/${j+1}${single&&otherForm==='alt'?'':'/alt'}`;
+  const form=reserve?`<span class="minor">${q.form}</span>`:
+   `<a class="minor" href="${view}">${single&&otherForm==='alt'?'Original wording':'Another wording'} · L${questions[other].level}</a>`;
+  const read=single||focus?'':`<a class="minor" href="#${code}/${j+1}">Focus here</a>`;
+  return `<article class="question"><div><a class="id" href="#${id}" aria-label="Qsets for ${id}">${id}</a><br><b title="${levels[q.level]}">L${q.level}</b></div><div><p>${promptText(q.text)}</p>${form}${read}</div></article>`;
+ }
+ if(single){
+  const id=ids[position-1];
+  $('panel').innerHTML=row(!reserve&&otherForm==='alt'?alternate(id):id,position-1);
+  $('foot').innerHTML=`<a class="btn" href="#${code}">All ${ids.length}</a>
+   <span id="position">${position} / ${ids.length}</span>
+   <nav aria-label="Questions">${position>1?nav(`${code}/${position-1}`,'← Previous'):''}
+   <a class="btn next" href="#${position<ids.length?code+'/'+(position+1):code}">${position<ids.length?'Next →':'Back to qset'}</a></nav>`;
+ }else if(focus){
+  const memberships=Object.keys(qsets).filter(b=>qsets[b].includes(focus));
+  $('panel').innerHTML=`<h2>${levels[questions[focus].level]}</h2>`+row(focus,0)+
+    '<nav aria-label="Related qsets">'+memberships.map(b=>nav(b,'qset '+b+' · '+titles[b])).join('')+'</nav>';
+ }else if(code.endsWith('C')){
+  $('panel').innerHTML=c.halves.map((title,j)=>`<h2>${title}</h2>`+ids.slice(4*j,4*j+4).map((id,n)=>row(id,4*j+n)).join('')).join('');
+ }else{
+  $('panel').innerHTML=(reserve?'':`<h2 class="printTitle">${titles[code]}</h2>`)+ids.map(row).join('');
+ }
+ const [x,y,z,d]=c.nodes,arrow='<span>— ? →</span>';
+ const related=c.nodes.filter(t=>shared[t]).map(t=>`<p>${t}　${shared[t].filter(n=>n!==k).map(n=>`<a href="#${n}">${n} · ${cells[n].title}</a>`).join(' / ')}</p>`).join('');
+ $('links').innerHTML=(reserve?'':`<details><summary>Connections · ${c.place}</summary>
+ <div class="side"><div class="k">Reconstruct the relations</div><div class="path">${x}${arrow}${y}${arrow}${z}<br>${x}${arrow}${z}<br>${x}${arrow}${d}</div>
+ <small>${c.themes.join('<br>')}</small></div>${related}</details>`)
+ +`<details><summary>Levels</summary><p>${levels.map((name,n)=>`L${n} · ${name}`).join('　')}</p></details>`;
+ if(!single)$('foot').innerHTML=[i-1,i+1].map(j=>keys[j]?`<a href="#${keys[j]}">${j<i?'← ':''}${keys[j]} · ${cells[keys[j]].title}${j>i?' →':''}</a>`:'<span></span>').join('');
+ if(!reserve)$('actions').querySelector('a').href='reserve.html#'+k;
+ else $('actions').querySelector('a').href='index.html#'+k;
+ window.scrollTo(0,0);
+ if(single)$('heading').focus({preventScroll:true});
+}
+$('mobile').onchange=e=>location.hash=e.target.value;
+$('choose').onchange=e=>location.hash=e.target.value;
+window.onhashchange=display;display();
+</script></html>

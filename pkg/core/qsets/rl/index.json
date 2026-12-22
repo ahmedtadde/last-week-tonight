@@ -1,0 +1,3575 @@
+{
+  "version": "0.4",
+  "families": {
+    "Q059": "01.1",
+    "Q060": "01.2",
+    "Q061": "01.3",
+    "Q062": "01.4",
+    "Q063": "01.5",
+    "Q064": "01.6",
+    "Q065": "01.7",
+    "Q066": "01.8",
+    "Q067": "02.1",
+    "Q068": "02.2",
+    "Q069": "02.3",
+    "Q070": "02.4",
+    "Q071": "02.5",
+    "Q072": "02.6",
+    "Q073": "02.7",
+    "Q074": "02.8",
+    "Q075": "03.1",
+    "Q076": "03.2",
+    "Q077": "03.3",
+    "Q078": "03.4",
+    "Q079": "03.5",
+    "Q080": "03.6",
+    "Q081": "03.7",
+    "Q082": "03.8",
+    "Q083": "04.1",
+    "Q084": "04.2",
+    "Q085": "04.3",
+    "Q086": "04.4",
+    "Q087": "04.5",
+    "Q088": "04.6",
+    "Q089": "04.7",
+    "Q090": "04.8",
+    "Q091": "05.1",
+    "Q092": "05.2",
+    "Q093": "05.3",
+    "Q094": "05.4",
+    "Q095": "05.5",
+    "Q096": "05.6",
+    "Q097": "05.7",
+    "Q098": "05.8",
+    "Q099": "06.1",
+    "Q100": "06.2",
+    "Q101": "06.3",
+    "Q102": "06.4",
+    "Q103": "06.5",
+    "Q104": "06.6",
+    "Q105": "06.7",
+    "Q106": "06.8",
+    "Q107": "07.1",
+    "Q108": "07.2",
+    "Q109": "07.3",
+    "Q110": "07.4",
+    "Q111": "07.5",
+    "Q112": "07.6",
+    "Q113": "07.7",
+    "Q114": "07.8",
+    "Q115": "08.1",
+    "Q116": "08.2",
+    "Q117": "08.3",
+    "Q118": "08.4",
+    "Q119": "08.5",
+    "Q120": "08.6",
+    "Q121": "08.7",
+    "Q122": "08.8",
+    "Q123": "09.1",
+    "Q124": "09.2",
+    "Q125": "09.3",
+    "Q126": "09.4",
+    "Q127": "09.5",
+    "Q128": "09.6",
+    "Q129": "09.7",
+    "Q130": "09.8",
+    "Q131": "10.1",
+    "Q132": "10.2",
+    "Q133": "10.3",
+    "Q134": "10.4",
+    "Q135": "10.5",
+    "Q136": "10.6",
+    "Q137": "10.7",
+    "Q138": "10.8",
+    "Q139": "11.1",
+    "Q140": "11.2",
+    "Q141": "11.3",
+    "Q142": "11.4",
+    "Q143": "11.5",
+    "Q144": "11.6",
+    "Q145": "11.7",
+    "Q146": "11.8",
+    "Q147": "12.1",
+    "Q148": "12.2",
+    "Q149": "12.3",
+    "Q150": "12.4",
+    "Q151": "12.5",
+    "Q152": "12.6",
+    "Q153": "12.7",
+    "Q154": "12.8",
+    "Q155": "13.1",
+    "Q156": "13.2",
+    "Q157": "13.3",
+    "Q158": "13.4",
+    "Q159": "13.5",
+    "Q160": "13.6",
+    "Q161": "13.7",
+    "Q162": "13.8",
+    "Q163": "14.1",
+    "Q164": "14.2",
+    "Q165": "14.3",
+    "Q166": "14.4",
+    "Q167": "14.5",
+    "Q168": "14.6",
+    "Q169": "14.7",
+    "Q170": "14.8",
+    "Q171": "15.1",
+    "Q172": "15.2",
+    "Q173": "15.3",
+    "Q174": "15.4",
+    "Q175": "15.5",
+    "Q176": "15.6",
+    "Q177": "15.7",
+    "Q178": "15.8",
+    "Q179": "16.1",
+    "Q180": "16.2",
+    "Q181": "16.3",
+    "Q182": "16.4",
+    "Q183": "16.5",
+    "Q184": "16.6",
+    "Q185": "16.7",
+    "Q186": "16.8"
+  },
+  "qsets": {
+    "01A": {
+      "title": "What can a score tell you?",
+      "members": [
+        {
+          "question": "Q059",
+          "wording": "01.1b",
+          "level": 1
+        },
+        {
+          "question": "Q061",
+          "wording": "01.3",
+          "level": 2
+        },
+        {
+          "question": "Q060",
+          "wording": "01.2",
+          "level": 1
+        },
+        {
+          "question": "Q062",
+          "wording": "01.4b",
+          "level": 1
+        }
+      ]
+    },
+    "01B": {
+      "title": "Choosing what to try",
+      "members": [
+        {
+          "question": "Q063",
+          "wording": "01.5",
+          "level": 1
+        },
+        {
+          "question": "Q064",
+          "wording": "01.6",
+          "level": 2
+        },
+        {
+          "question": "Q065",
+          "wording": "01.7b",
+          "level": 1
+        },
+        {
+          "question": "Q066",
+          "wording": "01.8b",
+          "level": 3
+        }
+      ]
+    },
+    "01C": {
+      "title": "Learning from experience",
+      "members": [
+        {
+          "question": "Q059",
+          "wording": "01.1b",
+          "level": 1
+        },
+        {
+          "question": "Q061",
+          "wording": "01.3",
+          "level": 2
+        },
+        {
+          "question": "Q060",
+          "wording": "01.2",
+          "level": 1
+        },
+        {
+          "question": "Q062",
+          "wording": "01.4b",
+          "level": 1
+        },
+        {
+          "question": "Q063",
+          "wording": "01.5",
+          "level": 1
+        },
+        {
+          "question": "Q064",
+          "wording": "01.6",
+          "level": 2
+        },
+        {
+          "question": "Q065",
+          "wording": "01.7b",
+          "level": 1
+        },
+        {
+          "question": "Q066",
+          "wording": "01.8b",
+          "level": 3
+        }
+      ]
+    },
+    "01D": {
+      "title": "A score or a suggestion?",
+      "members": [
+        {
+          "question": "Q059",
+          "wording": "01.1",
+          "level": 0
+        },
+        {
+          "question": "Q064",
+          "wording": "01.6b",
+          "level": 2
+        }
+      ]
+    },
+    "01E": {
+      "title": "When a prediction guides a decision",
+      "members": [
+        {
+          "question": "Q060",
+          "wording": "01.2b",
+          "level": 2
+        },
+        {
+          "question": "Q062",
+          "wording": "01.4",
+          "level": 3
+        }
+      ]
+    },
+    "01F": {
+      "title": "Knowing the rules and choosing a move",
+      "members": [
+        {
+          "question": "Q061",
+          "wording": "01.3b",
+          "level": 3
+        },
+        {
+          "question": "Q063",
+          "wording": "01.5b",
+          "level": 1
+        }
+      ]
+    },
+    "01G": {
+      "title": "What counts as practice?",
+      "members": [
+        {
+          "question": "Q065",
+          "wording": "01.7",
+          "level": 3
+        },
+        {
+          "question": "Q066",
+          "wording": "01.8",
+          "level": 4
+        }
+      ]
+    },
+    "01H": {
+      "title": "Immediate feedback versus the objective",
+      "members": [
+        {
+          "question": "Q061",
+          "wording": "01.3",
+          "level": 2
+        },
+        {
+          "question": "Q148",
+          "wording": "12.2",
+          "level": 1
+        }
+      ]
+    },
+    "02A": {
+      "title": "What does the player know?",
+      "members": [
+        {
+          "question": "Q067",
+          "wording": "02.1",
+          "level": 0
+        },
+        {
+          "question": "Q069",
+          "wording": "02.3",
+          "level": 2
+        },
+        {
+          "question": "Q071",
+          "wording": "02.5",
+          "level": 1
+        },
+        {
+          "question": "Q073",
+          "wording": "02.7b",
+          "level": 1
+        }
+      ]
+    },
+    "02B": {
+      "title": "Does the player use the map?",
+      "members": [
+        {
+          "question": "Q068",
+          "wording": "02.2",
+          "level": 1
+        },
+        {
+          "question": "Q072",
+          "wording": "02.6",
+          "level": 2
+        },
+        {
+          "question": "Q070",
+          "wording": "02.4",
+          "level": 3
+        },
+        {
+          "question": "Q074",
+          "wording": "02.8",
+          "level": 4
+        }
+      ]
+    },
+    "02C": {
+      "title": "Policy, value and model",
+      "members": [
+        {
+          "question": "Q067",
+          "wording": "02.1",
+          "level": 0
+        },
+        {
+          "question": "Q069",
+          "wording": "02.3",
+          "level": 2
+        },
+        {
+          "question": "Q071",
+          "wording": "02.5",
+          "level": 1
+        },
+        {
+          "question": "Q073",
+          "wording": "02.7b",
+          "level": 1
+        },
+        {
+          "question": "Q068",
+          "wording": "02.2",
+          "level": 1
+        },
+        {
+          "question": "Q072",
+          "wording": "02.6",
+          "level": 2
+        },
+        {
+          "question": "Q070",
+          "wording": "02.4",
+          "level": 3
+        },
+        {
+          "question": "Q074",
+          "wording": "02.8",
+          "level": 4
+        }
+      ]
+    },
+    "02D": {
+      "title": "Two kinds of probability",
+      "members": [
+        {
+          "question": "Q067",
+          "wording": "02.1b",
+          "level": 1
+        },
+        {
+          "question": "Q069",
+          "wording": "02.3b",
+          "level": 2
+        }
+      ]
+    },
+    "02E": {
+      "title": "What happens after you enter?",
+      "members": [
+        {
+          "question": "Q068",
+          "wording": "02.2b",
+          "level": 2
+        },
+        {
+          "question": "Q072",
+          "wording": "02.6b",
+          "level": 3
+        }
+      ]
+    },
+    "02F": {
+      "title": "Does the robot need its map?",
+      "members": [
+        {
+          "question": "Q070",
+          "wording": "02.4b",
+          "level": 3
+        },
+        {
+          "question": "Q071",
+          "wording": "02.5b",
+          "level": 0
+        }
+      ]
+    },
+    "02G": {
+      "title": "Looking ahead",
+      "members": [
+        {
+          "question": "Q073",
+          "wording": "02.7",
+          "level": 3
+        },
+        {
+          "question": "Q074",
+          "wording": "02.8b",
+          "level": 3
+        }
+      ]
+    },
+    "02H": {
+      "title": "What changing the player changes",
+      "members": [
+        {
+          "question": "Q072",
+          "wording": "02.6",
+          "level": 2
+        },
+        {
+          "question": "Q165",
+          "wording": "14.3",
+          "level": 2
+        }
+      ]
+    },
+    "03A": {
+      "title": "Which moves count?",
+      "members": [
+        {
+          "question": "Q075",
+          "wording": "03.1b",
+          "level": 1
+        },
+        {
+          "question": "Q076",
+          "wording": "03.2",
+          "level": 1
+        },
+        {
+          "question": "Q077",
+          "wording": "03.3",
+          "level": 2
+        },
+        {
+          "question": "Q078",
+          "wording": "03.4b",
+          "level": 2
+        }
+      ]
+    },
+    "03B": {
+      "title": "The board and the opponent",
+      "members": [
+        {
+          "question": "Q080",
+          "wording": "03.6",
+          "level": 2
+        },
+        {
+          "question": "Q081",
+          "wording": "03.7",
+          "level": 3
+        },
+        {
+          "question": "Q079",
+          "wording": "03.5b",
+          "level": 2
+        },
+        {
+          "question": "Q082",
+          "wording": "03.8b",
+          "level": 3
+        }
+      ]
+    },
+    "03C": {
+      "title": "Learning during a game",
+      "members": [
+        {
+          "question": "Q075",
+          "wording": "03.1b",
+          "level": 1
+        },
+        {
+          "question": "Q076",
+          "wording": "03.2",
+          "level": 1
+        },
+        {
+          "question": "Q077",
+          "wording": "03.3",
+          "level": 2
+        },
+        {
+          "question": "Q078",
+          "wording": "03.4b",
+          "level": 2
+        },
+        {
+          "question": "Q080",
+          "wording": "03.6",
+          "level": 2
+        },
+        {
+          "question": "Q081",
+          "wording": "03.7",
+          "level": 3
+        },
+        {
+          "question": "Q079",
+          "wording": "03.5b",
+          "level": 2
+        },
+        {
+          "question": "Q082",
+          "wording": "03.8b",
+          "level": 3
+        }
+      ]
+    },
+    "03D": {
+      "title": "Which games did you count?",
+      "members": [
+        {
+          "question": "Q075",
+          "wording": "03.1",
+          "level": 0
+        },
+        {
+          "question": "Q078",
+          "wording": "03.4",
+          "level": 3
+        }
+      ]
+    },
+    "03E": {
+      "title": "Using a later estimate",
+      "members": [
+        {
+          "question": "Q076",
+          "wording": "03.2b",
+          "level": 1
+        },
+        {
+          "question": "Q077",
+          "wording": "03.3b",
+          "level": 2
+        }
+      ]
+    },
+    "03F": {
+      "title": "Does the board’s position matter?",
+      "members": [
+        {
+          "question": "Q080",
+          "wording": "03.6b",
+          "level": 1
+        },
+        {
+          "question": "Q081",
+          "wording": "03.7b",
+          "level": 3
+        }
+      ]
+    },
+    "03G": {
+      "title": "Progress against whom?",
+      "members": [
+        {
+          "question": "Q079",
+          "wording": "03.5",
+          "level": 1
+        },
+        {
+          "question": "Q082",
+          "wording": "03.8",
+          "level": 4
+        }
+      ]
+    },
+    "03H": {
+      "title": "Same update shape, different target",
+      "members": [
+        {
+          "question": "Q077",
+          "wording": "03.3",
+          "level": 2
+        },
+        {
+          "question": "Q093",
+          "wording": "05.3",
+          "level": 2
+        }
+      ]
+    },
+    "04A": {
+      "title": "First impressions",
+      "members": [
+        {
+          "question": "Q083",
+          "wording": "04.1",
+          "level": 0
+        },
+        {
+          "question": "Q084",
+          "wording": "04.2b",
+          "level": 2
+        },
+        {
+          "question": "Q086",
+          "wording": "04.4b",
+          "level": 1
+        },
+        {
+          "question": "Q090",
+          "wording": "04.8b",
+          "level": 3
+        }
+      ]
+    },
+    "04B": {
+      "title": "How can you tell who explored?",
+      "members": [
+        {
+          "question": "Q085",
+          "wording": "04.3",
+          "level": 2
+        },
+        {
+          "question": "Q088",
+          "wording": "04.6",
+          "level": 2
+        },
+        {
+          "question": "Q087",
+          "wording": "04.5",
+          "level": 1
+        },
+        {
+          "question": "Q089",
+          "wording": "04.7",
+          "level": 3
+        }
+      ]
+    },
+    "04C": {
+      "title": "Choosing a machine",
+      "members": [
+        {
+          "question": "Q083",
+          "wording": "04.1",
+          "level": 0
+        },
+        {
+          "question": "Q084",
+          "wording": "04.2b",
+          "level": 2
+        },
+        {
+          "question": "Q086",
+          "wording": "04.4b",
+          "level": 1
+        },
+        {
+          "question": "Q090",
+          "wording": "04.8b",
+          "level": 3
+        },
+        {
+          "question": "Q085",
+          "wording": "04.3",
+          "level": 2
+        },
+        {
+          "question": "Q088",
+          "wording": "04.6",
+          "level": 2
+        },
+        {
+          "question": "Q087",
+          "wording": "04.5",
+          "level": 1
+        },
+        {
+          "question": "Q089",
+          "wording": "04.7",
+          "level": 3
+        }
+      ]
+    },
+    "04D": {
+      "title": "First impressions",
+      "members": [
+        {
+          "question": "Q083",
+          "wording": "04.1b",
+          "level": 1
+        },
+        {
+          "question": "Q084",
+          "wording": "04.2",
+          "level": 1
+        }
+      ]
+    },
+    "04E": {
+      "title": "Two ways to pick the favorite",
+      "members": [
+        {
+          "question": "Q085",
+          "wording": "04.3b",
+          "level": 2
+        },
+        {
+          "question": "Q087",
+          "wording": "04.5b",
+          "level": 1
+        }
+      ]
+    },
+    "04F": {
+      "title": "Ties and random choices",
+      "members": [
+        {
+          "question": "Q088",
+          "wording": "04.6b",
+          "level": 2
+        },
+        {
+          "question": "Q089",
+          "wording": "04.7b",
+          "level": 3
+        }
+      ]
+    },
+    "04G": {
+      "title": "When you stop exploring",
+      "members": [
+        {
+          "question": "Q086",
+          "wording": "04.4",
+          "level": 3
+        },
+        {
+          "question": "Q090",
+          "wording": "04.8",
+          "level": 4
+        }
+      ]
+    },
+    "04H": {
+      "title": "Two ways to distribute probability",
+      "members": [
+        {
+          "question": "Q085",
+          "wording": "04.3",
+          "level": 2
+        },
+        {
+          "question": "Q109",
+          "wording": "07.3",
+          "level": 2
+        }
+      ]
+    },
+    "05A": {
+      "title": "Counts and weights",
+      "members": [
+        {
+          "question": "Q091",
+          "wording": "05.1b",
+          "level": 2
+        },
+        {
+          "question": "Q093",
+          "wording": "05.3",
+          "level": 2
+        },
+        {
+          "question": "Q094",
+          "wording": "05.4b",
+          "level": 2
+        },
+        {
+          "question": "Q096",
+          "wording": "05.6b",
+          "level": 2
+        }
+      ]
+    },
+    "05B": {
+      "title": "When the average changes",
+      "members": [
+        {
+          "question": "Q092",
+          "wording": "05.2",
+          "level": 1
+        },
+        {
+          "question": "Q097",
+          "wording": "05.7",
+          "level": 3
+        },
+        {
+          "question": "Q095",
+          "wording": "05.5",
+          "level": 1
+        },
+        {
+          "question": "Q098",
+          "wording": "05.8b",
+          "level": 3
+        }
+      ]
+    },
+    "05C": {
+      "title": "Updating an estimate",
+      "members": [
+        {
+          "question": "Q091",
+          "wording": "05.1b",
+          "level": 2
+        },
+        {
+          "question": "Q093",
+          "wording": "05.3",
+          "level": 2
+        },
+        {
+          "question": "Q094",
+          "wording": "05.4b",
+          "level": 2
+        },
+        {
+          "question": "Q096",
+          "wording": "05.6b",
+          "level": 2
+        },
+        {
+          "question": "Q092",
+          "wording": "05.2",
+          "level": 1
+        },
+        {
+          "question": "Q097",
+          "wording": "05.7",
+          "level": 3
+        },
+        {
+          "question": "Q095",
+          "wording": "05.5",
+          "level": 1
+        },
+        {
+          "question": "Q098",
+          "wording": "05.8b",
+          "level": 3
+        }
+      ]
+    },
+    "05D": {
+      "title": "Which plays count?",
+      "members": [
+        {
+          "question": "Q091",
+          "wording": "05.1",
+          "level": 0
+        },
+        {
+          "question": "Q093",
+          "wording": "05.3b",
+          "level": 3
+        }
+      ]
+    },
+    "05E": {
+      "title": "Combining observations",
+      "members": [
+        {
+          "question": "Q092",
+          "wording": "05.2b",
+          "level": 1
+        },
+        {
+          "question": "Q094",
+          "wording": "05.4",
+          "level": 3
+        }
+      ]
+    },
+    "05F": {
+      "title": "How long does the first guess matter?",
+      "members": [
+        {
+          "question": "Q096",
+          "wording": "05.6",
+          "level": 2
+        },
+        {
+          "question": "Q097",
+          "wording": "05.7b",
+          "level": 3
+        }
+      ]
+    },
+    "05G": {
+      "title": "A change or a lucky break?",
+      "members": [
+        {
+          "question": "Q095",
+          "wording": "05.5b",
+          "level": 1
+        },
+        {
+          "question": "Q098",
+          "wording": "05.8",
+          "level": 4
+        }
+      ]
+    },
+    "05H": {
+      "title": "Memory of the starting estimate",
+      "members": [
+        {
+          "question": "Q095",
+          "wording": "05.5",
+          "level": 1
+        },
+        {
+          "question": "Q100",
+          "wording": "06.2",
+          "level": 1
+        }
+      ]
+    },
+    "06A": {
+      "title": "High starting estimates",
+      "members": [
+        {
+          "question": "Q099",
+          "wording": "06.1",
+          "level": 0
+        },
+        {
+          "question": "Q100",
+          "wording": "06.2",
+          "level": 1
+        },
+        {
+          "question": "Q101",
+          "wording": "06.3",
+          "level": 2
+        },
+        {
+          "question": "Q102",
+          "wording": "06.4",
+          "level": 3
+        }
+      ]
+    },
+    "06B": {
+      "title": "Exploration bonuses",
+      "members": [
+        {
+          "question": "Q103",
+          "wording": "06.5",
+          "level": 1
+        },
+        {
+          "question": "Q104",
+          "wording": "06.6",
+          "level": 2
+        },
+        {
+          "question": "Q105",
+          "wording": "06.7b",
+          "level": 2
+        },
+        {
+          "question": "Q106",
+          "wording": "06.8",
+          "level": 4
+        }
+      ]
+    },
+    "06C": {
+      "title": "Trying an unfamiliar option",
+      "members": [
+        {
+          "question": "Q099",
+          "wording": "06.1",
+          "level": 0
+        },
+        {
+          "question": "Q100",
+          "wording": "06.2",
+          "level": 1
+        },
+        {
+          "question": "Q101",
+          "wording": "06.3",
+          "level": 2
+        },
+        {
+          "question": "Q102",
+          "wording": "06.4",
+          "level": 3
+        },
+        {
+          "question": "Q103",
+          "wording": "06.5",
+          "level": 1
+        },
+        {
+          "question": "Q104",
+          "wording": "06.6",
+          "level": 2
+        },
+        {
+          "question": "Q105",
+          "wording": "06.7b",
+          "level": 2
+        },
+        {
+          "question": "Q106",
+          "wording": "06.8",
+          "level": 4
+        }
+      ]
+    },
+    "06D": {
+      "title": "The starting score",
+      "members": [
+        {
+          "question": "Q099",
+          "wording": "06.1b",
+          "level": 0
+        },
+        {
+          "question": "Q101",
+          "wording": "06.3b",
+          "level": 2
+        }
+      ]
+    },
+    "06E": {
+      "title": "The first round of trials",
+      "members": [
+        {
+          "question": "Q100",
+          "wording": "06.2b",
+          "level": 1
+        },
+        {
+          "question": "Q102",
+          "wording": "06.4b",
+          "level": 3
+        }
+      ]
+    },
+    "06F": {
+      "title": "Time and number of plays",
+      "members": [
+        {
+          "question": "Q103",
+          "wording": "06.5b",
+          "level": 1
+        },
+        {
+          "question": "Q104",
+          "wording": "06.6b",
+          "level": 2
+        }
+      ]
+    },
+    "06G": {
+      "title": "Ranking and accuracy",
+      "members": [
+        {
+          "question": "Q105",
+          "wording": "06.7",
+          "level": 3
+        },
+        {
+          "question": "Q106",
+          "wording": "06.8b",
+          "level": 3
+        }
+      ]
+    },
+    "06H": {
+      "title": "Ties under two exploration rules",
+      "members": [
+        {
+          "question": "Q103",
+          "wording": "06.5",
+          "level": 1
+        },
+        {
+          "question": "Q088",
+          "wording": "04.6",
+          "level": 2
+        }
+      ]
+    },
+    "07A": {
+      "title": "How softmax uses scores",
+      "members": [
+        {
+          "question": "Q107",
+          "wording": "07.1b",
+          "level": 1
+        },
+        {
+          "question": "Q109",
+          "wording": "07.3",
+          "level": 2
+        },
+        {
+          "question": "Q108",
+          "wording": "07.2b",
+          "level": 2
+        },
+        {
+          "question": "Q110",
+          "wording": "07.4",
+          "level": 3
+        }
+      ]
+    },
+    "07B": {
+      "title": "Rewards and baselines",
+      "members": [
+        {
+          "question": "Q111",
+          "wording": "07.5",
+          "level": 1
+        },
+        {
+          "question": "Q112",
+          "wording": "07.6b",
+          "level": 2
+        },
+        {
+          "question": "Q113",
+          "wording": "07.7b",
+          "level": 2
+        },
+        {
+          "question": "Q114",
+          "wording": "07.8",
+          "level": 4
+        }
+      ]
+    },
+    "07C": {
+      "title": "From scores to probabilities",
+      "members": [
+        {
+          "question": "Q107",
+          "wording": "07.1b",
+          "level": 1
+        },
+        {
+          "question": "Q109",
+          "wording": "07.3",
+          "level": 2
+        },
+        {
+          "question": "Q108",
+          "wording": "07.2b",
+          "level": 2
+        },
+        {
+          "question": "Q110",
+          "wording": "07.4",
+          "level": 3
+        },
+        {
+          "question": "Q111",
+          "wording": "07.5",
+          "level": 1
+        },
+        {
+          "question": "Q112",
+          "wording": "07.6b",
+          "level": 2
+        },
+        {
+          "question": "Q113",
+          "wording": "07.7b",
+          "level": 2
+        },
+        {
+          "question": "Q114",
+          "wording": "07.8",
+          "level": 4
+        }
+      ]
+    },
+    "07D": {
+      "title": "Comparing scores",
+      "members": [
+        {
+          "question": "Q107",
+          "wording": "07.1",
+          "level": 0
+        },
+        {
+          "question": "Q109",
+          "wording": "07.3b",
+          "level": 2
+        }
+      ]
+    },
+    "07E": {
+      "title": "How probabilities change",
+      "members": [
+        {
+          "question": "Q108",
+          "wording": "07.2",
+          "level": 1
+        },
+        {
+          "question": "Q110",
+          "wording": "07.4b",
+          "level": 3
+        }
+      ]
+    },
+    "07F": {
+      "title": "Comparing a reward with a baseline",
+      "members": [
+        {
+          "question": "Q111",
+          "wording": "07.5b",
+          "level": 1
+        },
+        {
+          "question": "Q112",
+          "wording": "07.6",
+          "level": 2
+        }
+      ]
+    },
+    "07G": {
+      "title": "Which rewards go into the baseline?",
+      "members": [
+        {
+          "question": "Q113",
+          "wording": "07.7",
+          "level": 3
+        },
+        {
+          "question": "Q114",
+          "wording": "07.8b",
+          "level": 3
+        }
+      ]
+    },
+    "07H": {
+      "title": "Preferences and policies",
+      "members": [
+        {
+          "question": "Q107",
+          "wording": "07.1",
+          "level": 0
+        },
+        {
+          "question": "Q067",
+          "wording": "02.1",
+          "level": 0
+        }
+      ]
+    },
+    "08A": {
+      "title": "What is a signal worth?",
+      "members": [
+        {
+          "question": "Q115",
+          "wording": "08.1b",
+          "level": 1
+        },
+        {
+          "question": "Q117",
+          "wording": "08.3",
+          "level": 2
+        },
+        {
+          "question": "Q120",
+          "wording": "08.6",
+          "level": 2
+        },
+        {
+          "question": "Q118",
+          "wording": "08.4b",
+          "level": 2
+        }
+      ]
+    },
+    "08B": {
+      "title": "How today’s choice affects tomorrow",
+      "members": [
+        {
+          "question": "Q116",
+          "wording": "08.2",
+          "level": 1
+        },
+        {
+          "question": "Q119",
+          "wording": "08.5",
+          "level": 1
+        },
+        {
+          "question": "Q121",
+          "wording": "08.7",
+          "level": 3
+        },
+        {
+          "question": "Q122",
+          "wording": "08.8b",
+          "level": 3
+        }
+      ]
+    },
+    "08C": {
+      "title": "When a clue helps",
+      "members": [
+        {
+          "question": "Q115",
+          "wording": "08.1b",
+          "level": 1
+        },
+        {
+          "question": "Q117",
+          "wording": "08.3",
+          "level": 2
+        },
+        {
+          "question": "Q120",
+          "wording": "08.6",
+          "level": 2
+        },
+        {
+          "question": "Q118",
+          "wording": "08.4b",
+          "level": 2
+        },
+        {
+          "question": "Q116",
+          "wording": "08.2",
+          "level": 1
+        },
+        {
+          "question": "Q119",
+          "wording": "08.5",
+          "level": 1
+        },
+        {
+          "question": "Q121",
+          "wording": "08.7",
+          "level": 3
+        },
+        {
+          "question": "Q122",
+          "wording": "08.8b",
+          "level": 3
+        }
+      ]
+    },
+    "08D": {
+      "title": "When the signal arrives",
+      "members": [
+        {
+          "question": "Q115",
+          "wording": "08.1",
+          "level": 0
+        },
+        {
+          "question": "Q120",
+          "wording": "08.6b",
+          "level": 2
+        }
+      ]
+    },
+    "08E": {
+      "title": "A forecast you can use",
+      "members": [
+        {
+          "question": "Q116",
+          "wording": "08.2b",
+          "level": 1
+        },
+        {
+          "question": "Q118",
+          "wording": "08.4",
+          "level": 3
+        }
+      ]
+    },
+    "08F": {
+      "title": "Now or later?",
+      "members": [
+        {
+          "question": "Q117",
+          "wording": "08.3b",
+          "level": 2
+        },
+        {
+          "question": "Q121",
+          "wording": "08.7b",
+          "level": 3
+        }
+      ]
+    },
+    "08G": {
+      "title": "Will the reader come back?",
+      "members": [
+        {
+          "question": "Q119",
+          "wording": "08.5b",
+          "level": 1
+        },
+        {
+          "question": "Q122",
+          "wording": "08.8",
+          "level": 4
+        }
+      ]
+    },
+    "08H": {
+      "title": "Context versus state",
+      "members": [
+        {
+          "question": "Q121",
+          "wording": "08.7",
+          "level": 3
+        },
+        {
+          "question": "Q135",
+          "wording": "10.5",
+          "level": 1
+        }
+      ]
+    },
+    "09A": {
+      "title": "A fair test",
+      "members": [
+        {
+          "question": "Q123",
+          "wording": "09.1b",
+          "level": 1
+        },
+        {
+          "question": "Q126",
+          "wording": "09.4",
+          "level": 3
+        },
+        {
+          "question": "Q127",
+          "wording": "09.5",
+          "level": 1
+        },
+        {
+          "question": "Q130",
+          "wording": "09.8b",
+          "level": 3
+        }
+      ]
+    },
+    "09B": {
+      "title": "When the winner changes",
+      "members": [
+        {
+          "question": "Q124",
+          "wording": "09.2",
+          "level": 1
+        },
+        {
+          "question": "Q125",
+          "wording": "09.3",
+          "level": 2
+        },
+        {
+          "question": "Q128",
+          "wording": "09.6",
+          "level": 2
+        },
+        {
+          "question": "Q129",
+          "wording": "09.7",
+          "level": 3
+        }
+      ]
+    },
+    "09C": {
+      "title": "Comparing results",
+      "members": [
+        {
+          "question": "Q123",
+          "wording": "09.1b",
+          "level": 1
+        },
+        {
+          "question": "Q126",
+          "wording": "09.4",
+          "level": 3
+        },
+        {
+          "question": "Q127",
+          "wording": "09.5",
+          "level": 1
+        },
+        {
+          "question": "Q130",
+          "wording": "09.8b",
+          "level": 3
+        },
+        {
+          "question": "Q124",
+          "wording": "09.2",
+          "level": 1
+        },
+        {
+          "question": "Q125",
+          "wording": "09.3",
+          "level": 2
+        },
+        {
+          "question": "Q128",
+          "wording": "09.6",
+          "level": 2
+        },
+        {
+          "question": "Q129",
+          "wording": "09.7",
+          "level": 3
+        }
+      ]
+    },
+    "09D": {
+      "title": "Which machines did you test?",
+      "members": [
+        {
+          "question": "Q123",
+          "wording": "09.1",
+          "level": 0
+        },
+        {
+          "question": "Q126",
+          "wording": "09.4b",
+          "level": 3
+        }
+      ]
+    },
+    "09E": {
+      "title": "How much does a mistake cost?",
+      "members": [
+        {
+          "question": "Q124",
+          "wording": "09.2b",
+          "level": 1
+        },
+        {
+          "question": "Q125",
+          "wording": "09.3b",
+          "level": 2
+        }
+      ]
+    },
+    "09F": {
+      "title": "Reporting only the best result",
+      "members": [
+        {
+          "question": "Q127",
+          "wording": "09.5b",
+          "level": 1
+        },
+        {
+          "question": "Q130",
+          "wording": "09.8",
+          "level": 4
+        }
+      ]
+    },
+    "09G": {
+      "title": "Which part of the run counts?",
+      "members": [
+        {
+          "question": "Q128",
+          "wording": "09.6b",
+          "level": 2
+        },
+        {
+          "question": "Q129",
+          "wording": "09.7b",
+          "level": 3
+        }
+      ]
+    },
+    "09H": {
+      "title": "Choosing a winner versus earning a reward",
+      "members": [
+        {
+          "question": "Q125",
+          "wording": "09.3",
+          "level": 2
+        },
+        {
+          "question": "Q085",
+          "wording": "04.3",
+          "level": 2
+        }
+      ]
+    },
+    "10A": {
+      "title": "Who controls what?",
+      "members": [
+        {
+          "question": "Q131",
+          "wording": "10.1",
+          "level": 0
+        },
+        {
+          "question": "Q133",
+          "wording": "10.3",
+          "level": 2
+        },
+        {
+          "question": "Q132",
+          "wording": "10.2",
+          "level": 1
+        },
+        {
+          "question": "Q134",
+          "wording": "10.4",
+          "level": 3
+        }
+      ]
+    },
+    "10B": {
+      "title": "What the state leaves out",
+      "members": [
+        {
+          "question": "Q135",
+          "wording": "10.5",
+          "level": 1
+        },
+        {
+          "question": "Q136",
+          "wording": "10.6",
+          "level": 2
+        },
+        {
+          "question": "Q138",
+          "wording": "10.8b",
+          "level": 1
+        },
+        {
+          "question": "Q137",
+          "wording": "10.7",
+          "level": 3
+        }
+      ]
+    },
+    "10C": {
+      "title": "The agent and its world",
+      "members": [
+        {
+          "question": "Q131",
+          "wording": "10.1",
+          "level": 0
+        },
+        {
+          "question": "Q133",
+          "wording": "10.3",
+          "level": 2
+        },
+        {
+          "question": "Q132",
+          "wording": "10.2",
+          "level": 1
+        },
+        {
+          "question": "Q134",
+          "wording": "10.4",
+          "level": 3
+        },
+        {
+          "question": "Q135",
+          "wording": "10.5",
+          "level": 1
+        },
+        {
+          "question": "Q136",
+          "wording": "10.6",
+          "level": 2
+        },
+        {
+          "question": "Q138",
+          "wording": "10.8b",
+          "level": 1
+        },
+        {
+          "question": "Q137",
+          "wording": "10.7",
+          "level": 3
+        }
+      ]
+    },
+    "10D": {
+      "title": "One step for the robot",
+      "members": [
+        {
+          "question": "Q131",
+          "wording": "10.1b",
+          "level": 0
+        },
+        {
+          "question": "Q133",
+          "wording": "10.3b",
+          "level": 2
+        }
+      ]
+    },
+    "10E": {
+      "title": "Who decides how to steer?",
+      "members": [
+        {
+          "question": "Q132",
+          "wording": "10.2b",
+          "level": 1
+        },
+        {
+          "question": "Q134",
+          "wording": "10.4b",
+          "level": 3
+        }
+      ]
+    },
+    "10F": {
+      "title": "The same view, different histories",
+      "members": [
+        {
+          "question": "Q135",
+          "wording": "10.5b",
+          "level": 1
+        },
+        {
+          "question": "Q136",
+          "wording": "10.6b",
+          "level": 2
+        }
+      ]
+    },
+    "10G": {
+      "title": "Memory or a shortcut?",
+      "members": [
+        {
+          "question": "Q137",
+          "wording": "10.7b",
+          "level": 3
+        },
+        {
+          "question": "Q138",
+          "wording": "10.8",
+          "level": 4
+        }
+      ]
+    },
+    "10H": {
+      "title": "Evidence that memory matters",
+      "members": [
+        {
+          "question": "Q136",
+          "wording": "10.6",
+          "level": 2
+        },
+        {
+          "question": "Q140",
+          "wording": "11.2",
+          "level": 1
+        }
+      ]
+    },
+    "11A": {
+      "title": "Destinations and rewards",
+      "members": [
+        {
+          "question": "Q139",
+          "wording": "11.1",
+          "level": 0
+        },
+        {
+          "question": "Q140",
+          "wording": "11.2b",
+          "level": 2
+        },
+        {
+          "question": "Q141",
+          "wording": "11.3",
+          "level": 2
+        },
+        {
+          "question": "Q143",
+          "wording": "11.5",
+          "level": 1
+        }
+      ]
+    },
+    "11B": {
+      "title": "What an average can hide",
+      "members": [
+        {
+          "question": "Q142",
+          "wording": "11.4",
+          "level": 3
+        },
+        {
+          "question": "Q144",
+          "wording": "11.6",
+          "level": 2
+        },
+        {
+          "question": "Q145",
+          "wording": "11.7",
+          "level": 3
+        },
+        {
+          "question": "Q146",
+          "wording": "11.8b",
+          "level": 3
+        }
+      ]
+    },
+    "11C": {
+      "title": "One move, several outcomes",
+      "members": [
+        {
+          "question": "Q139",
+          "wording": "11.1",
+          "level": 0
+        },
+        {
+          "question": "Q140",
+          "wording": "11.2b",
+          "level": 2
+        },
+        {
+          "question": "Q141",
+          "wording": "11.3",
+          "level": 2
+        },
+        {
+          "question": "Q143",
+          "wording": "11.5",
+          "level": 1
+        },
+        {
+          "question": "Q142",
+          "wording": "11.4",
+          "level": 3
+        },
+        {
+          "question": "Q144",
+          "wording": "11.6",
+          "level": 2
+        },
+        {
+          "question": "Q145",
+          "wording": "11.7",
+          "level": 3
+        },
+        {
+          "question": "Q146",
+          "wording": "11.8b",
+          "level": 3
+        }
+      ]
+    },
+    "11D": {
+      "title": "What can happen and what did happen",
+      "members": [
+        {
+          "question": "Q139",
+          "wording": "11.1b",
+          "level": 0
+        },
+        {
+          "question": "Q140",
+          "wording": "11.2",
+          "level": 1
+        }
+      ]
+    },
+    "11E": {
+      "title": "When the bus is late",
+      "members": [
+        {
+          "question": "Q141",
+          "wording": "11.3b",
+          "level": 2
+        },
+        {
+          "question": "Q143",
+          "wording": "11.5b",
+          "level": 1
+        }
+      ]
+    },
+    "11F": {
+      "title": "Same average, different payouts",
+      "members": [
+        {
+          "question": "Q142",
+          "wording": "11.4b",
+          "level": 3
+        },
+        {
+          "question": "Q145",
+          "wording": "11.7b",
+          "level": 2
+        }
+      ]
+    },
+    "11G": {
+      "title": "Which outcomes go together?",
+      "members": [
+        {
+          "question": "Q144",
+          "wording": "11.6b",
+          "level": 2
+        },
+        {
+          "question": "Q146",
+          "wording": "11.8",
+          "level": 4
+        }
+      ]
+    },
+    "11H": {
+      "title": "From one outcome row to a backup",
+      "members": [
+        {
+          "question": "Q141",
+          "wording": "11.3",
+          "level": 2
+        },
+        {
+          "question": "Q173",
+          "wording": "15.3",
+          "level": 2
+        }
+      ]
+    },
+    "12A": {
+      "title": "Winning or scoring points?",
+      "members": [
+        {
+          "question": "Q147",
+          "wording": "12.1",
+          "level": 0
+        },
+        {
+          "question": "Q148",
+          "wording": "12.2",
+          "level": 1
+        },
+        {
+          "question": "Q154",
+          "wording": "12.8b",
+          "level": 1
+        },
+        {
+          "question": "Q150",
+          "wording": "12.4",
+          "level": 3
+        }
+      ]
+    },
+    "12B": {
+      "title": "Paying for each step",
+      "members": [
+        {
+          "question": "Q149",
+          "wording": "12.3",
+          "level": 2
+        },
+        {
+          "question": "Q151",
+          "wording": "12.5",
+          "level": 1
+        },
+        {
+          "question": "Q152",
+          "wording": "12.6",
+          "level": 2
+        },
+        {
+          "question": "Q153",
+          "wording": "12.7",
+          "level": 3
+        }
+      ]
+    },
+    "12C": {
+      "title": "What does the reward encourage?",
+      "members": [
+        {
+          "question": "Q147",
+          "wording": "12.1",
+          "level": 0
+        },
+        {
+          "question": "Q148",
+          "wording": "12.2",
+          "level": 1
+        },
+        {
+          "question": "Q154",
+          "wording": "12.8b",
+          "level": 1
+        },
+        {
+          "question": "Q150",
+          "wording": "12.4",
+          "level": 3
+        },
+        {
+          "question": "Q149",
+          "wording": "12.3",
+          "level": 2
+        },
+        {
+          "question": "Q151",
+          "wording": "12.5",
+          "level": 1
+        },
+        {
+          "question": "Q152",
+          "wording": "12.6",
+          "level": 2
+        },
+        {
+          "question": "Q153",
+          "wording": "12.7",
+          "level": 3
+        }
+      ]
+    },
+    "12D": {
+      "title": "A tactic or a goal?",
+      "members": [
+        {
+          "question": "Q147",
+          "wording": "12.1b",
+          "level": 0
+        },
+        {
+          "question": "Q148",
+          "wording": "12.2b",
+          "level": 2
+        }
+      ]
+    },
+    "12E": {
+      "title": "Taking a detour",
+      "members": [
+        {
+          "question": "Q149",
+          "wording": "12.3b",
+          "level": 2
+        },
+        {
+          "question": "Q150",
+          "wording": "12.4b",
+          "level": 3
+        }
+      ]
+    },
+    "12F": {
+      "title": "Counting the bonus",
+      "members": [
+        {
+          "question": "Q151",
+          "wording": "12.5b",
+          "level": 1
+        },
+        {
+          "question": "Q152",
+          "wording": "12.6b",
+          "level": 2
+        }
+      ]
+    },
+    "12G": {
+      "title": "What did the bonus change?",
+      "members": [
+        {
+          "question": "Q153",
+          "wording": "12.7b",
+          "level": 3
+        },
+        {
+          "question": "Q154",
+          "wording": "12.8",
+          "level": 4
+        }
+      ]
+    },
+    "12H": {
+      "title": "Actual rewards versus padding",
+      "members": [
+        {
+          "question": "Q152",
+          "wording": "12.6",
+          "level": 2
+        },
+        {
+          "question": "Q159",
+          "wording": "13.5",
+          "level": 1
+        }
+      ]
+    },
+    "13A": {
+      "title": "Rewards over time",
+      "members": [
+        {
+          "question": "Q155",
+          "wording": "13.1",
+          "level": 0
+        },
+        {
+          "question": "Q156",
+          "wording": "13.2b",
+          "level": 2
+        },
+        {
+          "question": "Q157",
+          "wording": "13.3",
+          "level": 2
+        },
+        {
+          "question": "Q158",
+          "wording": "13.4",
+          "level": 3
+        }
+      ]
+    },
+    "13B": {
+      "title": "Did the task end or the recording stop?",
+      "members": [
+        {
+          "question": "Q160",
+          "wording": "13.6",
+          "level": 2
+        },
+        {
+          "question": "Q159",
+          "wording": "13.5",
+          "level": 1
+        },
+        {
+          "question": "Q161",
+          "wording": "13.7b",
+          "level": 2
+        },
+        {
+          "question": "Q162",
+          "wording": "13.8",
+          "level": 4
+        }
+      ]
+    },
+    "13C": {
+      "title": "When does the return end?",
+      "members": [
+        {
+          "question": "Q155",
+          "wording": "13.1",
+          "level": 0
+        },
+        {
+          "question": "Q156",
+          "wording": "13.2b",
+          "level": 2
+        },
+        {
+          "question": "Q157",
+          "wording": "13.3",
+          "level": 2
+        },
+        {
+          "question": "Q158",
+          "wording": "13.4",
+          "level": 3
+        },
+        {
+          "question": "Q160",
+          "wording": "13.6",
+          "level": 2
+        },
+        {
+          "question": "Q159",
+          "wording": "13.5",
+          "level": 1
+        },
+        {
+          "question": "Q161",
+          "wording": "13.7b",
+          "level": 2
+        },
+        {
+          "question": "Q162",
+          "wording": "13.8",
+          "level": 4
+        }
+      ]
+    },
+    "13D": {
+      "title": "When to count the last payment",
+      "members": [
+        {
+          "question": "Q155",
+          "wording": "13.1b",
+          "level": 0
+        },
+        {
+          "question": "Q157",
+          "wording": "13.3b",
+          "level": 2
+        }
+      ]
+    },
+    "13E": {
+      "title": "The price of waiting",
+      "members": [
+        {
+          "question": "Q156",
+          "wording": "13.2",
+          "level": 1
+        },
+        {
+          "question": "Q158",
+          "wording": "13.4b",
+          "level": 3
+        }
+      ]
+    },
+    "13F": {
+      "title": "After the game ends",
+      "members": [
+        {
+          "question": "Q159",
+          "wording": "13.5b",
+          "level": 1
+        },
+        {
+          "question": "Q160",
+          "wording": "13.6b",
+          "level": 2
+        }
+      ]
+    },
+    "13G": {
+      "title": "Can the lead disappear?",
+      "members": [
+        {
+          "question": "Q161",
+          "wording": "13.7",
+          "level": 3
+        },
+        {
+          "question": "Q162",
+          "wording": "13.8b",
+          "level": 3
+        }
+      ]
+    },
+    "13H": {
+      "title": "When duration changes the ranking",
+      "members": [
+        {
+          "question": "Q161",
+          "wording": "13.7",
+          "level": 3
+        },
+        {
+          "question": "Q152",
+          "wording": "12.6",
+          "level": 2
+        }
+      ]
+    },
+    "14A": {
+      "title": "Who picks the first move?",
+      "members": [
+        {
+          "question": "Q163",
+          "wording": "14.1",
+          "level": 0
+        },
+        {
+          "question": "Q167",
+          "wording": "14.5",
+          "level": 1
+        },
+        {
+          "question": "Q165",
+          "wording": "14.3",
+          "level": 2
+        },
+        {
+          "question": "Q168",
+          "wording": "14.6",
+          "level": 2
+        }
+      ]
+    },
+    "14B": {
+      "title": "What can you infer from past games?",
+      "members": [
+        {
+          "question": "Q164",
+          "wording": "14.2",
+          "level": 1
+        },
+        {
+          "question": "Q166",
+          "wording": "14.4",
+          "level": 3
+        },
+        {
+          "question": "Q169",
+          "wording": "14.7",
+          "level": 3
+        },
+        {
+          "question": "Q170",
+          "wording": "14.8b",
+          "level": 1
+        }
+      ]
+    },
+    "14C": {
+      "title": "Whose value is it?",
+      "members": [
+        {
+          "question": "Q163",
+          "wording": "14.1",
+          "level": 0
+        },
+        {
+          "question": "Q167",
+          "wording": "14.5",
+          "level": 1
+        },
+        {
+          "question": "Q165",
+          "wording": "14.3",
+          "level": 2
+        },
+        {
+          "question": "Q168",
+          "wording": "14.6",
+          "level": 2
+        },
+        {
+          "question": "Q164",
+          "wording": "14.2",
+          "level": 1
+        },
+        {
+          "question": "Q166",
+          "wording": "14.4",
+          "level": 3
+        },
+        {
+          "question": "Q169",
+          "wording": "14.7",
+          "level": 3
+        },
+        {
+          "question": "Q170",
+          "wording": "14.8b",
+          "level": 1
+        }
+      ]
+    },
+    "14D": {
+      "title": "One game or many games?",
+      "members": [
+        {
+          "question": "Q163",
+          "wording": "14.1b",
+          "level": 0
+        },
+        {
+          "question": "Q164",
+          "wording": "14.2b",
+          "level": 2
+        }
+      ]
+    },
+    "14E": {
+      "title": "The policy’s choice",
+      "members": [
+        {
+          "question": "Q165",
+          "wording": "14.3b",
+          "level": 2
+        },
+        {
+          "question": "Q166",
+          "wording": "14.4b",
+          "level": 3
+        }
+      ]
+    },
+    "14F": {
+      "title": "After the first move",
+      "members": [
+        {
+          "question": "Q167",
+          "wording": "14.5b",
+          "level": 1
+        },
+        {
+          "question": "Q168",
+          "wording": "14.6b",
+          "level": 2
+        }
+      ]
+    },
+    "14G": {
+      "title": "Gaps in the data",
+      "members": [
+        {
+          "question": "Q169",
+          "wording": "14.7b",
+          "level": 3
+        },
+        {
+          "question": "Q170",
+          "wording": "14.8",
+          "level": 4
+        }
+      ]
+    },
+    "14H": {
+      "title": "Average over actions, then outcomes",
+      "members": [
+        {
+          "question": "Q165",
+          "wording": "14.3",
+          "level": 2
+        },
+        {
+          "question": "Q171",
+          "wording": "15.1",
+          "level": 0
+        }
+      ]
+    },
+    "15A": {
+      "title": "One move ahead",
+      "members": [
+        {
+          "question": "Q171",
+          "wording": "15.1",
+          "level": 0
+        },
+        {
+          "question": "Q172",
+          "wording": "15.2",
+          "level": 1
+        },
+        {
+          "question": "Q173",
+          "wording": "15.3",
+          "level": 2
+        },
+        {
+          "question": "Q174",
+          "wording": "15.4",
+          "level": 3
+        }
+      ]
+    },
+    "15B": {
+      "title": "How large is the error?",
+      "members": [
+        {
+          "question": "Q176",
+          "wording": "15.6",
+          "level": 2
+        },
+        {
+          "question": "Q175",
+          "wording": "15.5",
+          "level": 1
+        },
+        {
+          "question": "Q177",
+          "wording": "15.7",
+          "level": 3
+        },
+        {
+          "question": "Q178",
+          "wording": "15.8",
+          "level": 4
+        }
+      ]
+    },
+    "15C": {
+      "title": "Checking a value prediction",
+      "members": [
+        {
+          "question": "Q171",
+          "wording": "15.1",
+          "level": 0
+        },
+        {
+          "question": "Q172",
+          "wording": "15.2",
+          "level": 1
+        },
+        {
+          "question": "Q173",
+          "wording": "15.3",
+          "level": 2
+        },
+        {
+          "question": "Q174",
+          "wording": "15.4",
+          "level": 3
+        },
+        {
+          "question": "Q176",
+          "wording": "15.6",
+          "level": 2
+        },
+        {
+          "question": "Q175",
+          "wording": "15.5",
+          "level": 1
+        },
+        {
+          "question": "Q177",
+          "wording": "15.7",
+          "level": 3
+        },
+        {
+          "question": "Q178",
+          "wording": "15.8",
+          "level": 4
+        }
+      ]
+    },
+    "15D": {
+      "title": "Whose probabilities?",
+      "members": [
+        {
+          "question": "Q171",
+          "wording": "15.1b",
+          "level": 0
+        },
+        {
+          "question": "Q172",
+          "wording": "15.2b",
+          "level": 1
+        }
+      ]
+    },
+    "15E": {
+      "title": "Averaging over the next move",
+      "members": [
+        {
+          "question": "Q173",
+          "wording": "15.3b",
+          "level": 2
+        },
+        {
+          "question": "Q174",
+          "wording": "15.4b",
+          "level": 3
+        }
+      ]
+    },
+    "15F": {
+      "title": "Checking a prediction",
+      "members": [
+        {
+          "question": "Q175",
+          "wording": "15.5b",
+          "level": 1
+        },
+        {
+          "question": "Q176",
+          "wording": "15.6b",
+          "level": 2
+        }
+      ]
+    },
+    "15G": {
+      "title": "Where an error can hide",
+      "members": [
+        {
+          "question": "Q177",
+          "wording": "15.7b",
+          "level": 3
+        },
+        {
+          "question": "Q178",
+          "wording": "15.8b",
+          "level": 1
+        }
+      ]
+    },
+    "15H": {
+      "title": "Evaluating versus choosing",
+      "members": [
+        {
+          "question": "Q176",
+          "wording": "15.6",
+          "level": 2
+        },
+        {
+          "question": "Q180",
+          "wording": "16.2",
+          "level": 1
+        }
+      ]
+    },
+    "16A": {
+      "title": "When moves tie",
+      "members": [
+        {
+          "question": "Q179",
+          "wording": "16.1b",
+          "level": 1
+        },
+        {
+          "question": "Q181",
+          "wording": "16.3",
+          "level": 2
+        },
+        {
+          "question": "Q183",
+          "wording": "16.5",
+          "level": 1
+        },
+        {
+          "question": "Q182",
+          "wording": "16.4b",
+          "level": 2
+        }
+      ]
+    },
+    "16B": {
+      "title": "Is it worth looking ahead?",
+      "members": [
+        {
+          "question": "Q180",
+          "wording": "16.2",
+          "level": 1
+        },
+        {
+          "question": "Q184",
+          "wording": "16.6",
+          "level": 2
+        },
+        {
+          "question": "Q185",
+          "wording": "16.7",
+          "level": 3
+        },
+        {
+          "question": "Q186",
+          "wording": "16.8",
+          "level": 4
+        }
+      ]
+    },
+    "16C": {
+      "title": "Choosing the best move",
+      "members": [
+        {
+          "question": "Q179",
+          "wording": "16.1b",
+          "level": 1
+        },
+        {
+          "question": "Q181",
+          "wording": "16.3",
+          "level": 2
+        },
+        {
+          "question": "Q183",
+          "wording": "16.5",
+          "level": 1
+        },
+        {
+          "question": "Q182",
+          "wording": "16.4b",
+          "level": 2
+        },
+        {
+          "question": "Q180",
+          "wording": "16.2",
+          "level": 1
+        },
+        {
+          "question": "Q184",
+          "wording": "16.6",
+          "level": 2
+        },
+        {
+          "question": "Q185",
+          "wording": "16.7",
+          "level": 3
+        },
+        {
+          "question": "Q186",
+          "wording": "16.8",
+          "level": 4
+        }
+      ]
+    },
+    "16D": {
+      "title": "Two policies, one state",
+      "members": [
+        {
+          "question": "Q179",
+          "wording": "16.1",
+          "level": 0
+        },
+        {
+          "question": "Q181",
+          "wording": "16.3b",
+          "level": 2
+        }
+      ]
+    },
+    "16E": {
+      "title": "From a destination to a decision",
+      "members": [
+        {
+          "question": "Q180",
+          "wording": "16.2b",
+          "level": 1
+        },
+        {
+          "question": "Q184",
+          "wording": "16.6b",
+          "level": 2
+        }
+      ]
+    },
+    "16F": {
+      "title": "A limit on the first move",
+      "members": [
+        {
+          "question": "Q182",
+          "wording": "16.4",
+          "level": 3
+        },
+        {
+          "question": "Q183",
+          "wording": "16.5b",
+          "level": 1
+        }
+      ]
+    },
+    "16G": {
+      "title": "What did the search add?",
+      "members": [
+        {
+          "question": "Q185",
+          "wording": "16.7b",
+          "level": 3
+        },
+        {
+          "question": "Q186",
+          "wording": "16.8b",
+          "level": 1
+        }
+      ]
+    },
+    "16H": {
+      "title": "Search gains and opponent selection",
+      "members": [
+        {
+          "question": "Q186",
+          "wording": "16.8",
+          "level": 4
+        },
+        {
+          "question": "Q082",
+          "wording": "03.8",
+          "level": 4
+        }
+      ]
+    },
+    "01R": {
+      "title": "What did the score tell you?",
+      "members": [
+        {
+          "question": "Q059",
+          "wording": "01.r1",
+          "level": 0
+        },
+        {
+          "question": "Q059",
+          "wording": "01.r2",
+          "level": 1
+        },
+        {
+          "question": "Q059",
+          "wording": "01.r3",
+          "level": 2
+        },
+        {
+          "question": "Q059",
+          "wording": "01.r4",
+          "level": 2
+        },
+        {
+          "question": "Q059",
+          "wording": "01.r5",
+          "level": 1
+        },
+        {
+          "question": "Q059",
+          "wording": "01.r6",
+          "level": 2
+        },
+        {
+          "question": "Q059",
+          "wording": "01.r7",
+          "level": 3
+        },
+        {
+          "question": "Q059",
+          "wording": "01.r8",
+          "level": 2
+        }
+      ]
+    },
+    "02R": {
+      "title": "The player and the game",
+      "members": [
+        {
+          "question": "Q069",
+          "wording": "02.r1",
+          "level": 0
+        },
+        {
+          "question": "Q069",
+          "wording": "02.r2",
+          "level": 1
+        },
+        {
+          "question": "Q069",
+          "wording": "02.r3",
+          "level": 2
+        },
+        {
+          "question": "Q069",
+          "wording": "02.r4",
+          "level": 2
+        },
+        {
+          "question": "Q069",
+          "wording": "02.r5",
+          "level": 2
+        },
+        {
+          "question": "Q069",
+          "wording": "02.r6",
+          "level": 2
+        },
+        {
+          "question": "Q069",
+          "wording": "02.r7",
+          "level": 3
+        },
+        {
+          "question": "Q069",
+          "wording": "02.r8",
+          "level": 1
+        }
+      ]
+    },
+    "03R": {
+      "title": "Revising a prediction",
+      "members": [
+        {
+          "question": "Q077",
+          "wording": "03.r1",
+          "level": 0
+        },
+        {
+          "question": "Q077",
+          "wording": "03.r2",
+          "level": 1
+        },
+        {
+          "question": "Q077",
+          "wording": "03.r3",
+          "level": 2
+        },
+        {
+          "question": "Q077",
+          "wording": "03.r4",
+          "level": 2
+        },
+        {
+          "question": "Q077",
+          "wording": "03.r5",
+          "level": 1
+        },
+        {
+          "question": "Q077",
+          "wording": "03.r6",
+          "level": 2
+        },
+        {
+          "question": "Q077",
+          "wording": "03.r7",
+          "level": 3
+        },
+        {
+          "question": "Q077",
+          "wording": "03.r8",
+          "level": 2
+        }
+      ]
+    },
+    "04R": {
+      "title": "How did you pick that move?",
+      "members": [
+        {
+          "question": "Q085",
+          "wording": "04.r1",
+          "level": 0
+        },
+        {
+          "question": "Q085",
+          "wording": "04.r2",
+          "level": 1
+        },
+        {
+          "question": "Q085",
+          "wording": "04.r3",
+          "level": 2
+        },
+        {
+          "question": "Q085",
+          "wording": "04.r4",
+          "level": 3
+        },
+        {
+          "question": "Q085",
+          "wording": "04.r5",
+          "level": 2
+        },
+        {
+          "question": "Q085",
+          "wording": "04.r6",
+          "level": 2
+        },
+        {
+          "question": "Q085",
+          "wording": "04.r7",
+          "level": 2
+        },
+        {
+          "question": "Q085",
+          "wording": "04.r8",
+          "level": 2
+        }
+      ]
+    },
+    "05R": {
+      "title": "Which plays count?",
+      "members": [
+        {
+          "question": "Q091",
+          "wording": "05.r1",
+          "level": 0
+        },
+        {
+          "question": "Q091",
+          "wording": "05.r2",
+          "level": 1
+        },
+        {
+          "question": "Q091",
+          "wording": "05.r3",
+          "level": 2
+        },
+        {
+          "question": "Q091",
+          "wording": "05.r4",
+          "level": 2
+        },
+        {
+          "question": "Q091",
+          "wording": "05.r5",
+          "level": 1
+        },
+        {
+          "question": "Q091",
+          "wording": "05.r6",
+          "level": 2
+        },
+        {
+          "question": "Q091",
+          "wording": "05.r7",
+          "level": 3
+        },
+        {
+          "question": "Q091",
+          "wording": "05.r8",
+          "level": 2
+        }
+      ]
+    },
+    "06R": {
+      "title": "How the bonus changes",
+      "members": [
+        {
+          "question": "Q103",
+          "wording": "06.r1",
+          "level": 0
+        },
+        {
+          "question": "Q103",
+          "wording": "06.r2",
+          "level": 1
+        },
+        {
+          "question": "Q103",
+          "wording": "06.r3",
+          "level": 2
+        },
+        {
+          "question": "Q103",
+          "wording": "06.r4",
+          "level": 2
+        },
+        {
+          "question": "Q103",
+          "wording": "06.r5",
+          "level": 1
+        },
+        {
+          "question": "Q103",
+          "wording": "06.r6",
+          "level": 2
+        },
+        {
+          "question": "Q103",
+          "wording": "06.r7",
+          "level": 3
+        },
+        {
+          "question": "Q103",
+          "wording": "06.r8",
+          "level": 1
+        }
+      ]
+    },
+    "07R": {
+      "title": "Differences between scores",
+      "members": [
+        {
+          "question": "Q108",
+          "wording": "07.r1",
+          "level": 0
+        },
+        {
+          "question": "Q108",
+          "wording": "07.r2",
+          "level": 1
+        },
+        {
+          "question": "Q108",
+          "wording": "07.r3",
+          "level": 2
+        },
+        {
+          "question": "Q108",
+          "wording": "07.r4",
+          "level": 2
+        },
+        {
+          "question": "Q108",
+          "wording": "07.r5",
+          "level": 1
+        },
+        {
+          "question": "Q108",
+          "wording": "07.r6",
+          "level": 2
+        },
+        {
+          "question": "Q108",
+          "wording": "07.r7",
+          "level": 3
+        },
+        {
+          "question": "Q108",
+          "wording": "07.r8",
+          "level": 2
+        }
+      ]
+    },
+    "08R": {
+      "title": "What is the clue worth?",
+      "members": [
+        {
+          "question": "Q117",
+          "wording": "08.r1",
+          "level": 0
+        },
+        {
+          "question": "Q117",
+          "wording": "08.r2",
+          "level": 1
+        },
+        {
+          "question": "Q117",
+          "wording": "08.r3",
+          "level": 2
+        },
+        {
+          "question": "Q117",
+          "wording": "08.r4",
+          "level": 2
+        },
+        {
+          "question": "Q117",
+          "wording": "08.r5",
+          "level": 1
+        },
+        {
+          "question": "Q117",
+          "wording": "08.r6",
+          "level": 2
+        },
+        {
+          "question": "Q117",
+          "wording": "08.r7",
+          "level": 3
+        },
+        {
+          "question": "Q117",
+          "wording": "08.r8",
+          "level": 2
+        }
+      ]
+    },
+    "09R": {
+      "title": "The cost of a mistake",
+      "members": [
+        {
+          "question": "Q125",
+          "wording": "09.r1",
+          "level": 0
+        },
+        {
+          "question": "Q125",
+          "wording": "09.r2",
+          "level": 1
+        },
+        {
+          "question": "Q125",
+          "wording": "09.r3",
+          "level": 2
+        },
+        {
+          "question": "Q125",
+          "wording": "09.r4",
+          "level": 2
+        },
+        {
+          "question": "Q125",
+          "wording": "09.r5",
+          "level": 1
+        },
+        {
+          "question": "Q125",
+          "wording": "09.r6",
+          "level": 2
+        },
+        {
+          "question": "Q125",
+          "wording": "09.r7",
+          "level": 3
+        },
+        {
+          "question": "Q125",
+          "wording": "09.r8",
+          "level": 2
+        }
+      ]
+    },
+    "10R": {
+      "title": "What must the state tell you?",
+      "members": [
+        {
+          "question": "Q135",
+          "wording": "10.r1",
+          "level": 0
+        },
+        {
+          "question": "Q135",
+          "wording": "10.r2",
+          "level": 1
+        },
+        {
+          "question": "Q135",
+          "wording": "10.r3",
+          "level": 2
+        },
+        {
+          "question": "Q135",
+          "wording": "10.r4",
+          "level": 3
+        },
+        {
+          "question": "Q135",
+          "wording": "10.r5",
+          "level": 2
+        },
+        {
+          "question": "Q135",
+          "wording": "10.r6",
+          "level": 2
+        },
+        {
+          "question": "Q135",
+          "wording": "10.r7",
+          "level": 3
+        },
+        {
+          "question": "Q135",
+          "wording": "10.r8",
+          "level": 1
+        }
+      ]
+    },
+    "11R": {
+      "title": "Average reward and risk",
+      "members": [
+        {
+          "question": "Q145",
+          "wording": "11.r1",
+          "level": 0
+        },
+        {
+          "question": "Q145",
+          "wording": "11.r2",
+          "level": 1
+        },
+        {
+          "question": "Q145",
+          "wording": "11.r3",
+          "level": 2
+        },
+        {
+          "question": "Q145",
+          "wording": "11.r4",
+          "level": 2
+        },
+        {
+          "question": "Q145",
+          "wording": "11.r5",
+          "level": 2
+        },
+        {
+          "question": "Q145",
+          "wording": "11.r6",
+          "level": 2
+        },
+        {
+          "question": "Q145",
+          "wording": "11.r7",
+          "level": 3
+        },
+        {
+          "question": "Q145",
+          "wording": "11.r8",
+          "level": 3
+        }
+      ]
+    },
+    "12R": {
+      "title": "A bonus for every step",
+      "members": [
+        {
+          "question": "Q152",
+          "wording": "12.r1",
+          "level": 0
+        },
+        {
+          "question": "Q152",
+          "wording": "12.r2",
+          "level": 1
+        },
+        {
+          "question": "Q152",
+          "wording": "12.r3",
+          "level": 2
+        },
+        {
+          "question": "Q152",
+          "wording": "12.r4",
+          "level": 2
+        },
+        {
+          "question": "Q152",
+          "wording": "12.r5",
+          "level": 1
+        },
+        {
+          "question": "Q152",
+          "wording": "12.r6",
+          "level": 2
+        },
+        {
+          "question": "Q152",
+          "wording": "12.r7",
+          "level": 3
+        },
+        {
+          "question": "Q152",
+          "wording": "12.r8",
+          "level": 2
+        }
+      ]
+    },
+    "13R": {
+      "title": "What the recording missed",
+      "members": [
+        {
+          "question": "Q161",
+          "wording": "13.r1",
+          "level": 0
+        },
+        {
+          "question": "Q161",
+          "wording": "13.r2",
+          "level": 1
+        },
+        {
+          "question": "Q161",
+          "wording": "13.r3",
+          "level": 2
+        },
+        {
+          "question": "Q161",
+          "wording": "13.r4",
+          "level": 2
+        },
+        {
+          "question": "Q161",
+          "wording": "13.r5",
+          "level": 1
+        },
+        {
+          "question": "Q161",
+          "wording": "13.r6",
+          "level": 2
+        },
+        {
+          "question": "Q161",
+          "wording": "13.r7",
+          "level": 3
+        },
+        {
+          "question": "Q161",
+          "wording": "13.r8",
+          "level": 1
+        }
+      ]
+    },
+    "14R": {
+      "title": "The player’s first choice",
+      "members": [
+        {
+          "question": "Q165",
+          "wording": "14.r1",
+          "level": 0
+        },
+        {
+          "question": "Q165",
+          "wording": "14.r2",
+          "level": 1
+        },
+        {
+          "question": "Q165",
+          "wording": "14.r3",
+          "level": 2
+        },
+        {
+          "question": "Q165",
+          "wording": "14.r4",
+          "level": 2
+        },
+        {
+          "question": "Q165",
+          "wording": "14.r5",
+          "level": 1
+        },
+        {
+          "question": "Q165",
+          "wording": "14.r6",
+          "level": 2
+        },
+        {
+          "question": "Q165",
+          "wording": "14.r7",
+          "level": 3
+        },
+        {
+          "question": "Q165",
+          "wording": "14.r8",
+          "level": 2
+        }
+      ]
+    },
+    "15R": {
+      "title": "Checking one step ahead",
+      "members": [
+        {
+          "question": "Q176",
+          "wording": "15.r1",
+          "level": 0
+        },
+        {
+          "question": "Q176",
+          "wording": "15.r2",
+          "level": 1
+        },
+        {
+          "question": "Q176",
+          "wording": "15.r3",
+          "level": 2
+        },
+        {
+          "question": "Q176",
+          "wording": "15.r4",
+          "level": 2
+        },
+        {
+          "question": "Q176",
+          "wording": "15.r5",
+          "level": 2
+        },
+        {
+          "question": "Q176",
+          "wording": "15.r6",
+          "level": 2
+        },
+        {
+          "question": "Q176",
+          "wording": "15.r7",
+          "level": 3
+        },
+        {
+          "question": "Q176",
+          "wording": "15.r8",
+          "level": 1
+        }
+      ]
+    },
+    "16R": {
+      "title": "Choosing between tied moves",
+      "members": [
+        {
+          "question": "Q181",
+          "wording": "16.r1",
+          "level": 0
+        },
+        {
+          "question": "Q181",
+          "wording": "16.r2",
+          "level": 1
+        },
+        {
+          "question": "Q181",
+          "wording": "16.r3",
+          "level": 2
+        },
+        {
+          "question": "Q181",
+          "wording": "16.r4",
+          "level": 2
+        },
+        {
+          "question": "Q181",
+          "wording": "16.r5",
+          "level": 1
+        },
+        {
+          "question": "Q181",
+          "wording": "16.r6",
+          "level": 2
+        },
+        {
+          "question": "Q181",
+          "wording": "16.r7",
+          "level": 3
+        },
+        {
+          "question": "Q181",
+          "wording": "16.r8",
+          "level": 2
+        }
+      ]
+    }
+  }
+}

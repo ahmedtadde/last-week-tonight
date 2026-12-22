@@ -1,6 +1,6 @@
 # Questions
 
-[wkdim](README.md) · [Tags](pkg/core/tags.md)
+[wkdim](README.md) · [Tags](pkg/core/tags.md) · [Next →](pkg/core/browse/q101.md)
 
 <a name="q001"></a>[Q001](pkg/sosc/questions.md#q001)　[#growth](pkg/core/tags.md#growth) · [#living-standards](pkg/core/tags.md#living-standards) · [#measurement](pkg/core/tags.md#measurement)
 
@@ -203,3 +203,171 @@ If higher rates make both buying and building homes harder, what determines whet
 <a name="q058"></a>[Q058](pkg/sosc/questions-002.md#q058)　[#public-debt](pkg/core/tags.md#public-debt) · [#growth](pkg/core/tags.md#growth)
 
 If a country stopped pursuing growth in real output, what would determine whether it could still service its public debt?
+
+<a name="q059"></a>[Q059](pkg/stem/questions.md#q059)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#feedback](pkg/core/tags.md#feedback) · [#decision-making](pkg/core/tags.md#decision-making) · [#l0](pkg/core/tags.md#l0)
+
+A robot can pick up a cup three ways. It tries one grip and scores 3 points. What does that score tell you about the other two grips?
+
+<a name="q060"></a>[Q060](pkg/stem/questions.md#q060)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#feedback](pkg/core/tags.md#feedback) · [#decision-making](pkg/core/tags.md#decision-making) · [#l1](pkg/core/tags.md#l1)
+
+A car learns to steer from videos of an expert driver. The expert never leaves the lane. Why might the car struggle to steer back after it drifts across the line?
+
+<a name="q061"></a>[Q061](pkg/stem/questions.md#q061)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#feedback](pkg/core/tags.md#feedback) · [#decision-making](pkg/core/tags.md#decision-making) · [#l2](pkg/core/tags.md#l2)
+
+Your machine can make 2 parts this hour and none next hour. If you service it this hour, it can make 5 next hour. Which plan produces more parts by each deadline: one hour or two hours?
+
+<a name="q062"></a>[Q062](pkg/stem/questions.md#q062)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#feedback](pkg/core/tags.md#feedback) · [#decision-making](pkg/core/tags.md#decision-making) · [#l3](pkg/core/tags.md#l3)
+
+You update a thermostat. It predicts heat demand more accurately, but the power bill goes up. The weather and prices stayed the same. How would you find out what changed?
+
+<a name="q063"></a>[Q063](pkg/stem/questions.md#q063)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#feedback](pkg/core/tags.md#feedback) · [#decision-making](pkg/core/tags.md#decision-making) · [#l1](pkg/core/tags.md#l1)
+
+Your robot knows where each move leads and how many points it earns. What does the robot still have to decide?
+
+<a name="q064"></a>[Q064](pkg/stem/questions.md#q064)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#feedback](pkg/core/tags.md#feedback) · [#decision-making](pkg/core/tags.md#decision-making) · [#l2](pkg/core/tags.md#l2)
+
+A bag holds 2 red beads and 3 blue ones. You draw red, win, put the bead back and add 2 red beads. How much more likely are you to draw red next time?
+
+<a name="q065"></a>[Q065](pkg/stem/questions.md#q065)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#feedback](pkg/core/tags.md#feedback) · [#decision-making](pkg/core/tags.md#decision-making) · [#l3](pkg/core/tags.md#l3)
+
+Three chess programs raise the score for a move. One won a game. One tried possible replies. One liked the next position. What would you record to tell the three methods apart?
+
+<a name="q066"></a>[Q066](pkg/stem/questions.md#q066)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#feedback](pkg/core/tags.md#feedback) · [#decision-making](pkg/core/tags.md#decision-making) · [#l4](pkg/core/tags.md#l4)
+
+One robot chose its own practice tasks. Another learned from recordings. The first robot did better but had twice as much practice. How would you test whether choosing the tasks helped?
+
+<a name="q067"></a>[Q067](pkg/stem/questions.md#q067)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#policy](pkg/core/tags.md#policy) · [#value](pkg/core/tags.md#value) · [#models](pkg/core/tags.md#models) · [#l0](pkg/core/tags.md#l0)
+
+A maze program chooses a move, predicts the next room and estimates the final score. Which job belongs to the policy, which to the model and which to the value function?
+
+<a name="q068"></a>[Q068](pkg/stem/questions.md#q068)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#policy](pkg/core/tags.md#policy) · [#value](pkg/core/tags.md#value) · [#models](pkg/core/tags.md#models) · [#l1](pkg/core/tags.md#l1)
+
+You and a new player each pay 1 point to enter the same room. You know the maze well. Why might the room be worth more to you?
+
+<a name="q069"></a>[Q069](pkg/stem/questions.md#q069)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#policy](pkg/core/tags.md#policy) · [#value](pkg/core/tags.md#value) · [#models](pkg/core/tags.md#models) · [#l2](pkg/core/tags.md#l2)
+
+You turn left 80% of the time. Half the left turns lead to mud. The right path stays dry. How does your chance of hitting mud change if you always turn left?
+
+<a name="q070"></a>[Q070](pkg/stem/questions.md#q070)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#policy](pkg/core/tags.md#policy) · [#value](pkg/core/tags.md#value) · [#models](pkg/core/tags.md#models) · [#l3](pkg/core/tags.md#l3)
+
+A robot has a map and a list of scores for each move. Both favor the same path. How could you test whether the robot uses the map without changing the scores?
+
+<a name="q071"></a>[Q071](pkg/stem/questions.md#q071)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#policy](pkg/core/tags.md#policy) · [#value](pkg/core/tags.md#value) · [#models](pkg/core/tags.md#models) · [#l1](pkg/core/tags.md#l1)
+
+A chess program cannot predict the next position. What could it learn from past games to estimate its chance of winning from here?
+
+<a name="q072"></a>[Q072](pkg/stem/questions.md#q072)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#policy](pkg/core/tags.md#policy) · [#value](pkg/core/tags.md#value) · [#models](pkg/core/tags.md#models) · [#l2](pkg/core/tags.md#l2)
+
+At a fork, the left path ends with 1 point. The right path ends with 5. How does your expected score change if you turn left 25% of the time instead of 75%?
+
+<a name="q073"></a>[Q073](pkg/stem/questions.md#q073)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#policy](pkg/core/tags.md#policy) · [#value](pkg/core/tags.md#value) · [#models](pkg/core/tags.md#models) · [#l3](pkg/core/tags.md#l3)
+
+A chess program rates board positions. It now gets a list of legal moves but cannot predict the positions they lead to. What could it store instead to help it choose a move?
+
+<a name="q074"></a>[Q074](pkg/stem/questions.md#q074)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#policy](pkg/core/tags.md#policy) · [#value](pkg/core/tags.md#value) · [#models](pkg/core/tags.md#models) · [#l4](pkg/core/tags.md#l4)
+
+A game program predicts the result of each move and scores the last position it considers. It plays worse when it looks more moves ahead. How would you trace the problem to the predictions, the scores or both?
+
+<a name="q075"></a>[Q075](pkg/stem/questions.md#q075)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#games](pkg/core/tags.md#games) · [#self-play](pkg/core/tags.md#self-play) · [#l0](pkg/core/tags.md#l0)
+
+You consider moves A, B and C. You rate B highest but play C. Which move was greedy, and which one did your opponent get to answer?
+
+<a name="q076"></a>[Q076](pkg/stem/questions.md#q076)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#games](pkg/core/tags.md#games) · [#self-play](pkg/core/tags.md#self-play) · [#l1](pkg/core/tags.md#l1)
+
+Your chess program reaches a position it rates highly. The game is still in progress. What could go wrong if it raises the score for the previous position on that evidence?
+
+<a name="q077"></a>[Q077](pkg/stem/questions.md#q077)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#games](pkg/core/tags.md#games) · [#self-play](pkg/core/tags.md#self-play) · [#l2](pkg/core/tags.md#l2)
+
+You revise a win estimate by closing a quarter of the gap to a new estimate. What do you get moving from 30% toward 70%, and from 70% toward 30%?
+
+<a name="q078"></a>[Q078](pkg/stem/questions.md#q078)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#games](pkg/core/tags.md#games) · [#self-play](pkg/core/tags.md#self-play) · [#l3](pkg/core/tags.md#l3)
+
+One move always wins. The other always loses. A player tries the losing move in 10% of games. What win rate would you report for normal play and for play with those trials removed?
+
+<a name="q079"></a>[Q079](pkg/stem/questions.md#q079)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#games](pkg/core/tags.md#games) · [#self-play](pkg/core/tags.md#self-play) · [#l1](pkg/core/tags.md#l1)
+
+A program keeps winning half its games against a copy of itself. Who else could it play to find out whether it has improved?
+
+<a name="q080"></a>[Q080](pkg/stem/questions.md#q080)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#games](pkg/core/tags.md#games) · [#self-play](pkg/core/tags.md#self-play) · [#l2](pkg/core/tags.md#l2)
+
+You win 3 of 4 games from one position and 5 of 10 from a rotated copy. What is the combined win rate, and when is it reasonable to combine the results?
+
+<a name="q081"></a>[Q081](pkg/stem/questions.md#q081)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#games](pkg/core/tags.md#games) · [#self-play](pkg/core/tags.md#self-play) · [#l3](pkg/core/tags.md#l3)
+
+Turning the board does not change the rules. Your opponent always takes the top left square if it is free. Can you give a position where rotating the board changes your chance of winning?
+
+<a name="q082"></a>[Q082](pkg/stem/questions.md#q082)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#games](pkg/core/tags.md#games) · [#self-play](pkg/core/tags.md#self-play) · [#l4](pkg/core/tags.md#l4)
+
+B beats A. C beats B. A beats C. You keep only the winner of each match. How could you tell whether the players are getting stronger or just taking turns winning?
+
+<a name="q083"></a>[Q083](pkg/stem/questions.md#q083)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#exploration](pkg/core/tags.md#exploration) · [#l0](pkg/core/tags.md#l0)
+
+A slot machine has paid an average of 3 points so far. Your next pull pays 7. Which number is the new reward, and which is your earlier estimate?
+
+<a name="q084"></a>[Q084](pkg/stem/questions.md#q084)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#exploration](pkg/core/tags.md#exploration) · [#l1](pkg/core/tags.md#l1)
+
+Two machines pay random amounts. Their payout rules stay the same. Why might always picking the higher average so far keep you on the worse machine?
+
+<a name="q085"></a>[Q085](pkg/stem/questions.md#q085)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#exploration](pkg/core/tags.md#exploration) · [#l2](pkg/core/tags.md#l2)
+
+You have four moves and one clear favorite. On 80% of turns you play the favorite. On the rest you draw from all four with equal chances. How often do you play each move?
+
+<a name="q086"></a>[Q086](pkg/stem/questions.md#q086)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#exploration](pkg/core/tags.md#exploration) · [#l3](pkg/core/tags.md#l3)
+
+A always pays 1. B pays 0 or 4 with equal chances on each play. You try each once, then always pick the higher average. What is the chance you never play B again?
+
+<a name="q087"></a>[Q087](pkg/stem/questions.md#q087)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#exploration](pkg/core/tags.md#exploration) · [#l1](pkg/core/tags.md#l1)
+
+A player usually picks the top move but sometimes draws at random from all moves. The record shows the top move. What else would you need to know to tell how the player chose it?
+
+<a name="q088"></a>[Q088](pkg/stem/questions.md#q088)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#exploration](pkg/core/tags.md#exploration) · [#l2](pkg/core/tags.md#l2)
+
+Two of four moves tie for first. On 80% of turns you draw from the two leaders. Otherwise you draw from all four. Each draw is fair. How often do you play one of the leaders?
+
+<a name="q089"></a>[Q089](pkg/stem/questions.md#q089)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#exploration](pkg/core/tags.md#exploration) · [#l3](pkg/core/tags.md#l3)
+
+Both scores start at 0. Each machine’s score is its average payout so far. You pick a leader or draw at random. Your log reads A: 2, B: 1, A: −4, B: 3. Which turns must have been random draws?
+
+<a name="q090"></a>[Q090](pkg/stem/questions.md#q090)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#exploration](pkg/core/tags.md#exploration) · [#l4](pkg/core/tags.md#l4)
+
+Two players explore on 10% of turns. One stops exploring after 100 turns. Otherwise both choose the higher average. How could changing only the gap between the machines’ true means reverse who earns more?
+
+<a name="q091"></a>[Q091](pkg/stem/questions.md#q091)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#estimation](pkg/core/tags.md#estimation) · [#l0](pkg/core/tags.md#l0)
+
+You play machine A twice and B seven times. You play A once more. How many payouts now count toward A’s average?
+
+<a name="q092"></a>[Q092](pkg/stem/questions.md#q092)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#estimation](pkg/core/tags.md#estimation) · [#l1](pkg/core/tags.md#l1)
+
+Two machines both average 4 points. You played one twice and the other 200 times. Both now pay 10. Why do you need the play counts to update the averages?
+
+<a name="q093"></a>[Q093](pkg/stem/questions.md#q093)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#estimation](pkg/core/tags.md#estimation) · [#l2](pkg/core/tags.md#l2)
+
+You play two machines. A pays 4, B pays 9, then A pays −2 and 7. After each turn, what play count and average should you record for each machine?
+
+<a name="q094"></a>[Q094](pkg/stem/questions.md#q094)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#estimation](pkg/core/tags.md#estimation) · [#l3](pkg/core/tags.md#l3)
+
+Move an estimate toward each new reward. Close the whole gap the first time, half the second, a quarter the third. What weight does each reward have at the end, and how would you generalize the rule?
+
+<a name="q095"></a>[Q095](pkg/stem/questions.md#q095)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#estimation](pkg/core/tags.md#estimation) · [#l1](pkg/core/tags.md#l1)
+
+After 10,000 plays, a machine starts paying more. You could move your estimate 10% toward each new payout. What do you gain and lose compared with averaging all payouts?
+
+<a name="q096"></a>[Q096](pkg/stem/questions.md#q096)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#estimation](pkg/core/tags.md#estimation) · [#l2](pkg/core/tags.md#l2)
+
+Start at 8. Every new payout is 0. Move the estimate a quarter of the way toward each payout. After how many pulls does the estimate first fall below 4?
+
+<a name="q097"></a>[Q097](pkg/stem/questions.md#q097)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#estimation](pkg/core/tags.md#estimation) · [#l3](pkg/core/tags.md#l3)
+
+Start with z = 0. Choose a fixed α with 0 < α < 1. For each reward R, set z ← z + α(1 − z). Then set Q ← Q + (α/z)(R − Q). After n steps, what weights does Q give the starting estimate and each reward?
+
+<a name="q098"></a>[Q098](pkg/stem/questions.md#q098)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#estimation](pkg/core/tags.md#estimation) · [#l4](pkg/core/tags.md#l4)
+
+Your program gives new payouts more weight after a large prediction error. It sees only the machine it plays. How would you test whether it tracks real changes or chases the occasional jackpot?
+
+<a name="q099"></a>[Q099](pkg/stem/questions.md#q099)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#exploration](pkg/core/tags.md#exploration) · [#optimism](pkg/core/tags.md#optimism) · [#l0](pkg/core/tags.md#l0)
+
+You give every machine a starting score of 10 before you play. What does the 10 represent?
+
+<a name="q100"></a>[Q100](pkg/stem/questions.md#q100)　[#reinforcement-learning](pkg/core/tags.md#reinforcement-learning) · [#bandits](pkg/core/tags.md#bandits) · [#exploration](pkg/core/tags.md#exploration) · [#optimism](pkg/core/tags.md#optimism) · [#l1](pkg/core/tags.md#l1)
+
+You always play the machine with the highest score. Each score starts at 10, then tracks the average payout. Why might you try every machine once but miss a later improvement?
