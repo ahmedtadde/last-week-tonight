@@ -2,9 +2,17 @@
 
 *Who knows, does it matter?*
 
-A collection of questions worth coming back to. A book, a paper, and a conversation can all lead to the same inquiry. The [artifact index](artifacts.md) remembers what sparked it.
+[Browse the questions](questions.md) · [Explore the artifacts](artifacts.md)
 
-First entry: [Kyla Scanlon’s *In This Economy?*](artifacts.md#in-this-economy)
+A collection of questions worth coming back to. A book, a paper, and a conversation can all lead to the same inquiry. The artifact index remembers what sparked it.
+
+## A place to start
+
+From reading Kyla Scanlon’s [*In This Economy?*](artifacts.md#in-this-economy):
+
+- [Did we get used to a standard of living our wages can’t sustain?](questions.md#q009)
+- [How can inflation fall while prices keep rising?](questions.md#q012)
+- [How can a government’s debt troubles and a banking crisis feed each other?](questions.md#q055)
 
 ## Closing ceremony
 
