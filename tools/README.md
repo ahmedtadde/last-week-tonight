@@ -1,6 +1,6 @@
 # Question files
 
-Keep a question in one Markdown file in `pkg/sosc`, `pkg/stem`, `pkg/hum` or `pkg/misc`. Start with `questions.md` or add a new batch. All `.md` files in those trees except `README.md` are indexed. An optional `# Questions` title may precede the first block. Keep indexes and other shared material in `pkg/core`.
+Keep a question in one Markdown file in `pkg/sosc`, `pkg/stem`, `pkg/huma` or `pkg/misc`. Start with `questions.md` or add a new batch. All `.md` files in those trees except `README.md` are indexed. An optional `# Questions` title may precede the first block. Keep indexes and other shared material in `pkg/core`.
 
 ```md
 ## Q059
