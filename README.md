@@ -2,6 +2,6 @@
 
 *Who knows, does it matter?*
 
-A collection of open questions, organized by subject.
+A collection of open questions.
 
-[Browse the questions](questions.md) · [Explore the artifacts](artifacts.md)
+[Questions](questions.md) · [Tags](tags.md) · [Artifacts](artifacts.md)

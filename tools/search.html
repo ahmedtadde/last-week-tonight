@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>wkdim · Questions</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:810px;margin:0 auto;padding:28px 22px 80px;background:#fbfaf6;color:#202d32;font:16px/1.5 system-ui}
+a{color:#175e61;text-decoration:none}a:hover{text-decoration:underline}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header a{font:italic bold 36px Georgia;color:#232d2e}
+input,button{font:inherit;background:white;border:1px solid #c5cbc6;border-radius:6px;color:#264d4e;padding:8px 12px}
+input{width:100%;margin:22px 0 8px;padding:14px 16px;color:inherit}
+button,summary{cursor:pointer}button:hover{background:#e9f1ef}button:disabled{opacity:.4;cursor:default}
+button.tag{padding:3px 8px;background:transparent;color:#215f5e;font-size:13px;border-color:#d9e0db}
+button.tag:hover{border-color:#215f5e}
+button[aria-pressed=true]{background:#215f5e;color:white}
+button span{opacity:.8;margin-left:7px;font-variant-numeric:tabular-nums}
+#active,#tags,.labels{display:flex;flex-wrap:wrap;gap:6px}
+#active:not(:empty),#tags{padding:10px 0}
+summary,nav,header,#status{font-size:14px;color:#59696a}
+details{margin-bottom:14px}
+#status{margin-bottom:8px}
+article{border-top:1px solid #d9d7ce;padding:22px 0;display:grid;grid-template-columns:65px minmax(0,1fr);gap:10px;overflow-wrap:anywhere}
+article a{font:14px/2 ui-monospace,monospace;color:#85532d}
+p{font:21px/1.4 Georgia;margin:0 0 12px}p+p{font-size:18px}
+nav{border-top:1px solid #d9d7ce;padding-top:20px}
+@media(max-width:590px){article{display:block}p{font-size:19px}body{padding:16px}}
+</style>
+<header><a href="#all">wkdim</a><button id="clear">All questions</button></header>
+<input aria-label="Search questions" id="find" type="search" placeholder="Search words, Q055, or #tags" autocomplete="off">
+<div id="active"></div>
+<details id="picker" open><summary>Tags</summary><div id="tags"></div></details>
+<div id="status" aria-live="polite"></div>
+<main id="results"></main><nav id="pages"></nav>
+<script>
+const rows=/*DATA*/;
+const $=id=>document.getElementById(id), find=$('find'), step=25;
+const index=rows.map(([key,text,tags])=>({key,text,tags,words:[key,text,...tags].join(' ').toLowerCase()}));
+const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const body=s=>escape(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');
+let page=0,selected=new Set();
+function tag(t,n){
+ const on=selected.has(t);
+ return `<button class="tag" aria-pressed="${on}" data-tag="${escape(t).replaceAll('"','&quot;')}">${escape(t)}${on?' ×':''}${n===undefined?'':`<span>${n}</span>`}</button>`;
+}
+function show(){
+ const terms=find.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ selected=new Set(terms.filter(t=>t.startsWith('#')));
+ const matches=index.filter(r=>terms.every(t=>t.startsWith('#')?r.tags.includes(t):/^q\d+$/.test(t)?r.key.toLowerCase()===t:r.words.includes(t)));
+ const total=matches.length,counts=new Map();
+ for(const q of matches)for(const t of q.tags)counts.set(t,(counts.get(t)||0)+1);
+ $('active').innerHTML=Array.from(selected,t=>tag(t)).join('');
+ const available=[...counts].filter(([t])=>!selected.has(t)).sort(([a,n],[b,m])=>m-n||a.localeCompare(b));
+ $('tags').innerHTML=available.slice(0,24).map(([t,n])=>tag(t,n)).join('');
+ if(available.length>24){
+  const more=document.createElement('button');more.className='tag';more.textContent=`All ${available.length} tags`;
+  more.onclick=()=>{$('tags').innerHTML=available.sort(([a],[b])=>a.localeCompare(b)).map(([t,n])=>tag(t,n)).join('')};
+  $('tags').append(more);
+ }
+ $('picker').hidden=!available.length;
+ const end=Math.min(total,(page+1)*step);
+ $('status').textContent=total?`${total===1?'1 question':`${total.toLocaleString()} questions`}${total>step?` · ${1+page*step}–${end}`:''}`:'No matches. Remove a tag or try fewer words.';
+ $('results').innerHTML=matches.slice(page*step,end).map(r=>`<article><a href="#${r.key.toLowerCase()}">${r.key}</a><div>${r.text.split(/\n\n+/).map(p=>`<p>${body(p)}</p>`).join('')}<div class="labels">${r.tags.map(t=>tag(t)).join('')}</div></div></article>`).join('');
+ $('pages').innerHTML=total<=step?'':`<button data-dir="-1" ${page?'':'disabled'}>Previous</button><span>${page+1} / ${Math.ceil(total/step)}</span><button data-dir="1" ${end===total?'disabled':''}>Next</button>`;
+}
+function update(push=false){
+ const hash=find.value?'#find='+encodeURIComponent(find.value):'#all';
+ history[push?'pushState':'replaceState'](null,'',hash);
+ page=0;show();
+}
+function load(){
+ const hash=location.hash.slice(1);
+ find.value=hash.startsWith('find=')?decodeURIComponent(hash.slice(5)):/^q\d+$/i.test(hash)?hash.toUpperCase():'';
+ page=0;show();window.scrollTo(0,0);
+}
+find.oninput=()=>update();
+$('clear').onclick=()=>{find.value='';update(true)};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(!b)return;
+ if(b.dataset.dir){page+=Number(b.dataset.dir);show();window.scrollTo(0,0)}
+ if(b.dataset.tag){
+  const t=b.dataset.tag;
+  const terms=find.value.toLowerCase().split(/\s+/).filter(w=>w&&!/^q\d+$/.test(w));
+  find.value=(selected.has(t)?terms.filter(w=>w!==t):terms.concat(t)).join(' ');
+  update(true);window.scrollTo(0,0);
+ }
+});
+window.onhashchange=load;load();
+</script></html>
