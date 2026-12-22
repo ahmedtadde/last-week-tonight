@@ -2,20 +2,9 @@
 
 [wkdim](README.md) · [Questions](questions.md)
 
-Books, essays, interviews, papers, and other starting points for inquiry. A link records what sparked a question, not whose answer to trust.
-
 ## In This Economy?
 
 Kyla Scanlon, [*In This Economy? How Money & Markets Really Work*](https://www.penguinrandomhouse.com/books/737854/in-this-economy-by-kyla-scanlon/9780593727874/). Foreword by Morgan Housel. Crown Currency, 2024.
-
-**Closing ceremony · December 22, 2026** · [50 questions across nine subjects](questions.md#economics-and-finance)
-
-**What stuck:** From the customer’s side of the counter, a genuine fall in the cost of providing a service and a temporary subsidy can look identical. The difference matters when we start treating that price as a measure of [the life our wages can buy](questions.md#q009).
-
-Two ways back into the notes:
-
-- **A household budget:** [Prices and inflation](questions.md#q012) → [wages catching up](questions.md#q006) → [what “paycheck to paycheck” means](questions.md#q002).
-- **A bank’s balance sheet:** [A rate hike](questions.md#q011) → [the value of a Treasury bond](questions.md#q027) → [a run on deposits](questions.md#q049). What else would have to go wrong at each step?
 
 ### Further reading
 

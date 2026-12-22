@@ -1,17 +1,15 @@
 # Questions
 
-[wkdim](README.md) · [Artifacts and further reading](artifacts.md)
+[wkdim](README.md)
 
 ## Economics and finance
-
-Sparked by [Kyla Scanlon’s *In This Economy?*](artifacts.md#in-this-economy). These are reader questions, not quotations from the book. [Q056](#q056), [Q057](#q057), and [Q058](#q058) grew out of the editorial discussion. The numbers stay with the questions as they move between subjects.
 
 [Prosperity](#prosperity-and-growth) · [Work](#work-and-wages) · [Inflation](#inflation-and-money) · [Housing](#housing-and-mortgages) · [Bonds](#bonds-and-risk) · [Investing](#investing-and-valuation) · [Public debt](#public-debt-and-policy) · [Central banks](#central-banks-and-crises) · [Short-term funding](#short-term-funding)
 
 ### Prosperity and growth
 
 - <a name="q001">Q001</a> What does it mean to have a “strong” economy? Strong for whom?
-- <a name="q002">Q002</a> How could the same household be living “paycheck to paycheck” by one of Scanlon’s three definitions but not by the other two?
+- <a name="q002">Q002</a> How could the same household be living “paycheck to paycheck” by one definition but not another? What would each definition measure?
 - <a name="q003">Q003</a> How would a government guided by ecological economics decide what should grow, what should shrink, and what to measure instead of GDP alone? Where would degrowth and post-growth advocates disagree?
 - <a name="q004">Q004</a> How fast did the U.S. economy grow before 1913, how often was that growth interrupted by banking panics, and what changed after the Fed was created?
 - <a name="q056">Q056</a> When people say the economy is getting worse before the statistics do, are they seeing something early, or could their pessimism help bring about the slowdown? How could we tell?
