@@ -11,6 +11,8 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = Path(__file__).resolve().parent
+CORE = Path("pkg/core")
+PACKAGES = ("so-sci", "nat-sci", "hum", "misc")
 PAGE = 100
 PREVIEW = 8
 TAG = re.compile(r"#[a-z0-9]+(?:-[a-z0-9]+)*")
@@ -35,10 +37,16 @@ class Question:
 
 def collect(root):
     questions = {}
-    for path in sorted((root / "questions").rglob("*.md")):
+    paths = (
+        path
+        for package in PACKAGES
+        for path in (root / "pkg" / package).rglob("*.md")
+        if path.name.lower() != "readme.md"
+    )
+    for path in sorted(paths):
         name = path.relative_to(root)
         parts = re.split(r"^## (Q\d+)[ \t]*$", path.read_text(encoding="utf-8"), flags=re.M)
-        if parts[0].strip() or len(parts) == 1:
+        if parts[0].strip() not in ("", "# Questions"):
             raise ValueError(f"{name}: expected ## Q001 style headings")
         for key, block in zip(parts[1::2], parts[2::2], strict=True):
             number = int(key[1:])
@@ -56,7 +64,7 @@ def collect(root):
                 raise ValueError(f"{name} {key}: repeated tag")
             questions[number] = Question(number, text.strip(), tags, name)
     if not questions:
-        raise ValueError("No questions found in questions/**/*.md")
+        raise ValueError("No questions found in the question packages")
     return [questions[i] for i in sorted(questions)]
 
 
@@ -65,7 +73,7 @@ def link(src, dst):
 
 
 def page_name(page):
-    return Path(f"browse/q{page * PAGE + 1:03d}.md") if page else Path("questions.md")
+    return CORE / f"browse/q{page * PAGE + 1:03d}.md" if page else Path("questions.md")
 
 
 def markdown(questions):
@@ -76,7 +84,7 @@ def markdown(questions):
             by_tag[tag].append(q)
     # Fixed numeric boundaries keep links intact across file moves and insertions.
     order = sorted(pages.keys() | {0})
-    directory = Path("tags.md")
+    directory = CORE / "tags.md"
     for i, page in enumerate(order):
         path = page_name(page)
         nav = [f"[wkdim]({link(path, Path('README.md'))})", f"[Tags]({link(path, directory)})"]
@@ -91,22 +99,23 @@ def markdown(questions):
             tags = " · ".join(f"[{t}]({link(path, directory)}{t})" for t in q.tags)
             out.extend([f"{anchor}[{q.key}]({target})　{tags}", q.text])
         yield path, (GENERATED if page else "") + "\n\n".join(out) + "\n"
-    index = ["# Tags", "[wkdim](README.md) · [Questions](questions.md)"]
+    index = ["# Tags", "[wkdim](../../README.md) · [Questions](../../questions.md)"]
     # Keep the common case on the tag index, even as a few tags grow very large.
     for tag, members in sorted(by_tag.items()):
         chunks = [members[:PREVIEW]]
         chunks.extend(members[i:i + PAGE] for i in range(PREVIEW, len(members), PAGE))
         index.append(f'<a name="{tag[1:]}"></a>**{tag}** · {len(members)}')
         for i, chunk in enumerate(chunks):
-            dest = directory if not i else Path(f"browse/tag-{tag[1:]}-{i + 1}.md")
+            dest = directory if not i else CORE / f"browse/tag-{tag[1:]}-{i + 1}.md"
             links = [
                 f"[{q.key}]({link(dest, page_name(q.page))}#{q.key.lower()})" for q in chunk
             ]
             if i + 1 < len(chunks):
-                nxt = Path(f"browse/tag-{tag[1:]}-{i + 2}.md")
+                nxt = CORE / f"browse/tag-{tag[1:]}-{i + 2}.md"
                 links.append(f"[More →]({link(dest, nxt)})")
             if i:
-                yield dest, GENERATED + f"# {tag}\n\n[← Tags](../tags.md{tag})\n\n" + " · ".join(links) + "\n"
+                heading = GENERATED + f"# {tag}\n\n[← Tags](../tags.md{tag})\n\n"
+                yield dest, heading + " · ".join(links) + "\n"
             else:
                 index.append(" · ".join(links))
     yield directory, "\n\n".join(index) + "\n"
@@ -115,7 +124,7 @@ def markdown(questions):
 def build(root, check=False, html=None):
     questions = collect(root)
     expected = dict(markdown(questions))
-    browse = root / "browse"
+    browse = root / CORE / "browse"
     stale = [
         p for p in browse.glob("*.md")
         if re.fullmatch(r"(?:q\d+|tag-[a-z0-9-]+-\d+)\.md", p.name)
