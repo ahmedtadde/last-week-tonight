@@ -12,7 +12,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parents[1]
 HERE = Path(__file__).resolve().parent
 CORE = Path("pkg/core")
-PACKAGES = ("so-sci", "nat-sci", "hum", "misc")
+PACKAGES = ("so-sci", "stem", "hum", "misc")
 PAGE = 100
 PREVIEW = 8
 TAG = re.compile(r"#[a-z0-9]+(?:-[a-z0-9]+)*")
