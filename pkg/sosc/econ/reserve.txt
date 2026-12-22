@@ -1,0 +1,64 @@
+# @cell | question | relation. R recall, P paraphrase, A application, C composition, F counterfactual.
+@01|Q009|A night out
+R0|Which charges belong in the total cost of a restaurant meal?
+P1|When a menu says “service included,” what would you compare with the price on a menu that expects a tip?
+A2|One restaurant charges $30 plus a 20% tip. Another charges $35 with service included. Ignore tax. Where would you spend less?
+C2|You take home $18 an hour. Dinner costs $30 plus a 20% tip. Ignore tax. How many hours of work pay for dinner?
+F1|The restaurant includes service in the price. Your total bill stays the same. Why might you still feel differently about eating there?
+A2|A delivery service charges you $4 for a trip that costs it $9. If you pay the full cost next month, how much more will four trips cost?
+C3|A delivery service cuts its prices while drivers earn more per trip. What records could tell you whether investors or lower costs paid for the difference?
+F3|Suppose tipped workers get the same minimum wage as other workers. How would you tell whether a change in tips came from wages or new menu prices?
+@02|Q012|Inflation and the price level
+R0|What does an annual inflation rate measure?
+P1|If prices rise more slowly than last year, what does that tell you about the size of your grocery bill?
+A2|A basket costs $100. Its price rises 10% one year and 2% the next. What does it cost after both increases?
+C2|Your pay rises 3% while the basket you buy rises 5%. What fraction of your old basket can your new pay buy?
+F1|Inflation falls to zero after a year of steep increases. What happens to the price level if inflation stays at zero?
+A2|A price rises from $80 to $100. What percentage decrease would bring it back to $80?
+C3|Inflation falls while the cost of your usual purchases rises faster. How could the mix of goods in the official index explain the difference?
+F2|Your rent stays fixed while all other prices rise 10%. If rent took half your budget, how much more does the same lifestyle cost?
+@03|Q020|One mortgage payment
+R0|Which two parts of a mortgage payment cover the loan itself, apart from taxes and insurance?
+P1|Your monthly loan payment stays the same. Why might the amount you still owe fall faster in later years?
+A2|You owe $80,000. Interest for the month is 0.5% of the opening balance. You pay $700. How much principal did you repay?
+C2|Your starting balance is $50,000. The monthly interest rate is 1%. You pay $800 at month’s end. What interest will you owe for the next month?
+F1|Suppose your lender charges interest on the original amount every month. Would the split of a fixed payment change as you repay the loan?
+A2|This month you pay $900 in principal and interest. Interest accounts for $375. If the starting balance was $75,000, what balance remains?
+C3|Your statement shows a larger payment this month but less principal repaid. Which loan terms and charges would you check before reporting a mistake?
+F2|You pay an extra $1,000 toward principal today. The monthly rate is 0.5%. How much does this reduce next month’s interest?
+@04|Q027|The price of a promise
+R0|For a fixed-rate bond, what is the difference between its coupon rate and its market yield?
+P1|A buyer offers less for your bond even though the issuer still promises the same payments. What might have changed for the buyer?
+A2|A bond pays $110 in one year and nothing before then. What price gives the buyer a 10% return?
+C2|A bond pays $105 in one year and nothing else. If its price falls from $100 to $95, how does its yield change?
+F1|Market rates fall instead of rising. With no change in credit risk, what happens to the price of an existing fixed-rate bond?
+A2|You pay $980 for a bill that pays $1,000 in one year. What return do you earn if the issuer pays in full?
+C3|Two bonds promise the same amount at maturity. One matures next year and one in ten years. Why might the same rate change affect their prices differently?
+F2|A bond’s only payment is $100 in one year. If inflation is 25%, what is that payment worth in today’s dollars?
+@05|Q046|The overnight rate
+R0|Who sets the target range for the federal funds rate?
+P1|Why might two overnight loans between banks carry different rates on the same day?
+A2|The target range runs from 4% to 4.25%. The effective rate is 4.18%. If the Fed raises both limits by 25 basis points, where would 4.18% sit relative to the new range?
+C2|A bank borrows $2 million for one night at 4.5% a year. Use a 360-day year. What does it owe tomorrow, including principal?
+F1|Suppose the Fed raises the target range but leaves the rates on its own facilities unchanged. Why might the market rate lag?
+A2|The effective overnight rate moves from 4.10% to 4.35%. By how many basis points did it rise?
+C3|The overnight rate rises but a bank’s average funding cost barely changes. What would you look for in its mix of deposits and loans?
+F3|Imagine banks have far fewer reserves to lend. What would you check before assuming the Fed can steer rates in the same way?
+@06|Q049|Cash before closing time
+R0|What is the difference between a bank’s ability to pay today and its ability to repay all debts over time?
+P1|A bank owns valuable loans. Why might a line of customers asking for cash still worry its manager?
+A2|A bank has $5 million in cash. Customers ask for $9 million today. What is the immediate shortfall?
+C2|A bank needs $8 million in cash. It can borrow 80% of the market value of its bonds. How much bond collateral must it offer?
+F1|If customers could withdraw only after giving a month’s notice, what part of a bank run would change?
+A2|A bank must raise $6 million today. It can sell loans for 75% of face value. What face value must it sell?
+C3|A solvent bank sells loans at a loss to pay depositors. When could raising cash this way leave it unable to repay its remaining debts?
+F3|Two banks hold the same loans. Only one has access to emergency funding. How would you test whether that access changed depositors’ decisions to withdraw?
+@07|Q042|Interest on public debt
+R0|What does a government include in its debt service payments?
+P1|Why might a rise in market rates affect a government’s interest bill gradually rather than all at once?
+A2|A government borrows $1 billion at 4% for a year. How much interest falls due at year’s end?
+C2|A government owes $100 billion. It refinances one quarter at 6% instead of 2%. What is the increase in annual interest on that portion?
+F1|Suppose none of a government’s fixed-rate debt falls due for ten years. What happens to the payments on that debt when market rates rise today?
+A2|A government takes in $50 billion and spends $48 billion before interest. Interest costs $5 billion. How much new borrowing does it need if it uses no savings?
+C3|A country’s debt rises but its interest bill falls. How could the mix of old and new debt explain both changes?
+F4|Two countries face the same jump in interest rates. One refinances much sooner than the other. How would you test whether the timing caused a difference in later borrowing costs?

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Economics · Questions</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{--ink:#183934;--rust:#914b26;--line:#d6d9cd;--paper:#fcfbf6;--mint:#e6eee7}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui}
+header,.wrap{max-width:1150px;margin:auto;padding:24px 30px}
+header,nav,.tools,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line)}header a:first-child{font:italic 26px Georgia}
+nav{justify-content:start;gap:7px}a{color:#176056;text-underline-offset:3px}header a,aside a,nav a{text-decoration:none}
+.wrap{display:grid;grid-template-columns:264px minmax(0,1fr);gap:6%}
+aside{position:sticky;top:10px;max-height:96vh;overflow-y:auto}
+aside a{display:block;padding:7px 8px;font-size:14px;border-radius:5px}
+aside a b{font:12px ui-monospace,monospace;color:var(--rust);padding-right:9px}
+aside a.active,aside a:hover{background:var(--mint)}
+h1,h2,h3{font:normal 40px/1.1 Georgia;margin:10px 0 20px}
+h1{font-size:clamp(30px,4vw,43px)}h2{font-size:27px;margin:22px 0 8px}
+aside h3,.k{font:700 11px/1.5 system-ui;letter-spacing:1.4px;text-transform:uppercase;color:var(--rust)}
+aside h3{margin:15px 8px 5px}
+button,select,.btn,nav a{border:1px solid #becdc5;border-radius:5px;background:transparent;color:var(--ink);padding:8px 12px;font:500 14px/1.4 system-ui;cursor:pointer;text-decoration:none}
+button:hover,.btn:hover,nav a:hover{background:var(--mint)}
+nav a.active{color:white;background:var(--ink)}
+summary{cursor:pointer;color:#266359;font-size:14px;font-weight:600}
+details{margin:18px 0}p{margin:10px 0}small{font-size:14px;color:#46635d}
+.question{display:grid;grid-template-columns:58px 1fr;gap:12px;border-top:1px solid var(--line);padding:19px 0;overflow-wrap:anywhere}
+.question p{font:20px/1.48 Georgia;margin:0 0 8px;max-width:62ch}
+.setup,.follow{color:#3d514c}
+.ask{display:block;font-weight:normal;font-size:1.08em;line-height:1.38}
+.setup+.ask{margin-top:6px}
+.follow{display:block;margin-top:5px;font-size:.95em}
+.question .minor{display:inline-block;padding:4px 0}
+.question .minor+.minor{margin-left:16px}
+.id:hover{text-decoration:underline}
+.tools{margin-bottom:16px}
+.printTitle{display:none}
+#choose{min-width:0;max-width:100%;flex:1}
+#begin,.next{background:var(--ink);color:white;text-decoration:none}
+#position{font-size:14px;font-variant-numeric:tabular-nums}
+.reading aside,.reading #mobile,.reading #actions,.reading #edition,.reading #menu,.reading #links{display:none}
+.reading .wrap{display:block;max-width:790px}
+.reading h1{font-size:clamp(23px,3vw,34px)}
+.reading .question{display:block;padding:22px 0 5px}
+.reading .question>div:first-child{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+.reading .question br{display:none}
+.reading .question p{font-size:clamp(20px,2.4vw,24px);line-height:1.55}
+.reading .setup .fact{display:block;margin-top:6px}
+.reading .setup+.ask{margin-top:18px}
+.reading .follow{margin-top:12px}
+.reading footer{margin-top:14px}
+button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #b57038;outline-offset:4px}
+.id{font:600 13px/1.6 ui-monospace,monospace;color:var(--rust);text-decoration:none}
+.question b, .minor{font:500 13px system-ui;color:#426660}
+.side{background:var(--mint);border-radius:7px;padding:16px 20px;margin:20px 0}
+.path{margin:15px 0;line-height:2;font:20px/2 Georgia}
+.path span{color:var(--rust);padding:0 6px}
+footer{border-top:1px solid var(--line);padding:18px 0 40px;margin-top:22px}
+footer a{font-size:14px}#mobile{display:none}
+@media(max-width:820px){.wrap{display:block}aside{display:none}#mobile{display:block;width:100%;margin-bottom:20px}header,.wrap{padding:18px}button,select,.btn,nav a{padding:8px}.question{grid-template-columns:45px 1fr}.question p{font-size:18px}.side{padding:12px}}
+@media print{header,nav,aside,footer,.tools,#mobile,details,.minor{display:none!important}.printTitle{display:block}.wrap{display:block;padding:0}.question{break-inside:avoid;padding:8px 0}.question p{font-size:13pt}h1{font-size:23pt}h2{font-size:16pt}}
+</style>
+<header><a href="#01">Economics</a><div id="actions" class="row"></div></header>
+<div class="wrap">
+<aside id="rail"></aside>
+<main>
+<select id="mobile" aria-label="Cell"></select>
+<div id="edition" hidden class="side">
+<b>6 × 4 inches · landscape · actual size</b>
+<p>Front then back. For a side-to-side flip use short-edge duplex.</p>
+<div class="row"><a class="btn" href="pilot-01.pdf">2 sample cards</a><a class="btn" href="core-15.pdf">15 cards · each family once</a><a class="btn" href="deck-56.pdf">56 cards · with overlaps</a></div>
+</div>
+<div class="k" id="mark"></div>
+<h1 id="heading" tabindex="-1"></h1>
+<nav id="menu" class="tools" aria-label="Qsets">
+ <select id="choose" aria-label="Choose a qset"></select>
+ <a id="begin" class="btn" href="#01A/1">One at a time</a>
+</nav>
+<section id="panel"></section>
+<div id="links"></div>
+<footer id="foot"></footer>
+</main></div>
+<script>
+const {cells,questions,levels,originals,qsets,titles}=/*DATA*/;
+const $=id=>document.getElementById(id),esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;');
+/*PROMPT*/
+const reserve=!!qsets['01R'], keys=Object.keys(cells).sort(), start=reserve?'R':'A';
+const places=new Map();
+$('actions').innerHTML=reserve?'<a href="index.html">Practice qsets</a>':'<a href="reserve.html">Other ways to ask</a><button id="paper">Print editions</button>';
+if(!reserve)$('paper').onclick=()=>$('edition').hidden=!$('edition').hidden;
+for(const k of keys){
+ const group=({'01':'Households','03':'Assets and credit','05':'Policy and banking'})[k];
+ if(group)$('rail').insertAdjacentHTML('beforeend',`<h3>${group}</h3>`);
+ $('rail').insertAdjacentHTML('beforeend',`<a href="#${k}"><b>${k}</b>${cells[k].title}</a>`);
+ $('mobile').add(new Option(`${k}  ${cells[k].title}`,k));
+}
+function display(){
+ const [token,step,otherForm]=location.hash.slice(1).split('/');
+ const focus=Object.hasOwn(questions,token)?token:null;
+ const origin=focus?Object.keys(qsets).find(set=>qsets[set].includes(focus)):token;
+ const k=cells[origin.slice(0,2)]?origin.slice(0,2):'01', c=cells[k];
+ const code=Object.hasOwn(qsets,origin)?origin:k+start;
+ const ids=focus?[focus]:qsets[code], i=keys.indexOf(k);
+ const position=Number(step), single=!focus&&Number.isInteger(position)&&position>0&&position<=ids.length;
+ document.body.classList.toggle('reading',single);
+ $('mobile').value=k;
+ $('rail').querySelectorAll('a').forEach(a=>a.classList.toggle('active',a.hash==='#'+k));
+ $('mark').textContent=`Econ  /  ${focus||'qset '+code}  ·  ${focus?'Focus':single?`${position} of ${ids.length}`:`${ids.length} questions`}`;
+ $('heading').textContent=single||reserve?titles[code]:c.title;
+ document.title=`${focus||code} · ${$('heading').textContent}`;
+ const nav=(id,label)=>`<a class="${!focus&&code===id?'active':''}" href="#${id}" title="${titles[id]||label}">${label}</a>`;
+ $('choose').replaceChildren();
+ for(const [id,members] of Object.entries(qsets)){
+  if(id.startsWith(k))$('choose').add(new Option(`${id} · ${titles[id]} (${members.length})`,id));
+ }
+ $('choose').value=code;
+ $('choose').hidden=reserve;
+ if(single)places.set(code,{position,hash:location.hash});
+ const place=places.get(code);
+ $('begin').href=place?.hash||'#'+code+'/1';
+ $('begin').textContent=place?`Resume · ${place.position} of ${ids.length}`:'One at a time';
+ $('menu').hidden=!!focus;
+ const alternate=id=>questions[id].family+(id.endsWith('a')?'b':'a');
+ function row(id,j){
+  const q=questions[id],other=alternate(id);
+  const view=focus?'#'+other:`#${code}/${j+1}${single&&otherForm==='alt'?'':'/alt'}`;
+  const form=reserve?`<span class="minor">${q.form}</span>`:
+   `<a class="minor" href="${view}">${single&&otherForm==='alt'?'Original wording':'Another wording'} · L${questions[other].level}</a>`;
+  const read=single||focus?'':`<a class="minor" href="#${code}/${j+1}">Focus here</a>`;
+  return `<article class="question"><div><a class="id" href="#${id}" aria-label="Qsets for ${id}">${id}</a><br><b title="${levels[q.level]}">L${q.level}</b></div><div><p>${promptText(q.text)}</p>${form}${read}</div></article>`;
+ }
+ if(single){
+  const id=ids[position-1];
+  $('panel').innerHTML=row(!reserve&&otherForm==='alt'?alternate(id):id,position-1);
+  $('foot').innerHTML=`<a class="btn" href="#${code}">All ${ids.length}</a>
+   <span id="position">${position} / ${ids.length}</span>
+   <nav aria-label="Questions">${position>1?nav(`${code}/${position-1}`,'← Previous'):''}
+   <a class="btn next" href="#${position<ids.length?code+'/'+(position+1):code}">${position<ids.length?'Next →':'Back to qset'}</a></nav>`;
+ }else if(focus){
+  const family=questions[focus].family;
+  const memberships=Object.keys(qsets).filter(b=>qsets[b].some(id=>questions[id].family===family));
+  $('panel').innerHTML=`<h2>${levels[questions[focus].level]}</h2>`+row(focus,0)+
+    `<details><summary>Original question · ${family}</summary>${originals[family].split('\n\n').map(t=>`<p>${esc(t)}</p>`).join('')}</details>`+
+    '<nav aria-label="Related qsets">'+memberships.map(b=>nav(b,'qset '+b+' · '+titles[b])).join('')+'</nav>';
+ }else if(code.endsWith('C')){
+  $('panel').innerHTML=c.halves.map((title,j)=>`<h2>${title}</h2>`+ids.slice(4*j,4*j+4).map((id,n)=>row(id,4*j+n)).join('')).join('');
+ }else{
+  $('panel').innerHTML=(reserve?'':`<h2 class="printTitle">${titles[code]}</h2>`)+ids.map(row).join('');
+ }
+ const [x,y,z,d]=c.nodes.map(esc),arrow='<span>— ? →</span>';
+ const related=reserve?'':Object.entries(c.connections).map(([id,sets])=>`<p>${id}　${sets.map(n=>`<a href="#${n}">${n} · ${esc(titles[n])}</a>`).join(' / ')}</p>`).join('');
+ $('links').innerHTML=(reserve?'':`<details><summary>Connections · ${c.place}</summary>
+ <div class="side"><div class="k">Reconstruct the relations</div><div class="path">${x}${arrow}${y}${arrow}${z}<br>${x}${arrow}${z}<br>${x}${arrow}${d}</div>
+  </div>${related}</details>`)
+ +`<details><summary>Levels</summary><p>${levels.map((name,n)=>`L${n} · ${name}`).join('　')}</p></details>`;
+ if(!single)$('foot').innerHTML=[i-1,i+1].map(j=>keys[j]?`<a href="#${keys[j]}">${j<i?'← ':''}${keys[j]} · ${cells[keys[j]].title}${j>i?' →':''}</a>`:'<span></span>').join('');
+ if(!reserve)$('actions').querySelector('a').href='reserve.html#'+k;
+ else $('actions').querySelector('a').href='index.html#'+k;
+ window.scrollTo(0,0);
+ if(single)$('heading').focus({preventScroll:true});
+}
+$('mobile').onchange=e=>location.hash=e.target.value;
+$('choose').onchange=e=>location.hash=e.target.value;
+window.onhashchange=display;display();
+</script></html>

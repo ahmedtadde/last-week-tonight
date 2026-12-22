@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Economics · 6 × 4</title>
+<style>
+@page{size:6in 4in;margin:0}
+*{box-sizing:border-box}body{margin:0;color:#193d3a;background:#deddd6;font:11pt/1.28 Georgia,serif}
+article{background:white;width:6in;height:4in;padding:.21in .25in;break-after:page;display:flex;flex-direction:column}
+article:last-child{break-after:auto}
+body.core article:not(.core),body.pilot article:not(.pilot){display:none}
+header,footer{display:flex;justify-content:space-between;font:600 8pt/1.3 system-ui;letter-spacing:.7px;text-transform:uppercase;color:#825026}
+header{border-bottom:1px solid #9aaea8;padding-bottom:4pt}
+footer{border-top:1px solid #9aaea8;padding-top:4pt}
+h2{margin:6pt 0 0;font:normal 17pt/1.1 Georgia}
+.space{display:flex;flex-direction:column;justify-content:space-evenly;flex:1;min-height:0}
+.q{display:grid;grid-template-columns:40pt 1fr;gap:4pt}
+.q+.q{margin-top:3pt}
+.qid{font:600 8.3pt/1.45 system-ui;color:#855425;padding-top:1.4pt}
+.ask{display:block;font-weight:normal;color:#102b29}
+.setup,.follow{color:#39504d}
+.follow{font-style:italic}
+.flow .ask{display:inline;font-weight:bold}
+.duo .q{font-size:13pt}
+.duo .ask{margin-top:3pt}
+.blank{flex:1;background:repeating-linear-gradient(transparent 0 30px,#d6e2dc 30px 31px)}
+@media screen{article{margin:16px auto}}
+</style>
+<body>
+<script>
+const {questions,qsets,cells,titles,version,editions}=/*DATA*/;
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;');
+/*PROMPT*/
+const prompts=ids=>ids.map(id=>`<div class="q"><span class="qid">${id}<br>L${questions[id].level}</span><div>${promptText(questions[id].text)}</div></div>`).join('');
+for(const [id,ids] of Object.entries(qsets)){
+ const k=id.slice(0,2), letter=id[2], c=cells[k];
+ const cls=Object.keys(editions).filter(name=>editions[name].includes(id)).join(' ');
+ function face(side,head,body,foot){
+  document.body.insertAdjacentHTML('beforeend',`<article data-id="${id}" class="${cls} ${ids.length===2?'duo':''}">
+  <header><span>qset ${id}　/　${c.title}</span><span>${side}</span></header>
+  <h2>${head}</h2><div class="space">${body}</div>
+  <footer><span>${foot}</span><span>Econ　•　${version}</span></footer></article>`);
+ }
+ const other=letter==='H'?c.bridge:k+'H';
+ face('01 / 02',letter==='C'?c.halves[0]:titles[id],prompts(ids.slice(0,4)),letter==='C'?'Four more on reverse':`Related　${k}C · ${other}`);
+ if(letter==='C'){
+  face('02 / 02',c.halves[1],prompts(ids.slice(4)),`Related　${k}A · ${k}B`);
+ }else{
+  face('02 / 02',c.place,`<div class="blank"></div>`,ids.join('　↔　'));
+ }
+}
+for(const side of document.querySelectorAll('article')){
+ const panel=side.querySelector('.space');
+ const crowded=()=>panel.scrollHeight>panel.clientHeight+1;
+ if(crowded())panel.style.fontSize='10.5pt';
+ if(crowded())panel.classList.add('flow');
+ if(crowded())panel.style.fontSize='10pt';
+}
+</script></body></html>
