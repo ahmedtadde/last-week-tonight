@@ -1,6 +1,0 @@
-<!-- Built by tools/questions.py -->
-# #l3
-
-[← Tags](../tags.md#l3)
-
-[Q033](../../../questions.md#q033) · [Q037](../../../questions.md#q037) · [Q039](../../../questions.md#q039) · [Q040](../../../questions.md#q040) · [Q042](../../../questions.md#q042) · [Q043](../../../questions.md#q043) · [Q053](../../../questions.md#q053) · [Q055](../../../questions.md#q055) · [Q056](../../../questions.md#q056) · [Q057](../../../questions.md#q057) · [Q058](../../../questions.md#q058) · [Q062](../../../questions.md#q062) · [Q065](../../../questions.md#q065) · [Q070](../../../questions.md#q070) · [Q073](../../../questions.md#q073) · [Q078](../../../questions.md#q078) · [Q081](../../../questions.md#q081) · [Q086](../../../questions.md#q086) · [Q089](../../../questions.md#q089) · [Q094](../../../questions.md#q094) · [Q097](../../../questions.md#q097) · [Q102](q101.md#q102) · [Q105](q101.md#q105) · [Q110](q101.md#q110) · [Q113](q101.md#q113) · [Q118](q101.md#q118) · [Q121](q101.md#q121) · [Q126](q101.md#q126) · [Q129](q101.md#q129) · [Q134](q101.md#q134) · [Q137](q101.md#q137) · [Q142](q101.md#q142) · [Q145](q101.md#q145) · [Q150](q101.md#q150) · [Q153](q101.md#q153) · [Q158](q101.md#q158) · [Q161](q101.md#q161) · [Q166](q101.md#q166) · [Q169](q101.md#q169) · [Q174](q101.md#q174) · [Q177](q101.md#q177) · [Q182](q101.md#q182) · [Q185](q101.md#q185)

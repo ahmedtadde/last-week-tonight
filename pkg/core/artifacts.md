@@ -1,6 +1,6 @@
 # Artifacts
 
-[wkdim](../../README.md) · [Questions](../../questions.md)
+[wkdim](../../README.md)
 
 ## In This Economy?
 
