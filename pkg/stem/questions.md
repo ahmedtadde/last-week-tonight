@@ -1,6 +1,6 @@
 # Reinforcement learning
 
-## Qset 01 · What can a score tell you?
+## What can a score tell you?
 
 - A robot can pick up a cup three ways. It tries one grip and scores 3 points. What does that score tell you about the other two grips?
 
@@ -18,7 +18,7 @@
 
   #reinforcement-learning #feedback #decision-making #l3
 
-## Qset 02 · Choosing what to try
+## Choosing what to try
 
 - Your robot knows where each move leads and how many points it earns. What does the robot still have to decide?
 
@@ -36,7 +36,7 @@
 
   #reinforcement-learning #feedback #decision-making #l4
 
-## Qset 03 · Policy, value and model
+## Policy, value and model
 
 - A maze program chooses a move, predicts the next room and estimates the final score. Which job belongs to the policy, which to the model and which to the value function?
 
@@ -70,7 +70,7 @@
 
   #reinforcement-learning #policy #value #models #l4
 
-## Qset 04 · Learning from a move
+## Learning from a move
 
 - You consider moves A, B and C. You rate B highest but play C. Which move was greedy, and which one did your opponent get to answer?
 
@@ -88,7 +88,7 @@
 
   #reinforcement-learning #games #self-play #l3
 
-## Qset 05 · Playing against different opponents
+## Playing against different opponents
 
 - You win 3 of 4 games from one position and 5 of 10 from a rotated copy. What is the combined win rate, and when is it reasonable to combine the results?
 
@@ -106,7 +106,7 @@
 
   #reinforcement-learning #games #self-play #l4
 
-## Qset 06 · A first impression
+## A first impression
 
 - A slot machine has paid an average of 3 points so far. Your next pull pays 7. Which number is the new reward, and which is your earlier estimate?
 
@@ -116,7 +116,7 @@
 
   #reinforcement-learning #bandits #exploration #l1
 
-## Qset 07 · Two ways to pick the favorite
+## Two ways to pick the favorite
 
 - You have four moves and one clear favorite. On 80% of turns you play the favorite. On the rest you draw from all four with equal chances. How often do you play each move?
 
@@ -126,7 +126,7 @@
 
   #reinforcement-learning #bandits #exploration #l1
 
-## Qset 08 · Ties and random choices
+## Ties and random choices
 
 - Two of four moves tie for first. On 80% of turns you draw from the two leaders. Otherwise you draw from all four. Each draw is fair. How often do you play one of the leaders?
 
@@ -136,7 +136,7 @@
 
   #reinforcement-learning #bandits #exploration #l3
 
-## Qset 09 · When exploration stops
+## When exploration stops
 
 - A always pays 1. B pays 0 or 4 with equal chances on each play. You try each once, then always pick the higher average. What is the chance you never play B again?
 
@@ -146,7 +146,7 @@
 
   #reinforcement-learning #bandits #exploration #l4
 
-## Qset 10 · Counts and weights
+## Counts and weights
 
 - You play machine A twice and B seven times. You play A once more. How many payouts now count toward A’s average?
 
@@ -164,7 +164,7 @@
 
   #reinforcement-learning #bandits #estimation #l2
 
-## Qset 11 · When the average changes
+## When the average changes
 
 - Two machines both average 4 points. You played one twice and the other 200 times. Both now pay 10. Why do you need the play counts to update the averages?
 
@@ -182,7 +182,7 @@
 
   #reinforcement-learning #bandits #estimation #l4
 
-## Qset 12 · High starting estimates
+## High starting estimates
 
 - You give every machine a starting score of 10 before you play. What does the 10 represent?
 
@@ -200,7 +200,7 @@
 
   #reinforcement-learning #bandits #exploration #optimism #l3
 
-## Qset 13 · Exploration bonuses
+## Exploration bonuses
 
 - On turn t a machine gets a bonus of √(ln t / N). N counts past plays of that machine. What happens to the bonus if you leave the machine alone for ten turns?
 
@@ -218,7 +218,7 @@
 
   #reinforcement-learning #bandits #exploration #optimism #l4
 
-## Qset 14 · How softmax uses scores
+## How softmax uses scores
 
 - A player gives each move a weight of exp(score). The chance of each move depends on its share of the total weight. What can you tell from one move’s score of 4 alone?
 
@@ -236,7 +236,7 @@
 
   #reinforcement-learning #bandits #policy-gradients #l3
 
-## Qset 15 · Rewards and baselines
+## Rewards and baselines
 
 - A player raises a move’s score for rewards above a baseline and lowers it for rewards below that baseline. How could earning 5 points make the player less likely to repeat a move?
 
@@ -254,7 +254,7 @@
 
   #reinforcement-learning #bandits #policy-gradients #l4
 
-## Qset 16 · What is a signal worth?
+## What is a signal worth?
 
 - A light flashes. You choose a machine and see the payout. Your choice has no effect on later rounds. Which part of this bandit problem gives you context?
 
@@ -272,7 +272,7 @@
 
   #reinforcement-learning #bandits #context #l3
 
-## Qset 17 · How today’s choice affects tomorrow
+## How today’s choice affects tomorrow
 
 - A light tells you when all the machines will pay more. Why might the light be useless for choosing a machine?
 
@@ -290,7 +290,7 @@
 
   #reinforcement-learning #bandits #context #l4
 
-## Qset 18 · A fair comparison
+## A fair comparison
 
 - At the start of a run, you draw a mean payout for each machine. Each play adds fresh random noise to that mean. Which quantities stay fixed for the whole run?
 
@@ -308,7 +308,7 @@
 
   #reinforcement-learning #experiments #measurement #l4
 
-## Qset 19 · When the winner changes
+## When the winner changes
 
 - You pick the best machine more often than I do. How could I still earn more on average per turn, even in the long run?
 
@@ -326,7 +326,7 @@
 
   #reinforcement-learning #experiments #measurement #l3
 
-## Qset 20 · Who controls what?
+## Who controls what?
 
 - A robot sees a parcel and selects a chute. It gets a score and sees the next parcel. Which signals does the robot send, and which does it receive?
 
@@ -344,7 +344,7 @@
 
   #reinforcement-learning #state #markov-property #l3
 
-## Qset 21 · What the state leaves out
+## What the state leaves out
 
 - A robot takes two different routes to the same displayed state. It makes the same move in both cases. For the state to be Markov, what must match about the next state and reward?
 
@@ -362,7 +362,7 @@
 
   #reinforcement-learning #state #markov-property #l3
 
-## Qset 22 · Destinations and rewards
+## Destinations and rewards
 
 - In a Markov decision process, a table lists the probability of each pair of next state and reward. Which two inputs do you hold fixed when you check that the probabilities add to 1?
 
@@ -380,7 +380,7 @@
 
   #reinforcement-learning #dynamics #probability #l1
 
-## Qset 23 · What an average can hide
+## What an average can hide
 
 - A robot searches for cans. In 70% of searches its battery stays low and it earns 2 points on average. Otherwise it gets a recharge and loses 3 points. Can you give two different payout rules that fit?
 
@@ -398,7 +398,7 @@
 
   #reinforcement-learning #dynamics #probability #l4
 
-## Qset 24 · Winning or scoring points?
+## Winning or scoring points?
 
 - A runner wants first place. A win pays 10 points. The coach says to stay in the inside lane. Which part is the goal, which is the reward and which is a tactic?
 
@@ -416,7 +416,7 @@
 
   #reinforcement-learning #rewards #incentives #l3
 
-## Qset 25 · Paying for each step
+## Paying for each step
 
 - A robot has three turns. Each lap takes one turn and earns 2 points. Exiting earns 5 and ends the game. There is no discount. How do these plans rank: exit now, take three laps, or take two laps then exit?
 
@@ -434,7 +434,7 @@
 
   #reinforcement-learning #rewards #incentives #l3
 
-## Qset 26 · Rewards over time
+## Rewards over time
 
 - A move at time t earns reward Rₜ₊₁. Which reward gets full weight in the return from t, and what remains after the task ends?
 
@@ -452,7 +452,7 @@
 
   #reinforcement-learning #returns #discounting #l3
 
-## Qset 27 · Did the task end or the recording stop?
+## Did the task end or the recording stop?
 
 - A move earns 1 point. You stay in S 60% of the time and finish in T otherwise. After that, T pays nothing. What transition rows for S and T let you continue the calculation after the game ends?
 
@@ -470,7 +470,7 @@
 
   #reinforcement-learning #returns #discounting #l4
 
-## Qset 28 · Who picks the first move?
+## Who picks the first move?
 
 - A player follows policy π. In qπ(s,a), which move do you specify that you leave open in vπ(s)?
 
@@ -488,7 +488,7 @@
 
   #reinforcement-learning #policy #value #l2
 
-## Qset 29 · What can you infer from past games?
+## What can you infer from past games?
 
 - Two games start in the same state. The player uses the same policy but earns different totals. How can the starting state still have one value?
 
@@ -506,7 +506,7 @@
 
   #reinforcement-learning #policy #value #l4
 
-## Qset 30 · Checking a value prediction
+## Checking a value prediction
 
 - A player picks a move at random. The world then draws a reward and a new state. Which two probability distributions do you need to predict the return?
 
@@ -540,7 +540,7 @@
 
   #reinforcement-learning #bellman-equations #value #l4
 
-## Qset 31 · When moves tie
+## When moves tie
 
 - In a finite discounted decision problem, what does the star in v∗ or q∗ mean?
 
@@ -558,7 +558,7 @@
 
   #reinforcement-learning #optimality #planning #l3
 
-## Qset 32 · Is it worth looking ahead?
+## Is it worth looking ahead?
 
 - You know the optimal value of every state but have no map. What could a table of optimal action values tell you about your next move?
 

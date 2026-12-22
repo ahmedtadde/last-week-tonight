@@ -1,6 +1,6 @@
 # Economics and finance
 
-## Qset 01 · What the numbers miss
+## What the numbers miss
 
 - What does it mean to have a “strong” economy? Strong for whom?
 
@@ -18,7 +18,7 @@
 
   #sentiment #forecasting #feedback-loops #l3
 
-## Qset 02 · What a paycheck buys
+## What a paycheck buys
 
 - Why might pay raises lag price increases? Once inflation slows, what would it take for a worker to recover the purchasing power they lost?
 
@@ -38,7 +38,7 @@
 
   #households #risk #decision-making #l3
 
-## Qset 03 · Prices and purchasing power
+## Prices and purchasing power
 
 - How can inflation fall while prices keep rising? What would it take for the overall price level to return to where it was before a surge in inflation?
 
@@ -48,7 +48,7 @@
 
   #debt #deflation #purchasing-power #l2
 
-## Qset 04 · What keeps inflation going?
+## What keeps inflation going?
 
 - Why does creating money sometimes coincide with little inflation and other times with a collapse in the currency’s purchasing power?
 
@@ -66,7 +66,7 @@
 
   #inflation #wages #profits #l3
 
-## Qset 05 · Housing supply and rent
+## Housing supply and rent
 
 - If a city allows more homes on each lot, what else has to happen before people can move into more homes?
 
@@ -76,7 +76,7 @@
 
   #housing #rent #interest-rates #l3
 
-## Qset 06 · Mortgages and bonds
+## Mortgages and bonds
 
 - On a fixed-rate, fully amortizing mortgage, why does the same monthly payment of principal and interest pay down more debt in year twenty than in year one? How would you read that off the amortization schedule?
 
@@ -94,7 +94,7 @@
 
   #bonds #interest-rates #public-debt #l1
 
-## Qset 07 · Borrowing and default
+## Borrowing and default
 
 - If I buy a company’s bond rather than its stock, what claim do I have on its cash, and where do I stand if it fails? Which risks remain?
 
@@ -112,7 +112,7 @@
 
   #credit #derivatives #risk #l1
 
-## Qset 08 · Profits and share prices
+## Profits and share prices
 
 - If a company earns a dollar, what can it pay out or retain? Why might its shareholders make a capital gain or loss either way?
 
@@ -130,7 +130,7 @@
 
   #firms #debt #interest-rates #l3
 
-## Qset 09 · How the Federal Reserve sets rates
+## How the Federal Reserve sets rates
 
 - What is the Federal Reserve responsible for, and which of those outcomes can it influence only indirectly?
 
@@ -148,7 +148,7 @@
 
   #interest-rates #inflation #prices #l1
 
-## Qset 10 · Who feels a change in policy?
+## Who feels a change in policy?
 
 - Can a government’s budget stimulate spending while its central bank tries to slow it? How would we tell which effect is larger?
 
@@ -166,7 +166,7 @@
 
   #interest-rates #monetary-policy #financial-crises #l4
 
-## Qset 11 · When banks need cash
+## When banks need cash
 
 - If a bank has enough assets to repay depositors over time, how can it still fail when many depositors want cash today?
 
@@ -184,7 +184,7 @@
 
   #federal-reserve #funding #liquidity #l1
 
-## Qset 12 · Warning signs of a downturn
+## Warning signs of a downturn
 
 - How fast did the U.S. economy grow before 1913, how often was that growth interrupted by banking panics, and what changed after the Fed was created?
 
@@ -194,7 +194,7 @@
 
   #housing #recessions #forecasting #l3
 
-## Qset 13 · Government borrowing
+## Government borrowing
 
 - What are the strongest arguments for and against a U.S. debt ceiling separate from the votes that authorize spending and taxes?
 
@@ -212,7 +212,7 @@
 
   #public-debt #borrowing-costs #feedback-loops #l3
 
-## Qset 14 · Growth, jobs and trade
+## Growth, jobs and trade
 
 - How would a government guided by ecological economics decide what should grow, what should shrink, and what to measure instead of GDP alone? Where would degrowth and post-growth advocates disagree?
 
@@ -222,7 +222,7 @@
 
   #wages #trade #employment #l3
 
-## Qset 15 · When public debt comes under pressure
+## When public debt comes under pressure
 
 - **Bank–sovereign doom loop.** How can a fall in the value of government bonds weaken the banks that hold them? When can the cost of rescuing those banks undermine confidence in the government’s debt and drive bond prices down again?
 
