@@ -2,372 +2,629 @@
 
 ## bandits
 
-[Q083](../stem/questions.md#q083) · [Q084](../stem/questions.md#q084) · [Q085](../stem/questions.md#q085) · [Q086](../stem/questions.md#q086) · [Q087](../stem/questions.md#q087) · [Q088](../stem/questions.md#q088) · [Q089](../stem/questions.md#q089) · [Q090](../stem/questions.md#q090) · [Q091](../stem/questions.md#q091) · [Q092](../stem/questions.md#q092) · [Q093](../stem/questions.md#q093) · [Q094](../stem/questions.md#q094) · [Q095](../stem/questions.md#q095) · [Q096](../stem/questions.md#q096) · [Q097](../stem/questions.md#q097) · [Q098](../stem/questions.md#q098) · [Q099](../stem/questions.md#q099) · [Q100](../stem/questions.md#q100) · [Q101](../stem/questions.md#q101) · [Q102](../stem/questions.md#q102) · [Q103](../stem/questions.md#q103) · [Q104](../stem/questions.md#q104) · [Q105](../stem/questions.md#q105) · [Q106](../stem/questions.md#q106) · [Q107](../stem/questions.md#q107) · [Q108](../stem/questions.md#q108) · [Q109](../stem/questions.md#q109) · [Q110](../stem/questions.md#q110) · [Q111](../stem/questions.md#q111) · [Q112](../stem/questions.md#q112) · [Q113](../stem/questions.md#q113) · [Q114](../stem/questions.md#q114) · [Q115](../stem/questions.md#q115) · [Q116](../stem/questions.md#q116) · [Q117](../stem/questions.md#q117) · [Q118](../stem/questions.md#q118) · [Q119](../stem/questions.md#q119) · [Q120](../stem/questions.md#q120) · [Q121](../stem/questions.md#q121) · [Q122](../stem/questions.md#q122)
+- [A first impression](../stem/questions.md#qset-06--a-first-impression)
+- [Two ways to pick the favorite](../stem/questions.md#qset-07--two-ways-to-pick-the-favorite)
+- [Ties and random choices](../stem/questions.md#qset-08--ties-and-random-choices)
+- [When exploration stops](../stem/questions.md#qset-09--when-exploration-stops)
+- [Counts and weights](../stem/questions.md#qset-10--counts-and-weights)
+- [When the average changes](../stem/questions.md#qset-11--when-the-average-changes)
+- [High starting estimates](../stem/questions.md#qset-12--high-starting-estimates)
+- [Exploration bonuses](../stem/questions.md#qset-13--exploration-bonuses)
+- [How softmax uses scores](../stem/questions.md#qset-14--how-softmax-uses-scores)
+- [Rewards and baselines](../stem/questions.md#qset-15--rewards-and-baselines)
+- [What is a signal worth?](../stem/questions.md#qset-16--what-is-a-signal-worth)
+- [How today’s choice affects tomorrow](../stem/questions.md#qset-17--how-todays-choice-affects-tomorrow)
 
 ## bank-runs
 
-[Q049](../sosc/questions.md#q049)
+- [When banks need cash](../sosc/questions.md#qset-11--when-banks-need-cash)
 
 ## banking
 
-[Q004](../sosc/questions.md#q004) · [Q049](../sosc/questions.md#q049) · [Q055](../sosc/questions.md#q055)
+- [When banks need cash](../sosc/questions.md#qset-11--when-banks-need-cash)
+- [Warning signs of a downturn](../sosc/questions.md#qset-12--warning-signs-of-a-downturn)
+- [When public debt comes under pressure](../sosc/questions.md#qset-15--when-public-debt-comes-under-pressure)
 
 ## bankruptcy
 
-[Q025](../sosc/questions.md#q025)
+- [Borrowing and default](../sosc/questions.md#qset-07--borrowing-and-default)
 
 ## bellman-equations
 
-[Q171](../stem/questions.md#q171) · [Q172](../stem/questions.md#q172) · [Q173](../stem/questions.md#q173) · [Q174](../stem/questions.md#q174) · [Q175](../stem/questions.md#q175) · [Q176](../stem/questions.md#q176) · [Q177](../stem/questions.md#q177) · [Q178](../stem/questions.md#q178)
+- [Checking a value prediction](../stem/questions.md#qset-30--checking-a-value-prediction)
 
 ## bonds
 
-[Q023](../sosc/questions.md#q023) · [Q025](../sosc/questions.md#q025) · [Q026](../sosc/questions.md#q026) · [Q027](../sosc/questions.md#q027) · [Q029](../sosc/questions.md#q029) · [Q043](../sosc/questions.md#q043) · [Q055](../sosc/questions.md#q055)
+- [Mortgages and bonds](../sosc/questions.md#qset-06--mortgages-and-bonds)
+- [Borrowing and default](../sosc/questions.md#qset-07--borrowing-and-default)
+- [Government borrowing](../sosc/questions.md#qset-13--government-borrowing)
+- [When public debt comes under pressure](../sosc/questions.md#qset-15--when-public-debt-comes-under-pressure)
 
 ## borrowing-costs
 
-[Q041](../sosc/questions.md#q041) · [Q042](../sosc/questions.md#q042)
+- [Government borrowing](../sosc/questions.md#qset-13--government-borrowing)
 
 ## cash-flow
 
-[Q033](../sosc/questions.md#q033)
+- [Profits and share prices](../sosc/questions.md#qset-08--profits-and-share-prices)
 
 ## central-banks
 
-[Q044](../sosc/questions.md#q044) · [Q045](../sosc/questions.md#q045)
+- [How the Federal Reserve sets rates](../sosc/questions.md#qset-09--how-the-federal-reserve-sets-rates)
+- [Who feels a change in policy?](../sosc/questions.md#qset-10--who-feels-a-change-in-policy)
 
 ## collateral
 
-[Q050](../sosc/questions.md#q050)
+- [When banks need cash](../sosc/questions.md#qset-11--when-banks-need-cash)
 
 ## context
 
-[Q115](../stem/questions.md#q115) · [Q116](../stem/questions.md#q116) · [Q117](../stem/questions.md#q117) · [Q118](../stem/questions.md#q118) · [Q119](../stem/questions.md#q119) · [Q120](../stem/questions.md#q120) · [Q121](../stem/questions.md#q121) · [Q122](../stem/questions.md#q122)
+- [What is a signal worth?](../stem/questions.md#qset-16--what-is-a-signal-worth)
+- [How today’s choice affects tomorrow](../stem/questions.md#qset-17--how-todays-choice-affects-tomorrow)
 
 ## credit
 
-[Q022](../sosc/questions.md#q022) · [Q026](../sosc/questions.md#q026) · [Q029](../sosc/questions.md#q029) · [Q030](../sosc/questions.md#q030)
+- [Mortgages and bonds](../sosc/questions.md#qset-06--mortgages-and-bonds)
+- [Borrowing and default](../sosc/questions.md#qset-07--borrowing-and-default)
 
 ## debt
 
-[Q013](../sosc/questions.md#q013) · [Q020](../sosc/questions.md#q020) · [Q026](../sosc/questions.md#q026) · [Q031](../sosc/questions.md#q031)
+- [Prices and purchasing power](../sosc/questions.md#qset-03--prices-and-purchasing-power)
+- [Mortgages and bonds](../sosc/questions.md#qset-06--mortgages-and-bonds)
+- [Borrowing and default](../sosc/questions.md#qset-07--borrowing-and-default)
+- [Profits and share prices](../sosc/questions.md#qset-08--profits-and-share-prices)
 
 ## debt-ceiling
 
-[Q040](../sosc/questions.md#q040)
+- [Government borrowing](../sosc/questions.md#qset-13--government-borrowing)
 
 ## decision-making
 
-[Q008](../sosc/questions.md#q008) · [Q059](../stem/questions.md#q059) · [Q060](../stem/questions.md#q060) · [Q061](../stem/questions.md#q061) · [Q062](../stem/questions.md#q062) · [Q063](../stem/questions.md#q063) · [Q064](../stem/questions.md#q064) · [Q065](../stem/questions.md#q065) · [Q066](../stem/questions.md#q066)
+- [What a paycheck buys](../sosc/questions.md#qset-02--what-a-paycheck-buys)
+- [What can a score tell you?](../stem/questions.md#qset-01--what-can-a-score-tell-you)
+- [Choosing what to try](../stem/questions.md#qset-02--choosing-what-to-try)
 
 ## deflation
 
-[Q013](../sosc/questions.md#q013)
+- [Prices and purchasing power](../sosc/questions.md#qset-03--prices-and-purchasing-power)
 
 ## derivatives
 
-[Q030](../sosc/questions.md#q030)
+- [Borrowing and default](../sosc/questions.md#qset-07--borrowing-and-default)
 
 ## discounting
 
-[Q155](../stem/questions.md#q155) · [Q156](../stem/questions.md#q156) · [Q157](../stem/questions.md#q157) · [Q158](../stem/questions.md#q158) · [Q159](../stem/questions.md#q159) · [Q160](../stem/questions.md#q160) · [Q161](../stem/questions.md#q161) · [Q162](../stem/questions.md#q162)
+- [Rewards over time](../stem/questions.md#qset-26--rewards-over-time)
+- [Did the task end or the recording stop?](../stem/questions.md#qset-27--did-the-task-end-or-the-recording-stop)
 
 ## dividends
 
-[Q032](../sosc/questions.md#q032)
+- [Profits and share prices](../sosc/questions.md#qset-08--profits-and-share-prices)
 
 ## dynamics
 
-[Q139](../stem/questions.md#q139) · [Q140](../stem/questions.md#q140) · [Q141](../stem/questions.md#q141) · [Q142](../stem/questions.md#q142) · [Q143](../stem/questions.md#q143) · [Q144](../stem/questions.md#q144) · [Q145](../stem/questions.md#q145) · [Q146](../stem/questions.md#q146)
+- [Destinations and rewards](../stem/questions.md#qset-22--destinations-and-rewards)
+- [What an average can hide](../stem/questions.md#qset-23--what-an-average-can-hide)
 
 ## employment
 
-[Q007](../sosc/questions.md#q007) · [Q010](../sosc/questions.md#q010)
+- [What a paycheck buys](../sosc/questions.md#qset-02--what-a-paycheck-buys)
+- [Growth, jobs and trade](../sosc/questions.md#qset-14--growth-jobs-and-trade)
 
 ## environment
 
-[Q003](../sosc/questions.md#q003)
+- [Growth, jobs and trade](../sosc/questions.md#qset-14--growth-jobs-and-trade)
 
 ## estimation
 
-[Q091](../stem/questions.md#q091) · [Q092](../stem/questions.md#q092) · [Q093](../stem/questions.md#q093) · [Q094](../stem/questions.md#q094) · [Q095](../stem/questions.md#q095) · [Q096](../stem/questions.md#q096) · [Q097](../stem/questions.md#q097) · [Q098](../stem/questions.md#q098)
+- [Counts and weights](../stem/questions.md#qset-10--counts-and-weights)
+- [When the average changes](../stem/questions.md#qset-11--when-the-average-changes)
 
 ## experiments
 
-[Q123](../stem/questions.md#q123) · [Q124](../stem/questions.md#q124) · [Q125](../stem/questions.md#q125) · [Q126](../stem/questions.md#q126) · [Q127](../stem/questions.md#q127) · [Q128](../stem/questions.md#q128) · [Q129](../stem/questions.md#q129) · [Q130](../stem/questions.md#q130)
+- [A fair comparison](../stem/questions.md#qset-18--a-fair-comparison)
+- [When the winner changes](../stem/questions.md#qset-19--when-the-winner-changes)
 
 ## exploration
 
-[Q083](../stem/questions.md#q083) · [Q084](../stem/questions.md#q084) · [Q085](../stem/questions.md#q085) · [Q086](../stem/questions.md#q086) · [Q087](../stem/questions.md#q087) · [Q088](../stem/questions.md#q088) · [Q089](../stem/questions.md#q089) · [Q090](../stem/questions.md#q090) · [Q099](../stem/questions.md#q099) · [Q100](../stem/questions.md#q100) · [Q101](../stem/questions.md#q101) · [Q102](../stem/questions.md#q102) · [Q103](../stem/questions.md#q103) · [Q104](../stem/questions.md#q104) · [Q105](../stem/questions.md#q105) · [Q106](../stem/questions.md#q106)
+- [A first impression](../stem/questions.md#qset-06--a-first-impression)
+- [Two ways to pick the favorite](../stem/questions.md#qset-07--two-ways-to-pick-the-favorite)
+- [Ties and random choices](../stem/questions.md#qset-08--ties-and-random-choices)
+- [When exploration stops](../stem/questions.md#qset-09--when-exploration-stops)
+- [High starting estimates](../stem/questions.md#qset-12--high-starting-estimates)
+- [Exploration bonuses](../stem/questions.md#qset-13--exploration-bonuses)
 
 ## federal-reserve
 
-[Q045](../sosc/questions.md#q045) · [Q046](../sosc/questions.md#q046) · [Q047](../sosc/questions.md#q047) · [Q053](../sosc/questions.md#q053) · [Q054](../sosc/questions.md#q054)
+- [How the Federal Reserve sets rates](../sosc/questions.md#qset-09--how-the-federal-reserve-sets-rates)
+- [When banks need cash](../sosc/questions.md#qset-11--when-banks-need-cash)
 
 ## feedback
 
-[Q059](../stem/questions.md#q059) · [Q060](../stem/questions.md#q060) · [Q061](../stem/questions.md#q061) · [Q062](../stem/questions.md#q062) · [Q063](../stem/questions.md#q063) · [Q064](../stem/questions.md#q064) · [Q065](../stem/questions.md#q065) · [Q066](../stem/questions.md#q066)
+- [What can a score tell you?](../stem/questions.md#qset-01--what-can-a-score-tell-you)
+- [Choosing what to try](../stem/questions.md#qset-02--choosing-what-to-try)
 
 ## feedback-loops
 
-[Q042](../sosc/questions.md#q042) · [Q055](../sosc/questions.md#q055) · [Q056](../sosc/questions.md#q056)
+- [What the numbers miss](../sosc/questions.md#qset-01--what-the-numbers-miss)
+- [Government borrowing](../sosc/questions.md#qset-13--government-borrowing)
+- [When public debt comes under pressure](../sosc/questions.md#qset-15--when-public-debt-comes-under-pressure)
 
 ## financial-crises
 
-[Q048](../sosc/questions.md#q048)
+- [Who feels a change in policy?](../sosc/questions.md#qset-10--who-feels-a-change-in-policy)
 
 ## firms
 
-[Q031](../sosc/questions.md#q031) · [Q033](../sosc/questions.md#q033)
+- [Profits and share prices](../sosc/questions.md#qset-08--profits-and-share-prices)
 
 ## fiscal-policy
 
-[Q037](../sosc/questions.md#q037) · [Q039](../sosc/questions.md#q039) · [Q040](../sosc/questions.md#q040)
+- [Who feels a change in policy?](../sosc/questions.md#qset-10--who-feels-a-change-in-policy)
+- [Government borrowing](../sosc/questions.md#qset-13--government-borrowing)
 
 ## forecasting
 
-[Q019](../sosc/questions.md#q019) · [Q056](../sosc/questions.md#q056)
+- [What the numbers miss](../sosc/questions.md#qset-01--what-the-numbers-miss)
+- [Warning signs of a downturn](../sosc/questions.md#qset-12--warning-signs-of-a-downturn)
 
 ## funding
 
-[Q046](../sosc/questions.md#q046) · [Q050](../sosc/questions.md#q050) · [Q054](../sosc/questions.md#q054)
+- [How the Federal Reserve sets rates](../sosc/questions.md#qset-09--how-the-federal-reserve-sets-rates)
+- [When banks need cash](../sosc/questions.md#qset-11--when-banks-need-cash)
 
 ## games
 
-[Q075](../stem/questions.md#q075) · [Q076](../stem/questions.md#q076) · [Q077](../stem/questions.md#q077) · [Q078](../stem/questions.md#q078) · [Q079](../stem/questions.md#q079) · [Q080](../stem/questions.md#q080) · [Q081](../stem/questions.md#q081) · [Q082](../stem/questions.md#q082)
+- [Learning from a move](../stem/questions.md#qset-04--learning-from-a-move)
+- [Playing against different opponents](../stem/questions.md#qset-05--playing-against-different-opponents)
 
 ## gdp
 
-[Q003](../sosc/questions.md#q003)
+- [Growth, jobs and trade](../sosc/questions.md#qset-14--growth-jobs-and-trade)
 
 ## growth
 
-[Q001](../sosc/questions.md#q001) · [Q003](../sosc/questions.md#q003) · [Q004](../sosc/questions.md#q004) · [Q058](../sosc/questions.md#q058)
+- [What the numbers miss](../sosc/questions.md#qset-01--what-the-numbers-miss)
+- [Warning signs of a downturn](../sosc/questions.md#qset-12--warning-signs-of-a-downturn)
+- [Growth, jobs and trade](../sosc/questions.md#qset-14--growth-jobs-and-trade)
+- [When public debt comes under pressure](../sosc/questions.md#qset-15--when-public-debt-comes-under-pressure)
 
 ## history
 
-[Q004](../sosc/questions.md#q004)
+- [Warning signs of a downturn](../sosc/questions.md#qset-12--warning-signs-of-a-downturn)
 
 ## households
 
-[Q002](../sosc/questions.md#q002) · [Q008](../sosc/questions.md#q008) · [Q039](../sosc/questions.md#q039)
+- [What the numbers miss](../sosc/questions.md#qset-01--what-the-numbers-miss)
+- [What a paycheck buys](../sosc/questions.md#qset-02--what-a-paycheck-buys)
+- [Who feels a change in policy?](../sosc/questions.md#qset-10--who-feels-a-change-in-policy)
 
 ## housing
 
-[Q018](../sosc/questions.md#q018) · [Q019](../sosc/questions.md#q019) · [Q057](../sosc/questions.md#q057)
+- [Housing supply and rent](../sosc/questions.md#qset-05--housing-supply-and-rent)
+- [Warning signs of a downturn](../sosc/questions.md#qset-12--warning-signs-of-a-downturn)
 
 ## hyperinflation
 
-[Q015](../sosc/questions.md#q015)
+- [What keeps inflation going?](../sosc/questions.md#qset-04--what-keeps-inflation-going)
 
 ## incentives
 
-[Q147](../stem/questions.md#q147) · [Q148](../stem/questions.md#q148) · [Q149](../stem/questions.md#q149) · [Q150](../stem/questions.md#q150) · [Q151](../stem/questions.md#q151) · [Q152](../stem/questions.md#q152) · [Q153](../stem/questions.md#q153) · [Q154](../stem/questions.md#q154)
+- [Winning or scoring points?](../stem/questions.md#qset-24--winning-or-scoring-points)
+- [Paying for each step](../stem/questions.md#qset-25--paying-for-each-step)
 
 ## income
 
-[Q002](../sosc/questions.md#q002)
+- [What the numbers miss](../sosc/questions.md#qset-01--what-the-numbers-miss)
 
 ## index-funds
 
-[Q035](../sosc/questions.md#q035)
+- [Profits and share prices](../sosc/questions.md#qset-08--profits-and-share-prices)
 
 ## inflation
 
-[Q006](../sosc/questions.md#q006) · [Q011](../sosc/questions.md#q011) · [Q012](../sosc/questions.md#q012) · [Q014](../sosc/questions.md#q014) · [Q016](../sosc/questions.md#q016) · [Q017](../sosc/questions.md#q017) · [Q039](../sosc/questions.md#q039)
+- [What a paycheck buys](../sosc/questions.md#qset-02--what-a-paycheck-buys)
+- [Prices and purchasing power](../sosc/questions.md#qset-03--prices-and-purchasing-power)
+- [What keeps inflation going?](../sosc/questions.md#qset-04--what-keeps-inflation-going)
+- [How the Federal Reserve sets rates](../sosc/questions.md#qset-09--how-the-federal-reserve-sets-rates)
+- [Who feels a change in policy?](../sosc/questions.md#qset-10--who-feels-a-change-in-policy)
 
 ## interest
 
-[Q020](../sosc/questions.md#q020)
+- [Mortgages and bonds](../sosc/questions.md#qset-06--mortgages-and-bonds)
 
 ## interest-rates
 
-[Q011](../sosc/questions.md#q011) · [Q027](../sosc/questions.md#q027) · [Q031](../sosc/questions.md#q031) · [Q044](../sosc/questions.md#q044) · [Q046](../sosc/questions.md#q046) · [Q047](../sosc/questions.md#q047) · [Q048](../sosc/questions.md#q048) · [Q057](../sosc/questions.md#q057)
+- [Housing supply and rent](../sosc/questions.md#qset-05--housing-supply-and-rent)
+- [Mortgages and bonds](../sosc/questions.md#qset-06--mortgages-and-bonds)
+- [Profits and share prices](../sosc/questions.md#qset-08--profits-and-share-prices)
+- [How the Federal Reserve sets rates](../sosc/questions.md#qset-09--how-the-federal-reserve-sets-rates)
+- [Who feels a change in policy?](../sosc/questions.md#qset-10--who-feels-a-change-in-policy)
 
 ## l0
 
-[Q059](../stem/questions.md#q059) · [Q067](../stem/questions.md#q067) · [Q075](../stem/questions.md#q075) · [Q083](../stem/questions.md#q083) · [Q091](../stem/questions.md#q091) · [Q099](../stem/questions.md#q099) · [Q107](../stem/questions.md#q107) · [Q115](../stem/questions.md#q115) · [Q123](../stem/questions.md#q123) · [Q131](../stem/questions.md#q131) · [Q139](../stem/questions.md#q139) · [Q147](../stem/questions.md#q147) · [Q155](../stem/questions.md#q155) · [Q163](../stem/questions.md#q163) · [Q171](../stem/questions.md#q171) · [Q179](../stem/questions.md#q179)
+- [What can a score tell you?](../stem/questions.md#qset-01--what-can-a-score-tell-you)
+- [Policy, value and model](../stem/questions.md#qset-03--policy-value-and-model)
+- [Learning from a move](../stem/questions.md#qset-04--learning-from-a-move)
+- [A first impression](../stem/questions.md#qset-06--a-first-impression)
+- [Counts and weights](../stem/questions.md#qset-10--counts-and-weights)
+- [High starting estimates](../stem/questions.md#qset-12--high-starting-estimates)
+- [How softmax uses scores](../stem/questions.md#qset-14--how-softmax-uses-scores)
+- [What is a signal worth?](../stem/questions.md#qset-16--what-is-a-signal-worth)
+- [A fair comparison](../stem/questions.md#qset-18--a-fair-comparison)
+- [Who controls what?](../stem/questions.md#qset-20--who-controls-what)
+- [Destinations and rewards](../stem/questions.md#qset-22--destinations-and-rewards)
+- [Winning or scoring points?](../stem/questions.md#qset-24--winning-or-scoring-points)
+- [Rewards over time](../stem/questions.md#qset-26--rewards-over-time)
+- [Who picks the first move?](../stem/questions.md#qset-28--who-picks-the-first-move)
+- [Checking a value prediction](../stem/questions.md#qset-30--checking-a-value-prediction)
+- [When moves tie](../stem/questions.md#qset-31--when-moves-tie)
 
 ## l1
 
-[Q001](../sosc/questions.md#q001) · [Q005](../sosc/questions.md#q005) · [Q007](../sosc/questions.md#q007) · [Q011](../sosc/questions.md#q011) · [Q015](../sosc/questions.md#q015) · [Q016](../sosc/questions.md#q016) · [Q018](../sosc/questions.md#q018) · [Q022](../sosc/questions.md#q022) · [Q023](../sosc/questions.md#q023) · [Q025](../sosc/questions.md#q025) · [Q026](../sosc/questions.md#q026) · [Q027](../sosc/questions.md#q027) · [Q029](../sosc/questions.md#q029) · [Q030](../sosc/questions.md#q030) · [Q032](../sosc/questions.md#q032) · [Q035](../sosc/questions.md#q035) · [Q041](../sosc/questions.md#q041) · [Q044](../sosc/questions.md#q044) · [Q045](../sosc/questions.md#q045) · [Q046](../sosc/questions.md#q046) · [Q047](../sosc/questions.md#q047) · [Q049](../sosc/questions.md#q049) · [Q054](../sosc/questions.md#q054) · [Q060](../stem/questions.md#q060) · [Q063](../stem/questions.md#q063) · [Q068](../stem/questions.md#q068) · [Q071](../stem/questions.md#q071) · [Q076](../stem/questions.md#q076) · [Q079](../stem/questions.md#q079) · [Q084](../stem/questions.md#q084) · [Q087](../stem/questions.md#q087) · [Q092](../stem/questions.md#q092) · [Q095](../stem/questions.md#q095) · [Q100](../stem/questions.md#q100) · [Q103](../stem/questions.md#q103) · [Q108](../stem/questions.md#q108) · [Q111](../stem/questions.md#q111) · [Q116](../stem/questions.md#q116) · [Q119](../stem/questions.md#q119) · [Q124](../stem/questions.md#q124) · [Q127](../stem/questions.md#q127) · [Q132](../stem/questions.md#q132) · [Q135](../stem/questions.md#q135) · [Q140](../stem/questions.md#q140) · [Q143](../stem/questions.md#q143) · [Q148](../stem/questions.md#q148) · [Q151](../stem/questions.md#q151) · [Q156](../stem/questions.md#q156) · [Q159](../stem/questions.md#q159) · [Q164](../stem/questions.md#q164) · [Q167](../stem/questions.md#q167) · [Q172](../stem/questions.md#q172) · [Q175](../stem/questions.md#q175) · [Q180](../stem/questions.md#q180) · [Q183](../stem/questions.md#q183)
+- [What the numbers miss](../sosc/questions.md#qset-01--what-the-numbers-miss)
+- [What a paycheck buys](../sosc/questions.md#qset-02--what-a-paycheck-buys)
+- [What keeps inflation going?](../sosc/questions.md#qset-04--what-keeps-inflation-going)
+- [Housing supply and rent](../sosc/questions.md#qset-05--housing-supply-and-rent)
+- [Mortgages and bonds](../sosc/questions.md#qset-06--mortgages-and-bonds)
+- [Borrowing and default](../sosc/questions.md#qset-07--borrowing-and-default)
+- [Profits and share prices](../sosc/questions.md#qset-08--profits-and-share-prices)
+- [How the Federal Reserve sets rates](../sosc/questions.md#qset-09--how-the-federal-reserve-sets-rates)
+- [Who feels a change in policy?](../sosc/questions.md#qset-10--who-feels-a-change-in-policy)
+- [When banks need cash](../sosc/questions.md#qset-11--when-banks-need-cash)
+- [Government borrowing](../sosc/questions.md#qset-13--government-borrowing)
+- [What can a score tell you?](../stem/questions.md#qset-01--what-can-a-score-tell-you)
+- [Choosing what to try](../stem/questions.md#qset-02--choosing-what-to-try)
+- [Policy, value and model](../stem/questions.md#qset-03--policy-value-and-model)
+- [Learning from a move](../stem/questions.md#qset-04--learning-from-a-move)
+- [Playing against different opponents](../stem/questions.md#qset-05--playing-against-different-opponents)
+- [A first impression](../stem/questions.md#qset-06--a-first-impression)
+- [Two ways to pick the favorite](../stem/questions.md#qset-07--two-ways-to-pick-the-favorite)
+- [When the average changes](../stem/questions.md#qset-11--when-the-average-changes)
+- [High starting estimates](../stem/questions.md#qset-12--high-starting-estimates)
+- [Exploration bonuses](../stem/questions.md#qset-13--exploration-bonuses)
+- [How softmax uses scores](../stem/questions.md#qset-14--how-softmax-uses-scores)
+- [Rewards and baselines](../stem/questions.md#qset-15--rewards-and-baselines)
+- [How today’s choice affects tomorrow](../stem/questions.md#qset-17--how-todays-choice-affects-tomorrow)
+- [A fair comparison](../stem/questions.md#qset-18--a-fair-comparison)
+- [When the winner changes](../stem/questions.md#qset-19--when-the-winner-changes)
+- [Who controls what?](../stem/questions.md#qset-20--who-controls-what)
+- [What the state leaves out](../stem/questions.md#qset-21--what-the-state-leaves-out)
+- [Destinations and rewards](../stem/questions.md#qset-22--destinations-and-rewards)
+- [Winning or scoring points?](../stem/questions.md#qset-24--winning-or-scoring-points)
+- [Paying for each step](../stem/questions.md#qset-25--paying-for-each-step)
+- [Rewards over time](../stem/questions.md#qset-26--rewards-over-time)
+- [Did the task end or the recording stop?](../stem/questions.md#qset-27--did-the-task-end-or-the-recording-stop)
+- [Who picks the first move?](../stem/questions.md#qset-28--who-picks-the-first-move)
+- [What can you infer from past games?](../stem/questions.md#qset-29--what-can-you-infer-from-past-games)
+- [Checking a value prediction](../stem/questions.md#qset-30--checking-a-value-prediction)
+- [When moves tie](../stem/questions.md#qset-31--when-moves-tie)
+- [Is it worth looking ahead?](../stem/questions.md#qset-32--is-it-worth-looking-ahead)
 
 ## l2
 
-[Q002](../sosc/questions.md#q002) · [Q006](../sosc/questions.md#q006) · [Q012](../sosc/questions.md#q012) · [Q013](../sosc/questions.md#q013) · [Q020](../sosc/questions.md#q020) · [Q050](../sosc/questions.md#q050) · [Q061](../stem/questions.md#q061) · [Q064](../stem/questions.md#q064) · [Q069](../stem/questions.md#q069) · [Q072](../stem/questions.md#q072) · [Q077](../stem/questions.md#q077) · [Q080](../stem/questions.md#q080) · [Q085](../stem/questions.md#q085) · [Q088](../stem/questions.md#q088) · [Q093](../stem/questions.md#q093) · [Q096](../stem/questions.md#q096) · [Q101](../stem/questions.md#q101) · [Q104](../stem/questions.md#q104) · [Q109](../stem/questions.md#q109) · [Q112](../stem/questions.md#q112) · [Q117](../stem/questions.md#q117) · [Q120](../stem/questions.md#q120) · [Q125](../stem/questions.md#q125) · [Q128](../stem/questions.md#q128) · [Q133](../stem/questions.md#q133) · [Q136](../stem/questions.md#q136) · [Q141](../stem/questions.md#q141) · [Q144](../stem/questions.md#q144) · [Q149](../stem/questions.md#q149) · [Q152](../stem/questions.md#q152) · [Q157](../stem/questions.md#q157) · [Q160](../stem/questions.md#q160) · [Q165](../stem/questions.md#q165) · [Q168](../stem/questions.md#q168) · [Q173](../stem/questions.md#q173) · [Q176](../stem/questions.md#q176) · [Q181](../stem/questions.md#q181) · [Q184](../stem/questions.md#q184)
+- [What the numbers miss](../sosc/questions.md#qset-01--what-the-numbers-miss)
+- [What a paycheck buys](../sosc/questions.md#qset-02--what-a-paycheck-buys)
+- [Prices and purchasing power](../sosc/questions.md#qset-03--prices-and-purchasing-power)
+- [Mortgages and bonds](../sosc/questions.md#qset-06--mortgages-and-bonds)
+- [When banks need cash](../sosc/questions.md#qset-11--when-banks-need-cash)
+- [What can a score tell you?](../stem/questions.md#qset-01--what-can-a-score-tell-you)
+- [Choosing what to try](../stem/questions.md#qset-02--choosing-what-to-try)
+- [Policy, value and model](../stem/questions.md#qset-03--policy-value-and-model)
+- [Learning from a move](../stem/questions.md#qset-04--learning-from-a-move)
+- [Playing against different opponents](../stem/questions.md#qset-05--playing-against-different-opponents)
+- [Two ways to pick the favorite](../stem/questions.md#qset-07--two-ways-to-pick-the-favorite)
+- [Ties and random choices](../stem/questions.md#qset-08--ties-and-random-choices)
+- [Counts and weights](../stem/questions.md#qset-10--counts-and-weights)
+- [High starting estimates](../stem/questions.md#qset-12--high-starting-estimates)
+- [Exploration bonuses](../stem/questions.md#qset-13--exploration-bonuses)
+- [How softmax uses scores](../stem/questions.md#qset-14--how-softmax-uses-scores)
+- [Rewards and baselines](../stem/questions.md#qset-15--rewards-and-baselines)
+- [What is a signal worth?](../stem/questions.md#qset-16--what-is-a-signal-worth)
+- [When the winner changes](../stem/questions.md#qset-19--when-the-winner-changes)
+- [Who controls what?](../stem/questions.md#qset-20--who-controls-what)
+- [What the state leaves out](../stem/questions.md#qset-21--what-the-state-leaves-out)
+- [Destinations and rewards](../stem/questions.md#qset-22--destinations-and-rewards)
+- [What an average can hide](../stem/questions.md#qset-23--what-an-average-can-hide)
+- [Paying for each step](../stem/questions.md#qset-25--paying-for-each-step)
+- [Rewards over time](../stem/questions.md#qset-26--rewards-over-time)
+- [Did the task end or the recording stop?](../stem/questions.md#qset-27--did-the-task-end-or-the-recording-stop)
+- [Who picks the first move?](../stem/questions.md#qset-28--who-picks-the-first-move)
+- [Checking a value prediction](../stem/questions.md#qset-30--checking-a-value-prediction)
+- [When moves tie](../stem/questions.md#qset-31--when-moves-tie)
+- [Is it worth looking ahead?](../stem/questions.md#qset-32--is-it-worth-looking-ahead)
 
 ## l3
 
-[Q003](../sosc/questions.md#q003) · [Q004](../sosc/questions.md#q004) · [Q008](../sosc/questions.md#q008) · [Q010](../sosc/questions.md#q010) · [Q014](../sosc/questions.md#q014) · [Q017](../sosc/questions.md#q017) · [Q019](../sosc/questions.md#q019) · [Q031](../sosc/questions.md#q031) · [Q033](../sosc/questions.md#q033) · [Q037](../sosc/questions.md#q037) · [Q039](../sosc/questions.md#q039) · [Q040](../sosc/questions.md#q040) · [Q042](../sosc/questions.md#q042) · [Q043](../sosc/questions.md#q043) · [Q053](../sosc/questions.md#q053) · [Q055](../sosc/questions.md#q055) · [Q056](../sosc/questions.md#q056) · [Q057](../sosc/questions.md#q057) · [Q058](../sosc/questions.md#q058) · [Q062](../stem/questions.md#q062) · [Q065](../stem/questions.md#q065) · [Q070](../stem/questions.md#q070) · [Q073](../stem/questions.md#q073) · [Q078](../stem/questions.md#q078) · [Q081](../stem/questions.md#q081) · [Q086](../stem/questions.md#q086) · [Q089](../stem/questions.md#q089) · [Q094](../stem/questions.md#q094) · [Q097](../stem/questions.md#q097) · [Q102](../stem/questions.md#q102) · [Q105](../stem/questions.md#q105) · [Q110](../stem/questions.md#q110) · [Q113](../stem/questions.md#q113) · [Q118](../stem/questions.md#q118) · [Q121](../stem/questions.md#q121) · [Q126](../stem/questions.md#q126) · [Q129](../stem/questions.md#q129) · [Q134](../stem/questions.md#q134) · [Q137](../stem/questions.md#q137) · [Q142](../stem/questions.md#q142) · [Q145](../stem/questions.md#q145) · [Q150](../stem/questions.md#q150) · [Q153](../stem/questions.md#q153) · [Q158](../stem/questions.md#q158) · [Q161](../stem/questions.md#q161) · [Q166](../stem/questions.md#q166) · [Q169](../stem/questions.md#q169) · [Q174](../stem/questions.md#q174) · [Q177](../stem/questions.md#q177) · [Q182](../stem/questions.md#q182) · [Q185](../stem/questions.md#q185)
+- [What the numbers miss](../sosc/questions.md#qset-01--what-the-numbers-miss)
+- [What a paycheck buys](../sosc/questions.md#qset-02--what-a-paycheck-buys)
+- [What keeps inflation going?](../sosc/questions.md#qset-04--what-keeps-inflation-going)
+- [Housing supply and rent](../sosc/questions.md#qset-05--housing-supply-and-rent)
+- [Profits and share prices](../sosc/questions.md#qset-08--profits-and-share-prices)
+- [Who feels a change in policy?](../sosc/questions.md#qset-10--who-feels-a-change-in-policy)
+- [When banks need cash](../sosc/questions.md#qset-11--when-banks-need-cash)
+- [Warning signs of a downturn](../sosc/questions.md#qset-12--warning-signs-of-a-downturn)
+- [Government borrowing](../sosc/questions.md#qset-13--government-borrowing)
+- [Growth, jobs and trade](../sosc/questions.md#qset-14--growth-jobs-and-trade)
+- [When public debt comes under pressure](../sosc/questions.md#qset-15--when-public-debt-comes-under-pressure)
+- [What can a score tell you?](../stem/questions.md#qset-01--what-can-a-score-tell-you)
+- [Choosing what to try](../stem/questions.md#qset-02--choosing-what-to-try)
+- [Policy, value and model](../stem/questions.md#qset-03--policy-value-and-model)
+- [Learning from a move](../stem/questions.md#qset-04--learning-from-a-move)
+- [Playing against different opponents](../stem/questions.md#qset-05--playing-against-different-opponents)
+- [Ties and random choices](../stem/questions.md#qset-08--ties-and-random-choices)
+- [When exploration stops](../stem/questions.md#qset-09--when-exploration-stops)
+- [Counts and weights](../stem/questions.md#qset-10--counts-and-weights)
+- [When the average changes](../stem/questions.md#qset-11--when-the-average-changes)
+- [High starting estimates](../stem/questions.md#qset-12--high-starting-estimates)
+- [Exploration bonuses](../stem/questions.md#qset-13--exploration-bonuses)
+- [How softmax uses scores](../stem/questions.md#qset-14--how-softmax-uses-scores)
+- [Rewards and baselines](../stem/questions.md#qset-15--rewards-and-baselines)
+- [What is a signal worth?](../stem/questions.md#qset-16--what-is-a-signal-worth)
+- [How today’s choice affects tomorrow](../stem/questions.md#qset-17--how-todays-choice-affects-tomorrow)
+- [A fair comparison](../stem/questions.md#qset-18--a-fair-comparison)
+- [When the winner changes](../stem/questions.md#qset-19--when-the-winner-changes)
+- [Who controls what?](../stem/questions.md#qset-20--who-controls-what)
+- [What the state leaves out](../stem/questions.md#qset-21--what-the-state-leaves-out)
+- [What an average can hide](../stem/questions.md#qset-23--what-an-average-can-hide)
+- [Winning or scoring points?](../stem/questions.md#qset-24--winning-or-scoring-points)
+- [Paying for each step](../stem/questions.md#qset-25--paying-for-each-step)
+- [Rewards over time](../stem/questions.md#qset-26--rewards-over-time)
+- [Did the task end or the recording stop?](../stem/questions.md#qset-27--did-the-task-end-or-the-recording-stop)
+- [What can you infer from past games?](../stem/questions.md#qset-29--what-can-you-infer-from-past-games)
+- [Checking a value prediction](../stem/questions.md#qset-30--checking-a-value-prediction)
+- [When moves tie](../stem/questions.md#qset-31--when-moves-tie)
+- [Is it worth looking ahead?](../stem/questions.md#qset-32--is-it-worth-looking-ahead)
 
 ## l4
 
-[Q009](../sosc/questions.md#q009) · [Q048](../sosc/questions.md#q048) · [Q066](../stem/questions.md#q066) · [Q074](../stem/questions.md#q074) · [Q082](../stem/questions.md#q082) · [Q090](../stem/questions.md#q090) · [Q098](../stem/questions.md#q098) · [Q106](../stem/questions.md#q106) · [Q114](../stem/questions.md#q114) · [Q122](../stem/questions.md#q122) · [Q130](../stem/questions.md#q130) · [Q138](../stem/questions.md#q138) · [Q146](../stem/questions.md#q146) · [Q154](../stem/questions.md#q154) · [Q162](../stem/questions.md#q162) · [Q170](../stem/questions.md#q170) · [Q178](../stem/questions.md#q178) · [Q186](../stem/questions.md#q186)
+- [What a paycheck buys](../sosc/questions.md#qset-02--what-a-paycheck-buys)
+- [Who feels a change in policy?](../sosc/questions.md#qset-10--who-feels-a-change-in-policy)
+- [Choosing what to try](../stem/questions.md#qset-02--choosing-what-to-try)
+- [Policy, value and model](../stem/questions.md#qset-03--policy-value-and-model)
+- [Playing against different opponents](../stem/questions.md#qset-05--playing-against-different-opponents)
+- [When exploration stops](../stem/questions.md#qset-09--when-exploration-stops)
+- [When the average changes](../stem/questions.md#qset-11--when-the-average-changes)
+- [Exploration bonuses](../stem/questions.md#qset-13--exploration-bonuses)
+- [Rewards and baselines](../stem/questions.md#qset-15--rewards-and-baselines)
+- [How today’s choice affects tomorrow](../stem/questions.md#qset-17--how-todays-choice-affects-tomorrow)
+- [A fair comparison](../stem/questions.md#qset-18--a-fair-comparison)
+- [What the state leaves out](../stem/questions.md#qset-21--what-the-state-leaves-out)
+- [What an average can hide](../stem/questions.md#qset-23--what-an-average-can-hide)
+- [Winning or scoring points?](../stem/questions.md#qset-24--winning-or-scoring-points)
+- [Did the task end or the recording stop?](../stem/questions.md#qset-27--did-the-task-end-or-the-recording-stop)
+- [What can you infer from past games?](../stem/questions.md#qset-29--what-can-you-infer-from-past-games)
+- [Checking a value prediction](../stem/questions.md#qset-30--checking-a-value-prediction)
+- [Is it worth looking ahead?](../stem/questions.md#qset-32--is-it-worth-looking-ahead)
 
 ## liquidity
 
-[Q047](../sosc/questions.md#q047) · [Q049](../sosc/questions.md#q049) · [Q053](../sosc/questions.md#q053) · [Q054](../sosc/questions.md#q054)
+- [How the Federal Reserve sets rates](../sosc/questions.md#qset-09--how-the-federal-reserve-sets-rates)
+- [When banks need cash](../sosc/questions.md#qset-11--when-banks-need-cash)
 
 ## living-standards
 
-[Q001](../sosc/questions.md#q001) · [Q009](../sosc/questions.md#q009)
+- [What the numbers miss](../sosc/questions.md#qset-01--what-the-numbers-miss)
+- [What a paycheck buys](../sosc/questions.md#qset-02--what-a-paycheck-buys)
 
 ## markov-property
 
-[Q131](../stem/questions.md#q131) · [Q132](../stem/questions.md#q132) · [Q133](../stem/questions.md#q133) · [Q134](../stem/questions.md#q134) · [Q135](../stem/questions.md#q135) · [Q136](../stem/questions.md#q136) · [Q137](../stem/questions.md#q137) · [Q138](../stem/questions.md#q138)
+- [Who controls what?](../stem/questions.md#qset-20--who-controls-what)
+- [What the state leaves out](../stem/questions.md#qset-21--what-the-state-leaves-out)
 
 ## measurement
 
-[Q001](../sosc/questions.md#q001) · [Q002](../sosc/questions.md#q002) · [Q005](../sosc/questions.md#q005) · [Q012](../sosc/questions.md#q012) · [Q123](../stem/questions.md#q123) · [Q124](../stem/questions.md#q124) · [Q125](../stem/questions.md#q125) · [Q126](../stem/questions.md#q126) · [Q127](../stem/questions.md#q127) · [Q128](../stem/questions.md#q128) · [Q129](../stem/questions.md#q129) · [Q130](../stem/questions.md#q130)
+- [What the numbers miss](../sosc/questions.md#qset-01--what-the-numbers-miss)
+- [Prices and purchasing power](../sosc/questions.md#qset-03--prices-and-purchasing-power)
+- [A fair comparison](../stem/questions.md#qset-18--a-fair-comparison)
+- [When the winner changes](../stem/questions.md#qset-19--when-the-winner-changes)
 
 ## models
 
-[Q067](../stem/questions.md#q067) · [Q068](../stem/questions.md#q068) · [Q069](../stem/questions.md#q069) · [Q070](../stem/questions.md#q070) · [Q071](../stem/questions.md#q071) · [Q072](../stem/questions.md#q072) · [Q073](../stem/questions.md#q073) · [Q074](../stem/questions.md#q074)
+- [Policy, value and model](../stem/questions.md#qset-03--policy-value-and-model)
 
 ## monetary-policy
 
-[Q037](../sosc/questions.md#q037) · [Q048](../sosc/questions.md#q048)
+- [Who feels a change in policy?](../sosc/questions.md#qset-10--who-feels-a-change-in-policy)
 
 ## money
 
-[Q014](../sosc/questions.md#q014) · [Q015](../sosc/questions.md#q015)
+- [What keeps inflation going?](../sosc/questions.md#qset-04--what-keeps-inflation-going)
 
 ## mortgages
 
-[Q020](../sosc/questions.md#q020) · [Q022](../sosc/questions.md#q022) · [Q023](../sosc/questions.md#q023)
+- [Mortgages and bonds](../sosc/questions.md#qset-06--mortgages-and-bonds)
 
 ## optimality
 
-[Q179](../stem/questions.md#q179) · [Q180](../stem/questions.md#q180) · [Q181](../stem/questions.md#q181) · [Q182](../stem/questions.md#q182) · [Q183](../stem/questions.md#q183) · [Q184](../stem/questions.md#q184) · [Q185](../stem/questions.md#q185) · [Q186](../stem/questions.md#q186)
+- [When moves tie](../stem/questions.md#qset-31--when-moves-tie)
+- [Is it worth looking ahead?](../stem/questions.md#qset-32--is-it-worth-looking-ahead)
 
 ## optimism
 
-[Q099](../stem/questions.md#q099) · [Q100](../stem/questions.md#q100) · [Q101](../stem/questions.md#q101) · [Q102](../stem/questions.md#q102) · [Q103](../stem/questions.md#q103) · [Q104](../stem/questions.md#q104) · [Q105](../stem/questions.md#q105) · [Q106](../stem/questions.md#q106)
+- [High starting estimates](../stem/questions.md#qset-12--high-starting-estimates)
+- [Exploration bonuses](../stem/questions.md#qset-13--exploration-bonuses)
 
 ## planning
 
-[Q179](../stem/questions.md#q179) · [Q180](../stem/questions.md#q180) · [Q181](../stem/questions.md#q181) · [Q182](../stem/questions.md#q182) · [Q183](../stem/questions.md#q183) · [Q184](../stem/questions.md#q184) · [Q185](../stem/questions.md#q185) · [Q186](../stem/questions.md#q186)
+- [When moves tie](../stem/questions.md#qset-31--when-moves-tie)
+- [Is it worth looking ahead?](../stem/questions.md#qset-32--is-it-worth-looking-ahead)
 
 ## policy
 
-[Q067](../stem/questions.md#q067) · [Q068](../stem/questions.md#q068) · [Q069](../stem/questions.md#q069) · [Q070](../stem/questions.md#q070) · [Q071](../stem/questions.md#q071) · [Q072](../stem/questions.md#q072) · [Q073](../stem/questions.md#q073) · [Q074](../stem/questions.md#q074) · [Q163](../stem/questions.md#q163) · [Q164](../stem/questions.md#q164) · [Q165](../stem/questions.md#q165) · [Q166](../stem/questions.md#q166) · [Q167](../stem/questions.md#q167) · [Q168](../stem/questions.md#q168) · [Q169](../stem/questions.md#q169) · [Q170](../stem/questions.md#q170)
+- [Policy, value and model](../stem/questions.md#qset-03--policy-value-and-model)
+- [Who picks the first move?](../stem/questions.md#qset-28--who-picks-the-first-move)
+- [What can you infer from past games?](../stem/questions.md#qset-29--what-can-you-infer-from-past-games)
 
 ## policy-gradients
 
-[Q107](../stem/questions.md#q107) · [Q108](../stem/questions.md#q108) · [Q109](../stem/questions.md#q109) · [Q110](../stem/questions.md#q110) · [Q111](../stem/questions.md#q111) · [Q112](../stem/questions.md#q112) · [Q113](../stem/questions.md#q113) · [Q114](../stem/questions.md#q114)
+- [How softmax uses scores](../stem/questions.md#qset-14--how-softmax-uses-scores)
+- [Rewards and baselines](../stem/questions.md#qset-15--rewards-and-baselines)
 
 ## prepayment
 
-[Q023](../sosc/questions.md#q023)
+- [Mortgages and bonds](../sosc/questions.md#qset-06--mortgages-and-bonds)
 
 ## prices
 
-[Q009](../sosc/questions.md#q009) · [Q011](../sosc/questions.md#q011) · [Q012](../sosc/questions.md#q012)
+- [What a paycheck buys](../sosc/questions.md#qset-02--what-a-paycheck-buys)
+- [Prices and purchasing power](../sosc/questions.md#qset-03--prices-and-purchasing-power)
+- [How the Federal Reserve sets rates](../sosc/questions.md#qset-09--how-the-federal-reserve-sets-rates)
 
 ## probability
 
-[Q139](../stem/questions.md#q139) · [Q140](../stem/questions.md#q140) · [Q141](../stem/questions.md#q141) · [Q142](../stem/questions.md#q142) · [Q143](../stem/questions.md#q143) · [Q144](../stem/questions.md#q144) · [Q145](../stem/questions.md#q145) · [Q146](../stem/questions.md#q146)
+- [Destinations and rewards](../stem/questions.md#qset-22--destinations-and-rewards)
+- [What an average can hide](../stem/questions.md#qset-23--what-an-average-can-hide)
 
 ## profits
 
-[Q017](../sosc/questions.md#q017) · [Q032](../sosc/questions.md#q032)
+- [What keeps inflation going?](../sosc/questions.md#qset-04--what-keeps-inflation-going)
+- [Profits and share prices](../sosc/questions.md#qset-08--profits-and-share-prices)
 
 ## public-debt
 
-[Q027](../sosc/questions.md#q027) · [Q040](../sosc/questions.md#q040) · [Q041](../sosc/questions.md#q041) · [Q042](../sosc/questions.md#q042) · [Q043](../sosc/questions.md#q043) · [Q055](../sosc/questions.md#q055) · [Q058](../sosc/questions.md#q058)
+- [Mortgages and bonds](../sosc/questions.md#qset-06--mortgages-and-bonds)
+- [Government borrowing](../sosc/questions.md#qset-13--government-borrowing)
+- [When public debt comes under pressure](../sosc/questions.md#qset-15--when-public-debt-comes-under-pressure)
 
 ## purchasing-power
 
-[Q006](../sosc/questions.md#q006) · [Q013](../sosc/questions.md#q013)
+- [What a paycheck buys](../sosc/questions.md#qset-02--what-a-paycheck-buys)
+- [Prices and purchasing power](../sosc/questions.md#qset-03--prices-and-purchasing-power)
 
 ## recessions
 
-[Q019](../sosc/questions.md#q019)
+- [Warning signs of a downturn](../sosc/questions.md#qset-12--warning-signs-of-a-downturn)
 
 ## reinforcement-learning
 
-[Q059](../stem/questions.md#q059) · [Q060](../stem/questions.md#q060) · [Q061](../stem/questions.md#q061) · [Q062](../stem/questions.md#q062) · [Q063](../stem/questions.md#q063) · [Q064](../stem/questions.md#q064) · [Q065](../stem/questions.md#q065) · [Q066](../stem/questions.md#q066) · [Q067](../stem/questions.md#q067) · [Q068](../stem/questions.md#q068) · [Q069](../stem/questions.md#q069) · [Q070](../stem/questions.md#q070) · [Q071](../stem/questions.md#q071) · [Q072](../stem/questions.md#q072) · [Q073](../stem/questions.md#q073) · [Q074](../stem/questions.md#q074) · [Q075](../stem/questions.md#q075) · [Q076](../stem/questions.md#q076) · [Q077](../stem/questions.md#q077) · [Q078](../stem/questions.md#q078) · [Q079](../stem/questions.md#q079) · [Q080](../stem/questions.md#q080) · [Q081](../stem/questions.md#q081) · [Q082](../stem/questions.md#q082) · [Q083](../stem/questions.md#q083) · [Q084](../stem/questions.md#q084) · [Q085](../stem/questions.md#q085) · [Q086](../stem/questions.md#q086) · [Q087](../stem/questions.md#q087) · [Q088](../stem/questions.md#q088) · [Q089](../stem/questions.md#q089) · [Q090](../stem/questions.md#q090) · [Q091](../stem/questions.md#q091) · [Q092](../stem/questions.md#q092) · [Q093](../stem/questions.md#q093) · [Q094](../stem/questions.md#q094) · [Q095](../stem/questions.md#q095) · [Q096](../stem/questions.md#q096) · [Q097](../stem/questions.md#q097) · [Q098](../stem/questions.md#q098) · [Q099](../stem/questions.md#q099) · [Q100](../stem/questions.md#q100) · [Q101](../stem/questions.md#q101) · [Q102](../stem/questions.md#q102) · [Q103](../stem/questions.md#q103) · [Q104](../stem/questions.md#q104) · [Q105](../stem/questions.md#q105) · [Q106](../stem/questions.md#q106) · [Q107](../stem/questions.md#q107) · [Q108](../stem/questions.md#q108) · [Q109](../stem/questions.md#q109) · [Q110](../stem/questions.md#q110) · [Q111](../stem/questions.md#q111) · [Q112](../stem/questions.md#q112) · [Q113](../stem/questions.md#q113) · [Q114](../stem/questions.md#q114) · [Q115](../stem/questions.md#q115) · [Q116](../stem/questions.md#q116) · [Q117](../stem/questions.md#q117) · [Q118](../stem/questions.md#q118) · [Q119](../stem/questions.md#q119) · [Q120](../stem/questions.md#q120) · [Q121](../stem/questions.md#q121) · [Q122](../stem/questions.md#q122) · [Q123](../stem/questions.md#q123) · [Q124](../stem/questions.md#q124) · [Q125](../stem/questions.md#q125) · [Q126](../stem/questions.md#q126) · [Q127](../stem/questions.md#q127) · [Q128](../stem/questions.md#q128) · [Q129](../stem/questions.md#q129) · [Q130](../stem/questions.md#q130) · [Q131](../stem/questions.md#q131) · [Q132](../stem/questions.md#q132) · [Q133](../stem/questions.md#q133) · [Q134](../stem/questions.md#q134) · [Q135](../stem/questions.md#q135) · [Q136](../stem/questions.md#q136) · [Q137](../stem/questions.md#q137) · [Q138](../stem/questions.md#q138) · [Q139](../stem/questions.md#q139) · [Q140](../stem/questions.md#q140) · [Q141](../stem/questions.md#q141) · [Q142](../stem/questions.md#q142) · [Q143](../stem/questions.md#q143) · [Q144](../stem/questions.md#q144) · [Q145](../stem/questions.md#q145) · [Q146](../stem/questions.md#q146) · [Q147](../stem/questions.md#q147) · [Q148](../stem/questions.md#q148) · [Q149](../stem/questions.md#q149) · [Q150](../stem/questions.md#q150) · [Q151](../stem/questions.md#q151) · [Q152](../stem/questions.md#q152) · [Q153](../stem/questions.md#q153) · [Q154](../stem/questions.md#q154) · [Q155](../stem/questions.md#q155) · [Q156](../stem/questions.md#q156) · [Q157](../stem/questions.md#q157) · [Q158](../stem/questions.md#q158) · [Q159](../stem/questions.md#q159) · [Q160](../stem/questions.md#q160) · [Q161](../stem/questions.md#q161) · [Q162](../stem/questions.md#q162) · [Q163](../stem/questions.md#q163) · [Q164](../stem/questions.md#q164) · [Q165](../stem/questions.md#q165) · [Q166](../stem/questions.md#q166) · [Q167](../stem/questions.md#q167) · [Q168](../stem/questions.md#q168) · [Q169](../stem/questions.md#q169) · [Q170](../stem/questions.md#q170) · [Q171](../stem/questions.md#q171) · [Q172](../stem/questions.md#q172) · [Q173](../stem/questions.md#q173) · [Q174](../stem/questions.md#q174) · [Q175](../stem/questions.md#q175) · [Q176](../stem/questions.md#q176) · [Q177](../stem/questions.md#q177) · [Q178](../stem/questions.md#q178) · [Q179](../stem/questions.md#q179) · [Q180](../stem/questions.md#q180) · [Q181](../stem/questions.md#q181) · [Q182](../stem/questions.md#q182) · [Q183](../stem/questions.md#q183) · [Q184](../stem/questions.md#q184) · [Q185](../stem/questions.md#q185) · [Q186](../stem/questions.md#q186)
+- [What can a score tell you?](../stem/questions.md#qset-01--what-can-a-score-tell-you)
+- [Choosing what to try](../stem/questions.md#qset-02--choosing-what-to-try)
+- [Policy, value and model](../stem/questions.md#qset-03--policy-value-and-model)
+- [Learning from a move](../stem/questions.md#qset-04--learning-from-a-move)
+- [Playing against different opponents](../stem/questions.md#qset-05--playing-against-different-opponents)
+- [A first impression](../stem/questions.md#qset-06--a-first-impression)
+- [Two ways to pick the favorite](../stem/questions.md#qset-07--two-ways-to-pick-the-favorite)
+- [Ties and random choices](../stem/questions.md#qset-08--ties-and-random-choices)
+- [When exploration stops](../stem/questions.md#qset-09--when-exploration-stops)
+- [Counts and weights](../stem/questions.md#qset-10--counts-and-weights)
+- [When the average changes](../stem/questions.md#qset-11--when-the-average-changes)
+- [High starting estimates](../stem/questions.md#qset-12--high-starting-estimates)
+- [Exploration bonuses](../stem/questions.md#qset-13--exploration-bonuses)
+- [How softmax uses scores](../stem/questions.md#qset-14--how-softmax-uses-scores)
+- [Rewards and baselines](../stem/questions.md#qset-15--rewards-and-baselines)
+- [What is a signal worth?](../stem/questions.md#qset-16--what-is-a-signal-worth)
+- [How today’s choice affects tomorrow](../stem/questions.md#qset-17--how-todays-choice-affects-tomorrow)
+- [A fair comparison](../stem/questions.md#qset-18--a-fair-comparison)
+- [When the winner changes](../stem/questions.md#qset-19--when-the-winner-changes)
+- [Who controls what?](../stem/questions.md#qset-20--who-controls-what)
+- [What the state leaves out](../stem/questions.md#qset-21--what-the-state-leaves-out)
+- [Destinations and rewards](../stem/questions.md#qset-22--destinations-and-rewards)
+- [What an average can hide](../stem/questions.md#qset-23--what-an-average-can-hide)
+- [Winning or scoring points?](../stem/questions.md#qset-24--winning-or-scoring-points)
+- [Paying for each step](../stem/questions.md#qset-25--paying-for-each-step)
+- [Rewards over time](../stem/questions.md#qset-26--rewards-over-time)
+- [Did the task end or the recording stop?](../stem/questions.md#qset-27--did-the-task-end-or-the-recording-stop)
+- [Who picks the first move?](../stem/questions.md#qset-28--who-picks-the-first-move)
+- [What can you infer from past games?](../stem/questions.md#qset-29--what-can-you-infer-from-past-games)
+- [Checking a value prediction](../stem/questions.md#qset-30--checking-a-value-prediction)
+- [When moves tie](../stem/questions.md#qset-31--when-moves-tie)
+- [Is it worth looking ahead?](../stem/questions.md#qset-32--is-it-worth-looking-ahead)
 
 ## rent
 
-[Q057](../sosc/questions.md#q057)
+- [Housing supply and rent](../sosc/questions.md#qset-05--housing-supply-and-rent)
 
 ## repo
 
-[Q050](../sosc/questions.md#q050) · [Q053](../sosc/questions.md#q053)
+- [When banks need cash](../sosc/questions.md#qset-11--when-banks-need-cash)
 
 ## returns
 
-[Q155](../stem/questions.md#q155) · [Q156](../stem/questions.md#q156) · [Q157](../stem/questions.md#q157) · [Q158](../stem/questions.md#q158) · [Q159](../stem/questions.md#q159) · [Q160](../stem/questions.md#q160) · [Q161](../stem/questions.md#q161) · [Q162](../stem/questions.md#q162)
+- [Rewards over time](../stem/questions.md#qset-26--rewards-over-time)
+- [Did the task end or the recording stop?](../stem/questions.md#qset-27--did-the-task-end-or-the-recording-stop)
 
 ## rewards
 
-[Q147](../stem/questions.md#q147) · [Q148](../stem/questions.md#q148) · [Q149](../stem/questions.md#q149) · [Q150](../stem/questions.md#q150) · [Q151](../stem/questions.md#q151) · [Q152](../stem/questions.md#q152) · [Q153](../stem/questions.md#q153) · [Q154](../stem/questions.md#q154)
+- [Winning or scoring points?](../stem/questions.md#qset-24--winning-or-scoring-points)
+- [Paying for each step](../stem/questions.md#qset-25--paying-for-each-step)
 
 ## risk
 
-[Q008](../sosc/questions.md#q008) · [Q022](../sosc/questions.md#q022) · [Q029](../sosc/questions.md#q029) · [Q030](../sosc/questions.md#q030) · [Q041](../sosc/questions.md#q041)
+- [What a paycheck buys](../sosc/questions.md#qset-02--what-a-paycheck-buys)
+- [Mortgages and bonds](../sosc/questions.md#qset-06--mortgages-and-bonds)
+- [Borrowing and default](../sosc/questions.md#qset-07--borrowing-and-default)
+- [Government borrowing](../sosc/questions.md#qset-13--government-borrowing)
 
 ## savings
 
-[Q043](../sosc/questions.md#q043)
+- [Government borrowing](../sosc/questions.md#qset-13--government-borrowing)
 
 ## self-play
 
-[Q075](../stem/questions.md#q075) · [Q076](../stem/questions.md#q076) · [Q077](../stem/questions.md#q077) · [Q078](../stem/questions.md#q078) · [Q079](../stem/questions.md#q079) · [Q080](../stem/questions.md#q080) · [Q081](../stem/questions.md#q081) · [Q082](../stem/questions.md#q082)
+- [Learning from a move](../stem/questions.md#qset-04--learning-from-a-move)
+- [Playing against different opponents](../stem/questions.md#qset-05--playing-against-different-opponents)
 
 ## sentiment
 
-[Q056](../sosc/questions.md#q056)
+- [What the numbers miss](../sosc/questions.md#qset-01--what-the-numbers-miss)
 
 ## spending
 
-[Q037](../sosc/questions.md#q037)
+- [Who feels a change in policy?](../sosc/questions.md#qset-10--who-feels-a-change-in-policy)
 
 ## spillovers
 
-[Q044](../sosc/questions.md#q044)
+- [Who feels a change in policy?](../sosc/questions.md#qset-10--who-feels-a-change-in-policy)
 
 ## state
 
-[Q131](../stem/questions.md#q131) · [Q132](../stem/questions.md#q132) · [Q133](../stem/questions.md#q133) · [Q134](../stem/questions.md#q134) · [Q135](../stem/questions.md#q135) · [Q136](../stem/questions.md#q136) · [Q137](../stem/questions.md#q137) · [Q138](../stem/questions.md#q138)
+- [Who controls what?](../stem/questions.md#qset-20--who-controls-what)
+- [What the state leaves out](../stem/questions.md#qset-21--what-the-state-leaves-out)
 
 ## stocks
 
-[Q025](../sosc/questions.md#q025) · [Q032](../sosc/questions.md#q032) · [Q035](../sosc/questions.md#q035)
+- [Borrowing and default](../sosc/questions.md#qset-07--borrowing-and-default)
+- [Profits and share prices](../sosc/questions.md#qset-08--profits-and-share-prices)
 
 ## supply
 
-[Q018](../sosc/questions.md#q018)
+- [Housing supply and rent](../sosc/questions.md#qset-05--housing-supply-and-rent)
 
 ## tipping
 
-[Q009](../sosc/questions.md#q009)
+- [What a paycheck buys](../sosc/questions.md#qset-02--what-a-paycheck-buys)
 
 ## trade
 
-[Q010](../sosc/questions.md#q010)
+- [Growth, jobs and trade](../sosc/questions.md#qset-14--growth-jobs-and-trade)
 
 ## trust
 
-[Q015](../sosc/questions.md#q015)
+- [What keeps inflation going?](../sosc/questions.md#qset-04--what-keeps-inflation-going)
 
 ## unemployment
 
-[Q005](../sosc/questions.md#q005) · [Q016](../sosc/questions.md#q016)
+- [What the numbers miss](../sosc/questions.md#qset-01--what-the-numbers-miss)
+- [What keeps inflation going?](../sosc/questions.md#qset-04--what-keeps-inflation-going)
 
 ## valuation
 
-[Q033](../sosc/questions.md#q033)
+- [Profits and share prices](../sosc/questions.md#qset-08--profits-and-share-prices)
 
 ## value
 
-[Q067](../stem/questions.md#q067) · [Q068](../stem/questions.md#q068) · [Q069](../stem/questions.md#q069) · [Q070](../stem/questions.md#q070) · [Q071](../stem/questions.md#q071) · [Q072](../stem/questions.md#q072) · [Q073](../stem/questions.md#q073) · [Q074](../stem/questions.md#q074) · [Q163](../stem/questions.md#q163) · [Q164](../stem/questions.md#q164) · [Q165](../stem/questions.md#q165) · [Q166](../stem/questions.md#q166) · [Q167](../stem/questions.md#q167) · [Q168](../stem/questions.md#q168) · [Q169](../stem/questions.md#q169) · [Q170](../stem/questions.md#q170) · [Q171](../stem/questions.md#q171) · [Q172](../stem/questions.md#q172) · [Q173](../stem/questions.md#q173) · [Q174](../stem/questions.md#q174) · [Q175](../stem/questions.md#q175) · [Q176](../stem/questions.md#q176) · [Q177](../stem/questions.md#q177) · [Q178](../stem/questions.md#q178)
+- [Policy, value and model](../stem/questions.md#qset-03--policy-value-and-model)
+- [Who picks the first move?](../stem/questions.md#qset-28--who-picks-the-first-move)
+- [What can you infer from past games?](../stem/questions.md#qset-29--what-can-you-infer-from-past-games)
+- [Checking a value prediction](../stem/questions.md#qset-30--checking-a-value-prediction)
 
 ## wages
 
-[Q006](../sosc/questions.md#q006) · [Q007](../sosc/questions.md#q007) · [Q009](../sosc/questions.md#q009) · [Q010](../sosc/questions.md#q010) · [Q017](../sosc/questions.md#q017)
+- [What a paycheck buys](../sosc/questions.md#qset-02--what-a-paycheck-buys)
+- [What keeps inflation going?](../sosc/questions.md#qset-04--what-keeps-inflation-going)
+- [Growth, jobs and trade](../sosc/questions.md#qset-14--growth-jobs-and-trade)
 
 ## zoning
 
-[Q018](../sosc/questions.md#q018)
+- [Housing supply and rent](../sosc/questions.md#qset-05--housing-supply-and-rent)
